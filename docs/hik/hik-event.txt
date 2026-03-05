@@ -1,0 +1,265 @@
+curl -k --location 'http://10.10.6.5:3000/api/hik/anpr-alert' \
+--header 'Content-Type: application/json' \
+--data '{
+    "method": "OnEventNotify",
+    "params": {
+        "ability": "6",
+        "events": [
+            {
+                "alarmtriggerStrore": null,
+                "attribute": {
+                    "passId": "3B251ECF-E209-514A-8AC6-3CA34DBED71A",
+                    "sequenceId": "3B251ECF-E209-514A-8AC6-3CA34DBED71A",
+                    "reason": "",
+                    "hkAndTh": "",
+                    "diffDetail": {
+                        "type": "",
+                        "color": "",
+                        "logo": "",
+                        "avlc": false,
+                        "cplc": false,
+                        "noExcise": true
+                    },
+                    "vehicleInfo": {
+                        "excise": [],
+                        "avlc": [],
+                        "cplc": []
+                    }
+                },
+                "componentId": "ivehicle",
+                "data": {
+                    "deployLevel": "m",
+                    "extends": null
+                },
+                "deploySubType": "5",
+                "deploymentId": "ivehicle_8114653fc66849e58dafc33df411a6a4",
+                "deploymentName": "Trilateral Clone Car-0314",
+                "eventConfirmStatus": null,
+                "eventId": "1ff31ec969a945e3846132e1a070b83d",
+                "eventLvl": null,
+                "eventObjectiveIndexCode": "GP4965",
+                "eventOjectiveName": "GP4965",
+                "eventType": 3271565313,
+                "happenTime": "2025-12-23T16:30:30.816+05:00",
+                "hexEventType": "0x00000000c3002001",
+                "refrencePicUrl": null,
+                "remark": null,
+                "similarity": null,
+                "snappedPicUrl": "http://10.0.3.65:6120/pic?360BA05F0C70DE0FABAB*hcs6bbc0dcd763c40ce82025/123/18701;1766477124703016247217?pic*1520770060*1313886*3236*360BA05F0C70DE0FABAB-2*1766485497",
+                "sourceUuid": null,
+                "srcIndex": "ce8ae8f91f334d9099984bdd81b8c156",
+                "srcName": "Karachi Press Club",
+                "srcParentIndex": null,
+                "srcType": "CROSS",
+                "status": 0,
+                "strEventType": "6",
+                "tags": [
+                    {
+                        "name": "{卡口名称}",
+                        "value": "Karachi Press Club"
+                    },
+                    {
+                        "name": "{车牌号码}",
+                        "value": "GP4965"
+                    },
+                    {
+                        "name": "{车速}",
+                        "value": "0km/h"
+                    },
+                    {
+                        "name": "{过车时间}",
+                        "value": "2025-12-23 15:24:55"
+                    },
+                    {
+                        "name": "{方向名称}",
+                        "value": "unknown"
+                    },
+                    {
+                        "name": "{车道编号}",
+                        "value": "1"
+                    },
+                    {
+                        "name": "{车辆类型}",
+                        "value": "Pickup Truck"
+                    },
+                    {
+                        "name": "{plateNo}",
+                        "value": "GP4965"
+                    },
+                    {
+                        "name": "{方向名称}",
+                        "value": "Unknown"
+                    },
+                    {
+                        "name": "{direction}",
+                        "value": "Unknown"
+                    },
+                    {
+                        "name": "{车道名称}",
+                        "value": "null"
+                    },
+                    {
+                        "name": "{lane}",
+                        "value": "null"
+                    },
+                    {
+                        "name": "{卡口名称}",
+                        "value": "Karachi Press Club"
+                    }
+                ],
+                "timeout": -1,
+                "transInfo": {
+                    "sendTime": "2025-12-23T15: 24: 57.387+05: 00",
+                    "channelID": 1,
+                    "channelName": "Karachi Press Club ANPR-1",
+                    "dataType": "vehicle",
+                    "dateTime": "2025-12-23T15: 24: 55.816+05: 00",
+                    "eventDescription": "vehicleAlarmResult",
+                    "eventType": "vehicleAlarmResult",
+                    "ipAddress": "172.17.1.164",
+                    "portNo": 8000,
+                    "recvTime": "2025-12-23T15: 24: 57.386+05: 00",
+                    "vehicleAlarmResult": [
+                        {
+                            "target": [
+                                {
+                                    "rect": {
+                                        "height": 0.444,
+                                        "width": 0.304,
+                                        "x": 0.529,
+                                        "y": 0.008
+                                    },
+                                    "vehicle": {
+                                        "country": {
+                                            "value": 65
+                                        },
+                                        "dangmark": {
+                                            "value": "no"
+                                        },
+                                        "envprosign": {
+                                            "value": "unknown"
+                                        },
+                                        "isMainVehicle": "true",
+                                        "pendant": {
+                                            "value": "unknown"
+                                        },
+                                        "pilotSafebelt": {
+                                            "value": "unknown"
+                                        },
+                                        "pilotSunvisor": {
+                                            "value": "unknown"
+                                        },
+                                        "plateArea": {
+                                            "value": 0
+                                        },
+                                        "plateColor": {
+                                            "value": "other"
+                                        },
+                                        "plateNo": {
+                                            "confidence": 100.0,
+                                            "value": "GP4965"
+                                        },
+                                        "plateRect": {
+                                            "height": 0.024,
+                                            "width": 0.031,
+                                            "x": 0.692,
+                                            "y": 0.343
+                                        },
+                                        "plateType": {
+                                            "value": "unknown"
+                                        },
+                                        "uphone": {
+                                            "value": "unknown"
+                                        },
+                                        "vehicleColor": {
+                                            "value": "black"
+                                        },
+                                        "vehicleHead": {
+                                            "value": "forward"
+                                        },
+                                        "vehicleLogo": {
+                                            "value": "1060"
+                                        },
+                                        "vehicleModel": {
+                                            "value": "0"
+                                        },
+                                        "vehicleSubLogo": {
+                                            "value": "0"
+                                        },
+                                        "vehicleType": {
+                                            "value": "pickupTruck"
+                                        },
+                                        "vicePilotSafebelt": {
+                                            "value": "unknown"
+                                        },
+                                        "vicePilotSunvisor": {
+                                            "value": "unknown"
+                                        }
+                                    },
+                                    "vehicleInfo": {
+                                        "color": "black",
+                                        "colorDepth": "2",
+                                        "index": 388,
+                                        "length": 0,
+                                        "tollRoadVehicleSeries": 1,
+                                        "tollRoadVehicleType": 1,
+                                        "vehicleLogoRecog": 1060
+                                    }
+                                }
+                            ],
+                            "targetAttrs": {
+                                "areaCode": "1e9242c9273348e0a07fc862a09144ce",
+                                "cameraAddress": "Karachi Press Club ANPR-1",
+                                "cameraIndexCode": "81533ee1f1ad471896b45fc3585538b7",
+                                "cameraName": "Karachi Press Club ANPR-1",
+                                "cameraType": "COMMON",
+                                "cascade": "0",
+                                "crossingExternalCode": "ff733f5c09cd46a68a155b70fd02bc1b",
+                                "crossingId": 41,
+                                "crossingIndexCode": "ce8ae8f91f334d9099984bdd81b8c156",
+                                "crossingLatitude": "24.855220722",
+                                "crossingLongitude": "67.026302444",
+                                "crossingName": "Karachi Press Club",
+                                "dataAnalysis": 0,
+                                "deviceIndexCode": "bc2b36b417de4368b6b28492adfab9f6",
+                                "deviceLatitude": "",
+                                "deviceLongitude": "",
+                                "deviceName": "Karachi Press Club ANPR-01",
+                                "deviceType": "100001",
+                                "directionIndex": "unknown",
+                                "imageServerCode": "",
+                                "laneNo": 1,
+                                "latitude": "24.85522072",
+                                "longitude": "67.02630244",
+                                "passID": "3B251ECF-E209-514A-8AC6-3CA34DBED71A",
+                                "passTime": "2025-12-23T15: 24: 55.816+05: 00",
+                                "picServerIndexCode": "7233e9c7-a308-4531-87a5-63d3ae614278",
+                                "platePicUrl": "http: //10.0.3.65:6120/pic?360BA05F0C70DE0FABAB*hcs6bbc0dcd763c40ce82025/123/18701;1766477124703016247217?pic*1520766296*3764*3235*360BA05F0C70DE0FABAB-2*1766485497",
+                                "recognitionSign": 1,
+                                "regionIndexCode": "1e9242c9273348e0a07fc862a09144ce",
+                                "uuid": "2025122315245671400ZTv6lGnA0db0MydpeGLvvxmpeRBh3qOZknSRW37kcq82",
+                                "vehicleBackgroundImageResolution": {
+                                    "height": 2160,
+                                    "width": 3840
+                                },
+                                "vehicleColorDepth": "2",
+                                "vehicleLen": 0,
+                                "vehicleSpeed": 0
+                            },
+                            "targetPicUrl": "http://10.0.3.65:6120/pic?360BA05F0C70DE0FABAB*hcs6bbc0dcd763c40ce82025/123/18701;1766477124703016247217?pic*1520770060*1313886*3236*360BA05F0C70DE0FABAB-2*1766485497",
+                            "taskID": "1",
+                            "vehiclePositionControl": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "quids": [
+            "CPO Operator",
+            "cpo",
+            "Traffic",
+            "admin"
+        ],
+        "sendTime": "2025-12-23T15:24:55.816+05:00"
+    }
+}'

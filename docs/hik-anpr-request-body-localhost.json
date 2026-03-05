@@ -1,0 +1,88 @@
+{
+    "method": "OnEventNotify",
+    "params": {
+        "ability": "3",
+        "events": [
+            {
+                "alarmtriggerStrore": null,
+                "attribute": "{\"vehicleColor\":\"gray\",\"passId\":\"61E64232-2F67-C24A-9A52-FF8F6463BBF9\",\"sequenceId\":\"61E64232-2F67-C24A-9A52-FF8F6463BBF9\",\"vehicleType\":\"gray\",\"plateColor\":\"other\"}",
+                "componentId": "ivehicle",
+                "data": {
+                    "deployLevel": "m",
+                    "extends": "{\"libCode\":\"2USBwRO\",\"libName\":\"erv testing\"}",
+                    "libCode": "2USBwRO",
+                    "libName": "erv testing"
+                },
+                "deploySubType": "3",
+                "deploymentId": "ivehicle_1a5dd3190941440a9eb2cf00ae0b3640",
+                "deploymentName": "Vehicle Deploy",
+                "eventConfirmStatus": null,
+                "eventId": "c23ecb22551a4d2a98be99de5b66d498",
+                "eventLvl": null,
+                "eventObjectiveIndexCode": "ATL644",
+                "eventOjectiveName": "ATL644",
+                "eventType": 3271565313,
+                "happenTime": "2025-08-01T16:48:01.303+05:00",
+                "hexEventType": "0x00000000c3002001",
+                "refrencePicUrl": null,
+                "remark": null,
+                "similarity": null,
+                "snappedPicUrl": "http://localhost/safecity-api2/public/storage/sample/vehicle-1-snapped.jpg",
+                "sourceUuid": null,
+                "srcIndex": "ce7c7f863af240079a53fe1b87257196",
+                "srcName": "Malir Halt Bus Stop",
+                "srcParentIndex": null,
+                "srcType": "CROSS",
+                "status": 0,
+                "strEventType": "3",
+                "tags": [
+                    {
+                        "name": "{è½¦ç‰Œå·ç }",
+                        "value": "ATL644"
+                    },
+                    {
+                        "name": "{è½¦é€Ÿ}",
+                        "value": "0km/h"
+                    },
+                    {
+                        "name": "{è¿‡è½¦æ—¶é—´}",
+                        "value": "2025-08-01 16:48:01"
+                    },
+                    {
+                        "name": "{plateNo}",
+                        "value": "ATL644"
+                    },
+                    {
+                        "name": "{æ–¹å‘åç§°}",
+                        "value": "Unknown"
+                    },
+                    {
+                        "name": "{direction}",
+                        "value": "Unknown"
+                    },
+                    {
+                        "name": "{è½¦é“åç§°}",
+                        "value": "null"
+                    },
+                    {
+                        "name": "{lane}",
+                        "value": "null"
+                    },
+                    {
+                        "name": "{å¡å£åç§°}",
+                        "value": "Malir Halt Bus Stop"
+                    }
+                ],
+                "timeout": -1,
+                "transInfo": "{\"sendTime\":\"2025-08-01T16:47:40.482+05:00\",\"picUploadInterval\":\"13\",\"channelID\":1,\"channelName\":\"Malir Halt Bus Stop\",\"dataType\":\"vehicle\",\"dateTime\":\"2025-08-01T16:48:01.303+05:00\",\"eventDescription\":\"vehicleAlarmResult\",\"eventType\":\"vehicleAlarmResult\",\"ipAddress\":\"172.31.3.166\",\"portNo\":8000,\"recvTime\":\"2025-08-01T16:47:40.465+05:00\",\"vehicleAlarmResult\":[{\"target\":[{\"rect\":{\"height\":0.147,\"width\":0.113,\"x\":0.452,\"y\":0.219},\"vehicle\":{\"country\":{\"value\":228},\"dangmark\":{\"value\":\"no\"},\"envprosign\":{\"value\":\"unknown\"},\"isMainVehicle\":\"true\",\"pendant\":{\"value\":\"unknown\"},\"pilotSafebelt\":{\"value\":\"unknown\"},\"pilotSunvisor\":{\"value\":\"unknown\"},\"plateArea\":{\"value\":0},\"plateColor\":{\"value\":\"other\"},\"plateNo\":{\"confidence\":100.0,\"value\":\"ATL644\"},\"plateRect\":{\"height\":0.013,\"width\":0.021,\"x\":0.506,\"y\":0.33},\"plateType\":{\"value\":\"unknown\"},\"uphone\":{\"value\":\"unknown\"},\"vehicleColor\":{\"value\":\"gray\"},\"vehicleHead\":{\"value\":\"forward\"},\"vehicleLogo\":{\"value\":\"1102\"},\"vehicleModel\":{\"value\":\"0\"},\"vehicleSubLogo\":{\"value\":\"0\"},\"vehicleType\":{\"value\":\"vehicle\"},\"vicePilotSafebelt\":{\"value\":\"unknown\"},\"vicePilotSunvisor\":{\"value\":\"unknown\"}},\"vehicleInfo\":{\"color\":\"gray\",\"colorDepth\":\"2\",\"index\":2072,\"length\":0,\"tollRoadVehicleSeries\":1,\"tollRoadVehicleType\":1,\"vehicleLogoRecog\":1102}}],\"targetAttrs\":{\"IACPicUp\":\"@1754048860468@1754048860481@2@\",\"areaCode\":\"afb4f2b7b10d4aae87860b654fd00080\",\"cameraAddress\":\"Malir Halt Bus Stop\",\"cameraIndexCode\":\"96bfbf6b3f1a411b9adc9d38116632a8\",\"cameraName\":\"Malir Halt Bus Stop\",\"cameraType\":\"COMMON\",\"cascade\":\"0\",\"crossingExternalCode\":\"eec48c4209b24e8bb900b902649e3475\",\"crossingId\":\"8\",\"crossingIndexCode\":\"ce7c7f863af240079a53fe1b87257196\",\"crossingLatitude\":\"24.8499570\",\"crossingLongitude\":\"67.0099621\",\"crossingName\":\"Malir Halt Bus Stop\",\"dataAnalysis\":0,\"deviceIndexCode\":\"13752aa52d5b4fdb94879588a852efe9\",\"deviceLatitude\":\"\",\"deviceLongitude\":\"\",\"deviceName\":\"Malir Halt Bus Stop\",\"deviceType\":\"100001\",\"directionIndex\":\"unknown\",\"imageServerCode\":\"7233e9c7-a308-4531-87a5-63d3ae614278\",\"laneNo\":1,\"passID\":\"61E64232-2F67-C24A-9A52-FF8F6463BBF9\",\"passTime\":\"2025-08-01T16:48:01.303+05:00\",\"platePicUrl\":\"http://localhost/safecity-api2/public/storage/sample/vehicle-1-plate.jpg\",\"recognitionSign\":1,\"regionIndexCode\":\"afb4f2b7b10d4aae87860b654fd00080\",\"uuid\":\"2025080116480163800SooOfsPyOVdGbFThKM3EgtGsTYCbanGkhoSvW8ykDeOv\",\"vehicleBackgroundImageResolution\":{\"height\":1328,\"width\":1920},\"vehicleColorDepth\":\"2\",\"vehicleLen\":0,\"vehicleSpeed\":0,\"alarmID\":\"ivehicle_1a5dd3190941440a9eb2cf00ae0b3640\",\"libCode\":null,\"alarmType\":\"555\",\"violativeAction\":\"555\"},\"targetPicUrl\":\"http://localhost/safecity-api2/public/storage/sample/vehicle-1-snapped.jpg\",\"taskID\":\"1\",\"vehiclePositionControl\":0}]}"
+            }
+        ],
+        "quids": [
+            "user1",
+            "PS-Artillery",
+            "Traffic",
+            "admin"
+        ],
+        "sendTime": "2025-08-01T16:48:01.303+05:00"
+    }
+}

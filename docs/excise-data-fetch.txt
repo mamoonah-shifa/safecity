@@ -1,0 +1,77 @@
+curl -k --location 'https://192.168.22.149:7002/GetVehicleInquiry/getVehicleInfo?DB=2w&regNo=KEW-4291' 
+--header 'Accept: application/json,Encoding: gzip' 
+--header 'Authorization: Basic c2luZGhwb2xpY2U6TWQxOTZBTHAyQUY2dHlXag=='
+{
+    "statusDescription":"Data for 2:2W.",
+    "data":[
+        {
+            "numberofTyres":2,
+            "loginId":1,
+            "vehicleModelId":1282,
+            "ownerFathersName":"AZIZ AHMED",
+            "ownerId":1327245,
+            "enginePowerKW":null,
+            "ladenWeight":0,
+            "cplcDistrict":null,
+            "mdlInvoiceDate":"Dec 24, 2010",
+            "currentOwner":1,
+            "vehicleType":"SOLO",
+            "mdlInvoiceNo":"MIG-000001",
+            "mdlName":null,
+            "ownerPhone":null,
+            "cplcStatus":"Vehicle is Clear",
+            "impCashDate":null,
+            "modelYear":2010,
+            "isLoading":0,
+            "ownerMobileNumber":"03332168517",
+            "impIndexNumber":null,
+            "provinceName":"SINDH",
+            "isCC":1,
+            "ownerAddress":"FNO-301 PNO-B2/D PECHS BLK-BKHIAM",
+            "vehicleStatus":null,
+            "vehicleTypeId":35,
+            "nocRemarks":null,
+            "isArchived":1,
+            "lastTaxPaid":"Dec 31, 2099",
+            "colorId":100,
+            "userDetailId":189,
+            "lclInvoiceDate":"Dec 24, 2010",
+            "impCashNumber":null,
+            "terminalId":105,
+            "bookNumberId":0,
+            "regNoDst":null,
+            "mdlInvoicePrice":49000,
+            "cplcFIRNumber":null,
+            "canRemarks":null,
+            "hpaBankName":null,
+            "districtName":"East",
+            "manufacturingYear":2010,
+            "engineNumber":"DSE-114327",
+            "manufacturerId":263,
+            "tempRegistrationNumber":"",
+            "mvrBranchId":1,"isActiveVehicleRegistration":1,
+            "engineCapacity":"100",
+            "ownerEmail":null,
+            "modelName":"100",
+            "fuelType":"Petrol",
+            "registrationNumber":"KEW-4291",
+            "chargeId":238,
+            "vehicleCategoryIsChoice":0,
+            "cplcRecordId":0,
+            "nocNumber":null,
+            "ownerType":"Personal",
+            "manufacturerName":"UNIQUE",
+            "divisionName":"Karachi",
+            "modelDetailId":1327245,
+            "choiceRegistrationId":0,
+            "impIndexDate":null,
+            "ownerNTN":null,
+            "nocIssuedDate":null,
+            "registrationDate":"Dec 24, 2010","sizeOfTyre":12,"ownerPassport":null,"divisionId":1,"vehicleRegistrationUpdatedDate":"Dec 24, 2010","lclInvoiceNumber":"MIG-000001","tempRegistrationDate":null,"mdlNumber":null,"impMachineNumber":null,"provinceId":1,"chassisNumber":"DSC-789680","companyId":0,"safeCustodyRemarks":null,"vehicleDBSelected":"MVRDB2W","pnPremiumNumber":null,"isWeight":0,"numberOfCylinders":1,"vehicleCategoryExempt":0,"impPrice":0,"color":"Migration","impBOEDate":null,"safeCustodyDate":null,"approvalTimeStamp":null,"vehicleCategoryName":"MC","sequenceIssuanceDetailId":1,"cplcPoliceStationName":null,"recommendedChargeId":238,"ownerName":"ANSAR AHMED","cplcPoliceStationId":0,"etoApproved":0,"vehicleId":1327245,"vehicleRegistionId":1327245,"vehicleCategoryId":3,"isSeat":1,"branchName":"Civic Center - Karachi","unladenWeight":0,"numberOfSeats":2,"impMachineDate":null,"districtId":1,"bookNumber":"","cplcInstructions":null,"lclInvoicePrice":49000,"fuelTypeId":3,"ownerCNIC":"4220127659245","impBOENumber":null}],"statusCode":0}
+
+
+
+curl -k --location 'https://192.168.22.149:7002/GetVehicleInquiry/getVehicleInfo?DB=4w&regNo=BN-1712' 
+--header 'Accept: application/json,Encoding: gzip' 
+--header 'Authorization: Basic c2luZGhwb2xpY2U6TWQxOTZBTHAyQUY2dHlXag=='
+{"statusDescription":"Data for 1:4W.","data":[{"numberofTyres":4,"loginId":1015774,"vehicleModelId":14421,"ownerFathersName":"RIDVAN QAISAR","ownerId":1276729,"enginePowerKW":null,"ladenWeight":0,"cplcDistrict":null,"mdlInvoiceDate":"Dec 6, 2024","currentOwner":1,"vehicleType":"JEEP","mdlInvoiceNo":"KAPS-496","mdlName":"RABBANI MOTOR130","ownerPhone":"","cplcStatus":"Vehicle is Clear","impCashDate":"Dec 6, 2024","modelYear":2020,"isLoading":0,"ownerMobileNumber":"03442079211","impIndexNumber":"494","provinceName":"SINDH","isCC":1,"ownerAddress":"FLAT NO B 402 HAROON ROYAL CITY PH 2 BLK 17 GUL E JOHAR KHI","vehicleStatus":null,"vehicleTypeId":6,"nocRemarks":null,"isArchived":0,"lastTaxPaid":"Dec 31, 2025","colorId":118,"userDetailId":1048,"lclInvoiceDate":null,"impCashNumber":"003934","terminalId":91,"bookNumberId":0,"regNoDst":null,"mdlInvoicePrice":2000000,"cplcFIRNumber":null,"canRemarks":null,"hpaBankName":null,"districtName":"East","manufacturingYear":2020,"engineNumber":"1KR-K057338","manufacturerId":255,"tempRegistrationNumber":null,"mvrBranchId":1,"isActiveVehicleRegistration":1,"engineCapacity":"996","ownerEmail":"","modelName":"RAIZE","fuelType":"Petrol","registrationNumber":"BN-1712","chargeId":1,"vehicleCategoryIsChoice":1,"cplcRecordId":0,"nocNumber":null,"ownerType":"Personal","manufacturerName":"TOYOTA","divisionName":"Karachi","modelDetailId":1180737,"choiceRegistrationId":0,"impIndexDate":"Nov 4, 2024","ownerNTN":null,"nocIssuedDate":null,"registrationDate":"Feb 24, 2025","sizeOfTyre":12,"ownerPassport":", ","divisionId":1,"vehicleRegistrationUpdatedDate":"Feb 24, 2025","lclInvoiceNumber":null,"tempRegistrationDate":null,"mdlNumber":null,"impMachineNumber":"VB-88135","provinceId":1,"chassisNumber":"A200A-0046670","companyId":0,"safeCustodyRemarks":null,"vehicleDBSelected":"MVRDB4W","pnPremiumNumber":null,"isWeight":0,"numberOfCylinders":4,"vehicleCategoryExempt":0,"impPrice":2000000,"color":"PEARL WHITE","impBOEDate":"Dec 6, 2024","safeCustodyDate":null,"approvalTimeStamp":null,"vehicleCategoryName":"PR","sequenceIssuanceDetailId":1208,"cplcPoliceStationName":null,"recommendedChargeId":1201,"ownerName":"BADAR RIDVAN","cplcPoliceStationId":0,"etoApproved":0,"vehicleId":1600690,"vehicleRegistionId":2595132,"vehicleCategoryId":1,"isSeat":1,"branchName":"Civic Center - Karachi","unladenWeight":0,"numberOfSeats":5,"impMachineDate":"Dec 6, 2024","districtId":1,"bookNumber":"PR1084720","cplcInstructions":null,"lclInvoicePrice":0,"fuelTypeId":3,"ownerCNIC":"4220197784249","impBOENumber":"KAPS-496"}],"statusCode":0}

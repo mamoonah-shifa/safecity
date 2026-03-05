@@ -1,0 +1,19 @@
+{
+  "component_id": "iface",
+  "alert_type_id": 2,
+  "violation_ids": [1],
+  "cro_id": "599711",
+  "cro_criminal_name": "Talha",
+  "cro_similarity": "83%",
+  "cro_snapped_photo_path": "/cro_snapped/2025-08/cro_snapped_100b9868-5a42-4574-a500-bc68a0c321c1.jpg",
+  "cro_reference_photo_path": "/cro_reference/2025-08/cro_reference_b9430ac2-ae52-4cdf-8ee0-4c18760b80ae.jpg",
+  "cro_age": 27,
+  "cro_gender": "male",
+  "cro_details": null,
+  "anpr_snapped_dt": "2025-08-29T13:37:40",
+  "anpr_violation_details": "Criminal",
+  "anpr_reference_location_id": "STOCK EXCHANGE FR-01",
+  "anpr_reference_camera_id": "STOCK EXCHANGE FR-01",
+  "anpr_snapped_photo_path": "/cro_full/2025-08/capturedCroFullPicUrl_625f5258-3dcf-483c-a1f2-f447bb7aabf0.jpg",
+  "anpr_numplate_photo_path": null
+}

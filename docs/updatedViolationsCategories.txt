@@ -1,0 +1,24 @@
+Violation Category: 
+1. (UNKNOWN)
+-> AFR/APL
+-> Without number plate
+-> Not in Database (Provincial Diff.)
+-> Misread Numplate it will be detect through CAD action remarks (Blurred images)
+
+
+2. (Arming)
+-> General Arming (Manual Arming on request)
+-> Govt. Arming (All gov. arming numplate for e.g. GS, GP, SP, GU etc.)
+
+3. (CRO)
+-> CRO listing (Arming records with Criminal ID) (Arming)
+-> CTD Library (GreyBook, RedBook, BlackBook etc)
+-> Balochistan CRO Library
+-> AVLC (WANTED, Criminal) arming Library
+Please add the remaining categories as per HCM
+
+
+Change Request:
+1. Change Icon of PO on GIS.
+2. fetching PO/Rescue Location on time period base (after every 30 sec fetch live location of PO) not radius base.
+3. Removing card details from APK and replace them with proper violation badge

@@ -1,0 +1,49 @@
+{
+  "params": {
+    "method": "OnEventNotify",
+    "params": {
+      "ability": "1",
+      "events": [
+        {
+          "alarmtriggerStrore": null,
+          "attribute": "{\"alarmId\":\"A59479BC-FAF6-1F4E-8834-03723C5989A4_377966409\",\"controlId\":\"377966409\",\"controlName\":\"All criminals\",\"controlUsername\":\"admin\",\"controlReason\":\"1\",\"cameraIndexCode\":\"6cff12c5fb7d4f6dbacb8d95903682bc\",\"cameraName\":\"(S288) Lcky Str Loc C FR2\",\"crossingIndexCode\":\"\",\"crossingName\":\"\",\"traceUuid\":\"A59479BC-FAF6-1F4E-8834-03723C5989A4\",\"bkgPicUrl\":\"http://10.0.3.65:6120/pic?460C201F0E90010EFB3E*hcs6bbc0dcd763c40ce82025/234/19694;175765846575242790880?pic*105100590*407312*437*460C201F0E90010EFB3E-2*1757658542\",\"bkgPicUrlBak\":null,\"facePicUrl\":\"http://10.0.3.65:6120/pic?460C201F0E90010EFB3E*hcs6bbc0dcd763c40ce82025/234/19694;175765846575242790880?pic*105079760*20830*436*460C201F0E90010EFB3E-2*1757658542\",\"facePicUrlBak\":null,\"age\":47,\"gender\":\"unknown\",\"glass\":\"no\",\"smile\":\"no\",\"ethnic\":null,\"alarmTime\":\"2025-09-12T11:28:59.000+05:00\",\"alarmTimezone\":null,\"alarmTimeUtc\":null,\"alarmTimeLocal\":null,\"createTime\":\"2025-09-12T11:29:03.583+05:00\",\"updateTime\":\"2025-09-12T11:29:03.583+05:00\",\"alarmHumanSize\":1,\"status\":0,\"msg\":null,\"confirmHumanId\":null,\"confirmListLibId\":null,\"humanId\":\"0353_8EX_q6E8q8\",\"humanIdOriginal\":null,\"similarity\":0.820764,\"humanName\":\"MISZarena\",\"listLibId\":\"2FOVWV7\",\"timesstamp\":\"\",\"recvTime\":\"2025-09-12T11:29:02.343+05:00\",\"sendTime\":\"2025-09-12T11:29:02.344+05:00\",\"aitRecvTime\":\"\",\"archivedFlag\":null,\"uuid\":null,\"notificationId\":null,\"rxsfyqid\":\"\",\"zdrId\":null,\"gzjb\":null,\"alarmHumans\":[{\"alarmHumanId\":\"5a22a6b1047040668beca55893dbd139\",\"alarmId\":null,\"humanIdOriginal\":null,\"humanId\":\"0353_8EX_q6E8q8\",\"picId\":null,\"alarmNo\":0,\"listLibId\":\"2FOVWV7\",\"listLibName\":\"CRO 17-1-25\",\"listLibType\":null,\"listLibTags\":\"null\",\"similarity\":0.820764,\"bkgPicUrl\":\"http://10.0.3.65:6120/pic?0E08607F0D70CE072260*hcs6bbc0dcd763c40ce82025/345/20687;175628512686456476701?pic*467883850*1090640*1597*0E08607F0D70CE072260-2*1756285255\",\"facePicUrl\":\"http://10.0.3.65:6120/pic?0E08607F0D70CE072260*hcs6bbc0dcd763c40ce82025/345/20687;175628512686456476701?pic*467883850*1090640*1597*0E08607F0D70CE072260-2*1756285255\",\"bkgPicUrlBak\":null,\"facePicUrlBak\":null,\"humanName\":\"MISZarena\",\"address\":\"\",\"bornTime\":\"\",\"certificateType\":990,\"certificateNumber\":\"636389\",\"gender\":\"\",\"province\":\"\",\"city\":\"\",\"residenceCountyCode\":null,\"managePolice\":null,\"policePhone\":null,\"caseCode\":null,\"age\":null,\"nation\":null,\"linkVehicleId\":\"\",\"plateNo\":\"\",\"supplementalHuman\":null,\"rxsfyqId\":\"\",\"zdrId\":\"\",\"extHumanId\":\"\",\"gksy\":null,\"zdrLab\":null,\"gzjb\":\"\",\"quality\":0,\"qualitySimilarityStr\":null,\"qualitySimilarity\":null}],\"rect\":{\"x\":0.754,\"width\":0.062,\"y\":0.377,\"height\":0.109},\"deployType\":\"iface\",\"faceSourceId\":\"\",\"vehicleSeat\":\"\",\"latitude\":\"\",\"longitude\":\"\",\"ipAddress\":\"172.17.1.108\"}",
+          "componentId": "iface",
+          "data": { "deployLevel": "m", "extends": null },
+          "deploySubType": "1",
+          "deploymentId": "377966409",
+          "deploymentName": "All criminals",
+          "eventConfirmStatus": null,
+          "eventId": "A59479BC-FAF6-1F4E-8834-03723C5989A4_377966409",
+          "eventLvl": null,
+          "eventObjectiveIndexCode": "2FOVWV7",
+          "eventOjectiveName": "Batch 2,FOTH SCHEDULARS CTD,CRO 17-1-25,DFL WATCHLIST,SOCIALMEDIA CTD,REDBOOK CTD,GREYBOOK CTD,BLACKBOOKCTD",
+          "eventType": 3271561217,
+          "happenTime": "2025-09-12T11:28:59.000+05:00",
+          "hexEventType": "0x00000000c3001001",
+          "refrencePicUrl": "http://10.0.3.65:6120/pic?0E08607F0D70CE072260*hcs6bbc0dcd763c40ce82025/345/20687;175628512686456476701?pic*467883850*1090640*1597*0E08607F0D70CE072260-2*1756285255",
+          "remark": null,
+          "similarity": "0.820764",
+          "snappedPicUrl": "http://10.0.3.65:6120/pic?460C201F0E90010EFB3E*hcs6bbc0dcd763c40ce82025/234/19694;175765846575242790880?pic*105079760*20830*436*460C201F0E90010EFB3E-2*1757658542",
+          "sourceUuid": "A59479BC-FAF6-1F4E-8834-03723C5989A4_377966409",
+          "srcIndex": "6cff12c5fb7d4f6dbacb8d95903682bc",
+          "srcName": "(S288) Lcky Str Loc C FR2",
+          "srcParentIndex": null,
+          "srcType": "CAMERA",
+          "status": 0,
+          "strEventType": "1",
+          "tags": [
+            { "name": "{姓名}", "value": "MISZarena" },
+            { "name": "{抓拍设备}", "value": "(S288) Lcky Str Loc C FR2" },
+            { "name": "{抓拍时间}", "value": "2025-09-12 11:28:59" },
+            { "name": "{布控名称}", "value": "All criminals" },
+            { "name": "{相似度}", "value": "0.820764" }
+          ],
+          "timeout": -1,
+          "transInfo": null
+        }
+      ],
+      "quids": ["CPO Operator", "cpo", "admin"],
+      "sendTime": "2025-09-12T11:28:59.000+05:00"
+    }
+  }
+}

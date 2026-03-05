@@ -1,0 +1,2093 @@
+{
+	"info": {
+		"_postman_id": "e2402bb4-c9f3-4fd8-b9d4-38baab12ecff",
+		"name": "SafeCity API CPO",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "27166955"
+	},
+	"item": [
+		{
+			"name": "Violations Fetch",
+			"item": [
+				{
+					"name": "CRO Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"method\": \"OnEventNotify\",\r\n    \"params\": {\r\n        \"ability\": \"1\",\r\n        \"events\": [\r\n            {\r\n                \"alarmtriggerStrore\": null,\r\n                \"attribute\": \"{\\\"alarmId\\\":\\\"B4532D75-604F-114A-9E21-D1918D2DA786_377966409\\\",\\\"controlId\\\":\\\"377966409\\\",\\\"controlName\\\":\\\"All criminals\\\",\\\"controlUsername\\\":\\\"admin\\\",\\\"controlReason\\\":\\\"1\\\",\\\"cameraIndexCode\\\":\\\"f5d63c5da8124040a86e6ca964842be1\\\",\\\"cameraName\\\":\\\"II CHN Road-Lakhani Chowk FR-2\\\",\\\"crossingIndexCode\\\":\\\"\\\",\\\"crossingName\\\":\\\"\\\",\\\"traceUuid\\\":\\\"B4532D75-604F-114A-9E21-D1918D2DA786\\\",\\\"bkgPicUrl\\\":\\\"http://10.0.3.65:6120/pic?1A01E02205D0E40DF56D*hcs6bbc0dcd763c40ce82025/234/19694;175482221844047963482?pic*1499441398*202658*12530*1A01E02205D0E40DF56D-2*1754872432\\\",\\\"bkgPicUrlBak\\\":null,\\\"facePicUrl\\\":\\\"http://10.0.3.65:6120/pic?1A01E02205D0E40DF56D*hcs6bbc0dcd763c40ce82025/234/19694;175482221844047963482?pic*1499429735*11663*12529*1A01E02205D0E40DF56D-2*1754872432\\\",\\\"facePicUrlBak\\\":null,\\\"age\\\":22,\\\"gender\\\":\\\"male\\\",\\\"glass\\\":\\\"no\\\",\\\"smile\\\":\\\"no\\\",\\\"ethnic\\\":null,\\\"alarmTime\\\":\\\"2025-08-11T14:01:53.000+05:00\\\",\\\"alarmTimezone\\\":null,\\\"alarmTimeUtc\\\":null,\\\"alarmTimeLocal\\\":null,\\\"createTime\\\":\\\"2025-08-11T05:33:52.703+05:00\\\",\\\"updateTime\\\":\\\"2025-08-11T05:33:52.703+05:00\\\",\\\"alarmHumanSize\\\":5,\\\"status\\\":0,\\\"msg\\\":null,\\\"confirmHumanId\\\":null,\\\"confirmListLibId\\\":null,\\\"humanId\\\":\\\"0870_8IX_E668q\\\",\\\"humanIdOriginal\\\":null,\\\"similarity\\\":0.670806,\\\"humanName\\\":\\\"ShahzadAhmed\\\",\\\"listLibId\\\":\\\"2FOVWV7\\\",\\\"timesstamp\\\":\\\"\\\",\\\"recvTime\\\":\\\"2025-08-11T05:33:52.147+05:00\\\",\\\"sendTime\\\":\\\"2025-08-11T05:33:52.206+05:00\\\",\\\"aitRecvTime\\\":\\\"\\\",\\\"archivedFlag\\\":null,\\\"uuid\\\":null,\\\"notificationId\\\":null,\\\"rxsfyqid\\\":\\\"\\\",\\\"zdrId\\\":null,\\\"gzjb\\\":null,\\\"alarmHumans\\\":[{\\\"alarmHumanId\\\":\\\"2e305d7f4f344fc4909801a666dad542\\\",\\\"alarmId\\\":null,\\\"humanIdOriginal\\\":null,\\\"humanId\\\":\\\"0870_8IX_E668q\\\",\\\"picId\\\":null,\\\"alarmNo\\\":0,\\\"listLibId\\\":\\\"2FOVWV7\\\",\\\"listLibName\\\":\\\"CRO 17-1-25\\\",\\\"listLibType\\\":null,\\\"listLibTags\\\":\\\"null\\\",\\\"similarity\\\":0.670806,\\\"bkgPicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*712586001*42920*4796*2A0050F40B60FE0A9F19-2*1737195470\\\",\\\"facePicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*712586001*42920*4796*2A0050F40B60FE0A9F19-2*1737195470\\\",\\\"bkgPicUrlBak\\\":null,\\\"facePicUrlBak\\\":null,\\\"humanName\\\":\\\"ShahzadAhmed\\\",\\\"address\\\":\\\"\\\",\\\"bornTime\\\":\\\"\\\",\\\"certificateType\\\":990,\\\"certificateNumber\\\":\\\"23068\\\",\\\"gender\\\":\\\"\\\",\\\"province\\\":\\\"\\\",\\\"city\\\":\\\"\\\",\\\"residenceCountyCode\\\":null,\\\"managePolice\\\":null,\\\"policePhone\\\":null,\\\"caseCode\\\":null,\\\"age\\\":null,\\\"nation\\\":null,\\\"linkVehicleId\\\":\\\"\\\",\\\"plateNo\\\":\\\"\\\",\\\"supplementalHuman\\\":null,\\\"rxsfyqId\\\":\\\"\\\",\\\"zdrId\\\":\\\"\\\",\\\"extHumanId\\\":\\\"\\\",\\\"gksy\\\":null,\\\"zdrLab\\\":null,\\\"gzjb\\\":\\\"\\\",\\\"quality\\\":0,\\\"qualitySimilarityStr\\\":null,\\\"qualitySimilarity\\\":null},{\\\"alarmHumanId\\\":\\\"a12b8ecb6b994edda613bf67a3ce5614\\\",\\\"alarmId\\\":null,\\\"humanIdOriginal\\\":null,\\\"humanId\\\":\\\"0114_8I6_C6Q8I6\\\",\\\"picId\\\":null,\\\"alarmNo\\\":1,\\\"listLibId\\\":\\\"2FOVWV7\\\",\\\"listLibName\\\":\\\"CRO 17-1-25\\\",\\\"listLibType\\\":null,\\\"listLibTags\\\":\\\"null\\\",\\\"similarity\\\":0.592681,\\\"bkgPicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*448076794*30024*3214*2A0050F40B60FE0A9F19-2*1737195420\\\",\\\"facePicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*448076794*30024*3214*2A0050F40B60FE0A9F19-2*1737195420\\\",\\\"bkgPicUrlBak\\\":null,\\\"facePicUrlBak\\\":null,\\\"humanName\\\":\\\"Dedarhussain\\\",\\\"address\\\":\\\"\\\",\\\"bornTime\\\":\\\"\\\",\\\"certificateType\\\":990,\\\"certificateNumber\\\":\\\"225700\\\",\\\"gender\\\":\\\"\\\",\\\"province\\\":\\\"\\\",\\\"city\\\":\\\"\\\",\\\"residenceCountyCode\\\":null,\\\"managePolice\\\":null,\\\"policePhone\\\":null,\\\"caseCode\\\":null,\\\"age\\\":null,\\\"nation\\\":null,\\\"linkVehicleId\\\":\\\"\\\",\\\"plateNo\\\":\\\"\\\",\\\"supplementalHuman\\\":null,\\\"rxsfyqId\\\":\\\"\\\",\\\"zdrId\\\":\\\"\\\",\\\"extHumanId\\\":\\\"\\\",\\\"gksy\\\":null,\\\"zdrLab\\\":null,\\\"gzjb\\\":\\\"\\\",\\\"quality\\\":0,\\\"qualitySimilarityStr\\\":null,\\\"qualitySimilarity\\\":null},{\\\"alarmHumanId\\\":\\\"4a841e18b97048bf8e4544c3fe9a08a5\\\",\\\"alarmId\\\":null,\\\"humanIdOriginal\\\":null,\\\"humanId\\\":\\\"0019_8IS_S668qI\\\",\\\"picId\\\":null,\\\"alarmNo\\\":2,\\\"listLibId\\\":\\\"2FOVWV7\\\",\\\"listLibName\\\":\\\"CRO 17-1-25\\\",\\\"listLibType\\\":null,\\\"listLibTags\\\":\\\"null\\\",\\\"similarity\\\":0.572488,\\\"bkgPicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*599782328*97116*3982*2A0050F40B60FE0A9F19-2*1737195463\\\",\\\"facePicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*599782328*97116*3982*2A0050F40B60FE0A9F19-2*1737195463\\\",\\\"bkgPicUrlBak\\\":null,\\\"facePicUrlBak\\\":null,\\\"humanName\\\":\\\"AbdulMajeed\\\",\\\"address\\\":\\\"\\\",\\\"bornTime\\\":\\\"\\\",\\\"certificateType\\\":990,\\\"certificateNumber\\\":\\\"230442\\\",\\\"gender\\\":\\\"\\\",\\\"province\\\":\\\"\\\",\\\"city\\\":\\\"\\\",\\\"residenceCountyCode\\\":null,\\\"managePolice\\\":null,\\\"policePhone\\\":null,\\\"caseCode\\\":null,\\\"age\\\":null,\\\"nation\\\":null,\\\"linkVehicleId\\\":\\\"\\\",\\\"plateNo\\\":\\\"\\\",\\\"supplementalHuman\\\":null,\\\"rxsfyqId\\\":\\\"\\\",\\\"zdrId\\\":\\\"\\\",\\\"extHumanId\\\":\\\"\\\",\\\"gksy\\\":null,\\\"zdrLab\\\":null,\\\"gzjb\\\":\\\"\\\",\\\"quality\\\":0,\\\"qualitySimilarityStr\\\":null,\\\"qualitySimilarity\\\":null},{\\\"alarmHumanId\\\":\\\"be287c01f60e44018758dcb2dd635ece\\\",\\\"alarmId\\\":null,\\\"humanIdOriginal\\\":null,\\\"humanId\\\":\\\"0082_8IC_N6q8qX\\\",\\\"picId\\\":null,\\\"alarmNo\\\":3,\\\"listLibId\\\":\\\"2FOVWV7\\\",\\\"listLibName\\\":\\\"CRO 17-1-25\\\",\\\"listLibType\\\":null,\\\"listLibTags\\\":\\\"null\\\",\\\"similarity\\\":0.517914,\\\"bkgPicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*795215321*88693*5332*2A0050F40B60FE0A9F19-2*1737195502\\\",\\\"facePicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*795215321*88693*5332*2A0050F40B60FE0A9F19-2*1737195502\\\",\\\"bkgPicUrlBak\\\":null,\\\"facePicUrlBak\\\":null,\\\"humanName\\\":\\\"JanMuhammad\\\",\\\"address\\\":\\\"\\\",\\\"bornTime\\\":\\\"\\\",\\\"certificateType\\\":990,\\\"certificateNumber\\\":\\\"233178\\\",\\\"gender\\\":\\\"\\\",\\\"province\\\":\\\"\\\",\\\"city\\\":\\\"\\\",\\\"residenceCountyCode\\\":null,\\\"managePolice\\\":null,\\\"policePhone\\\":null,\\\"caseCode\\\":null,\\\"age\\\":null,\\\"nation\\\":null,\\\"linkVehicleId\\\":\\\"\\\",\\\"plateNo\\\":\\\"\\\",\\\"supplementalHuman\\\":null,\\\"rxsfyqId\\\":\\\"\\\",\\\"zdrId\\\":\\\"\\\",\\\"extHumanId\\\":\\\"\\\",\\\"gksy\\\":null,\\\"zdrLab\\\":null,\\\"gzjb\\\":\\\"\\\",\\\"quality\\\":0,\\\"qualitySimilarityStr\\\":null,\\\"qualitySimilarity\\\":null},{\\\"alarmHumanId\\\":\\\"05abaa708f9443ff8e6b37a10c6d030a\\\",\\\"alarmId\\\":null,\\\"humanIdOriginal\\\":null,\\\"humanId\\\":\\\"0707_8IN_C6I8q6\\\",\\\"picId\\\":null,\\\"alarmNo\\\":4,\\\"listLibId\\\":\\\"2FOVWV7\\\",\\\"listLibName\\\":\\\"CRO 17-1-25\\\",\\\"listLibType\\\":null,\\\"listLibTags\\\":\\\"null\\\",\\\"similarity\\\":0.480307,\\\"bkgPicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*826354133*30324*5515*2A0050F40B60FE0A9F19-2*1737195504\\\",\\\"facePicUrl\\\":\\\"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*826354133*30324*5515*2A0050F40B60FE0A9F19-2*1737195504\\\",\\\"bkgPicUrlBak\\\":null,\\\"facePicUrlBak\\\":null,\\\"humanName\\\":\\\"MuhammadAli\\\",\\\"address\\\":\\\"\\\",\\\"bornTime\\\":\\\"\\\",\\\"certificateType\\\":990,\\\"certificateNumber\\\":\\\"232710\\\",\\\"gender\\\":\\\"\\\",\\\"province\\\":\\\"\\\",\\\"city\\\":\\\"\\\",\\\"residenceCountyCode\\\":null,\\\"managePolice\\\":null,\\\"policePhone\\\":null,\\\"caseCode\\\":null,\\\"age\\\":null,\\\"nation\\\":null,\\\"linkVehicleId\\\":\\\"\\\",\\\"plateNo\\\":\\\"\\\",\\\"supplementalHuman\\\":null,\\\"rxsfyqId\\\":\\\"\\\",\\\"zdrId\\\":\\\"\\\",\\\"extHumanId\\\":\\\"\\\",\\\"gksy\\\":null,\\\"zdrLab\\\":null,\\\"gzjb\\\":\\\"\\\",\\\"quality\\\":0,\\\"qualitySimilarityStr\\\":null,\\\"qualitySimilarity\\\":null}],\\\"rect\\\":{\\\"x\\\":0.545,\\\"width\\\":0.062,\\\"y\\\":0.896,\\\"height\\\":0.101},\\\"deployType\\\":\\\"iface\\\",\\\"faceSourceId\\\":\\\"\\\",\\\"vehicleSeat\\\":\\\"\\\",\\\"latitude\\\":\\\"24.8499570\\\",\\\"longitude\\\":\\\"67.0099621\\\",\\\"ipAddress\\\":\\\"172.31.3.165\\\"}\",\r\n                \"componentId\": \"iface\",\r\n                \"data\": {\r\n                    \"deployLevel\": \"m\",\r\n                    \"extends\": null\r\n                },\r\n                \"deploySubType\": \"1\",\r\n                \"deploymentId\": \"377966409\",\r\n                \"deploymentName\": \"All criminals\",\r\n                \"eventConfirmStatus\": null,\r\n                \"eventId\": \"B4532D75-604F-114A-9E21-D1918D2DA786_377966409\",\r\n                \"eventLvl\": null,\r\n                \"eventObjectiveIndexCode\": \"2FOVWV7,2FOVWV7,2FOVWV7,2FOVWV7,2FOVWV7\",\r\n                \"eventOjectiveName\": \"Batch 2,FOTH SCHEDULARS CTD,CRO 17-1-25,DFL WATCHLIST,SOCIALMEDIA CTD,REDBOOK CTD,GREYBOOK CTD,BLACKBOOKCTD\",\r\n                \"eventType\": 3271561217,\r\n                \"happenTime\": \"2025-08-11T14:02:53.000+05:00\",\r\n                \"hexEventType\": \"0x00000000c3001001\",\r\n                \"refrencePicUrl\": \"http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*712586001*42920*4796*2A0050F40B60FE0A9F19-2*1737195470,http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*448076794*30024*3214*2A0050F40B60FE0A9F19-2*1737195420,http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*599782328*97116*3982*2A0050F40B60FE0A9F19-2*1737195463,http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*795215321*88693*5332*2A0050F40B60FE0A9F19-2*1737195502,http://10.0.3.65:6120/pic?2A0050F40B60FE0A9F19*hcs6bbc0dcd763c40ce82025/345/20687;1737195253446168643?pic*826354133*30324*5515*2A0050F40B60FE0A9F19-2*1737195504\",\r\n                \"remark\": null,\r\n                \"similarity\": \"0.670806,0.592681,0.572488,0.517914,0.480307\",\r\n                \"snappedPicUrl\": \"http://10.0.3.65:6120/pic?1A01E02205D0E40DF56D*hcs6bbc0dcd763c40ce82025/234/19694;175482221844047963482?pic*1499429735*11663*12529*1A01E02205D0E40DF56D-2*1754872432\",\r\n                \"sourceUuid\": \"B4532D75-604F-114A-9E21-D1918D2DA786_377966409\",\r\n                \"srcIndex\": \"f5d63c5da8124040a86e6ca964842be1\",\r\n                \"srcName\": \"II CHN Road-Lakhani Chowk FR-2\",\r\n                \"srcParentIndex\": null,\r\n                \"srcType\": \"CAMERA\",\r\n                \"status\": 0,\r\n                \"strEventType\": \"1\",\r\n                \"tags\": [\r\n                    {\r\n                        \"name\": \"{å§“å}\",\r\n                        \"value\": \"ShahzadAhmed\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{æŠ“æ‹è®¾å¤‡}\",\r\n                        \"value\": \"II CHN Road-Lakhani Chowk FR-2\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{æŠ“æ‹æ—¶é—´}\",\r\n                        \"value\": \"2025-08-11 05:33:53\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{å¸ƒæŽ§åç§°}\",\r\n                        \"value\": \"All criminals\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{ç›¸ä¼¼åº¦}\",\r\n                        \"value\": \"0.670806\"\r\n                    }\r\n                ],\r\n                \"timeout\": -1,\r\n                \"transInfo\": null\r\n            }\r\n        ],\r\n        \"quids\": [\r\n            \"admin\"\r\n        ],\r\n        \"sendTime\": \"2025-08-11T05:33:53.000+05:00\"\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_BASE_URL}}/api/event-feed",
+							"host": [
+								"{{API_BASE_URL}}"
+							],
+							"path": [
+								"api",
+								"event-feed"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ANPR Feed HIk",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"method\": \"OnEventNotify\",\r\n    \"params\": {\r\n        \"ability\": \"3\",\r\n        \"events\": [\r\n            {\r\n                \"alarmtriggerStrore\": null,\r\n                \"attribute\": \"{\\\"vehicleColor\\\":\\\"black\\\",\\\"passId\\\":\\\"953CFE64-391F-E54B-82E2-E33040D161F7\\\",\\\"sequenceId\\\":\\\"953CFE64-391F-E54B-82E2-E33040D161F7\\\",\\\"vehicleType\\\":\\\"black\\\",\\\"plateColor\\\":\\\"other\\\"}\",\r\n                \"componentId\": \"ivehicle\",\r\n                \"data\": {\r\n                    \"deployLevel\": \"m\",\r\n                    \"extends\": \"{\\\"libCode\\\":\\\"2USBwRO\\\",\\\"libName\\\":\\\"erv testing\\\"}\",\r\n                    \"libCode\": \"2USBwRO\",\r\n                    \"libName\": \"erv testing\"\r\n                },\r\n                \"deploySubType\": \"3\",\r\n                \"deploymentId\": \"ivehicle_1a5dd3190941440a9eb2cf00ae0b3640\",\r\n                \"deploymentName\": \"Vehicle Deploy\",\r\n                \"eventConfirmStatus\": null,\r\n                \"eventId\": \"2c67883c533f40a5aa8ed5de0463e0a8\",\r\n                \"eventLvl\": null,\r\n                \"eventObjectiveIndexCode\": \"SPB930\",\r\n                \"eventOjectiveName\": \"SPB930\",\r\n                \"eventType\": 3271565313,\r\n                \"happenTime\": \"2025-08-11T14:47:28.093+05:00\",\r\n                \"hexEventType\": \"0x00000000c3002001\",\r\n                \"refrencePicUrl\": null,\r\n                \"remark\": null,\r\n                \"similarity\": null,\r\n                \"snappedPicUrl\": \"7F5B8BB1-B311-AF4A-AA0F-BE4D5C7AAD88\",\r\n                \"sourceUuid\": null,\r\n                \"srcIndex\": \"ce8ae8f91f334d9099984bdd81b8c156\",\r\n                \"srcName\": \"Karachi Press Club\", // update this location name which is existing on your system\r\n                \"srcParentIndex\": null,\r\n                \"srcType\": \"CROSS\",\r\n                \"status\": 0,\r\n                \"strEventType\": \"3\",\r\n                \"tags\": [\r\n                    {\r\n                        \"name\": \"{车牌号码}\",\r\n                        \"value\": \"SPB930\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{车速}\",\r\n                        \"value\": \"0km/h\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{过车时间}\",\r\n                        \"value\": \"2025-08-11 11:47:28\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{plateNo}\",\r\n                        \"value\": \"SPB930\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{方向名称}\",\r\n                        \"value\": \"Unknown\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{direction}\",\r\n                        \"value\": \"Unknown\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{车道名称}\",\r\n                        \"value\": \"null\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{lane}\",\r\n                        \"value\": \"null\"\r\n                    },\r\n                    {\r\n                        \"name\": \"{卡口名称}\",\r\n                        \"value\": \"Karachi Press Club\"\r\n                    }\r\n                ],\r\n                \"timeout\": -1,\r\n                \"transInfo\": \"{\\\"sendTime\\\":\\\"2025-08-11T11:47:26.772+05:00\\\",\\\"channelID\\\":1,\\\"channelName\\\":\\\"Karachi Press Club ANPR-1\\\",\\\"dataType\\\":\\\"vehicle\\\",\\\"dateTime\\\":\\\"2025-08-11T11:47:28.093+05:00\\\",\\\"eventDescription\\\":\\\"vehicleAlarmResult\\\",\\\"eventType\\\":\\\"vehicleAlarmResult\\\",\\\"ipAddress\\\":\\\"172.17.1.164\\\",\\\"portNo\\\":8000,\\\"recvTime\\\":\\\"2025-08-11T11:47:26.769+05:00\\\",\\\"vehicleAlarmResult\\\":[{\\\"target\\\":[{\\\"rect\\\":{\\\"height\\\":0.0,\\\"width\\\":0.0,\\\"x\\\":0.0,\\\"y\\\":0.0},\\\"vehicle\\\":{\\\"country\\\":{\\\"value\\\":87},\\\"dangmark\\\":{\\\"value\\\":\\\"no\\\"},\\\"envprosign\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"isMainVehicle\\\":\\\"true\\\",\\\"pendant\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"pilotSafebelt\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"pilotSunvisor\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"plateArea\\\":{\\\"value\\\":0},\\\"plateColor\\\":{\\\"value\\\":\\\"other\\\"},\\\"plateNo\\\":{\\\"confidence\\\":100.0,\\\"value\\\":\\\"SPB930\\\"},\\\"plateRect\\\":{\\\"height\\\":0.021,\\\"width\\\":0.034,\\\"x\\\":0.521,\\\"y\\\":0.357},\\\"plateType\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"uphone\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"vehicleColor\\\":{\\\"value\\\":\\\"black\\\"},\\\"vehicleHead\\\":{\\\"value\\\":\\\"forward\\\"},\\\"vehicleLogo\\\":{\\\"value\\\":\\\"1782\\\"},\\\"vehicleModel\\\":{\\\"value\\\":\\\"0\\\"},\\\"vehicleSubLogo\\\":{\\\"value\\\":\\\"0\\\"},\\\"vehicleType\\\":{\\\"value\\\":\\\"SUVMPV\\\"},\\\"vicePilotSafebelt\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"vicePilotSunvisor\\\":{\\\"value\\\":\\\"unknown\\\"}},\\\"vehicleInfo\\\":{\\\"color\\\":\\\"black\\\",\\\"colorDepth\\\":\\\"2\\\",\\\"index\\\":2767,\\\"length\\\":0,\\\"tollRoadVehicleSeries\\\":1,\\\"tollRoadVehicleType\\\":1,\\\"vehicleLogoRecog\\\":1782}}],\\\"targetAttrs\\\":{\\\"areaCode\\\":\\\"1e9242c9273348e0a07fc862a09144ce\\\",\\\"cameraAddress\\\":\\\"Karachi Press Club ANPR-1\\\",\\\"cameraIndexCode\\\":\\\"81533ee1f1ad471896b45fc3585538b7\\\",\\\"cameraName\\\":\\\"Karachi Press Club ANPR-1\\\",\\\"cameraType\\\":\\\"COMMON\\\",\\\"cascade\\\":\\\"0\\\",\\\"crossingExternalCode\\\":\\\"ff733f5c09cd46a68a155b70fd02bc1b\\\",\\\"crossingId\\\":\\\"41\\\",\\\"crossingIndexCode\\\":\\\"ce8ae8f91f334d9099984bdd81b8c156\\\",\\\"crossingLatitude\\\":\\\"24.855220722\\\",\\\"crossingLongitude\\\":\\\"67.026302444\\\",\\\"crossingName\\\":\\\"Karachi Press Club\\\",\\\"dataAnalysis\\\":0,\\\"deviceIndexCode\\\":\\\"bc2b36b417de4368b6b28492adfab9f6\\\",\\\"deviceLatitude\\\":\\\"\\\",\\\"deviceLongitude\\\":\\\"\\\",\\\"deviceName\\\":\\\"Karachi Press Club ANPR-01\\\",\\\"deviceType\\\":\\\"100001\\\",\\\"directionIndex\\\":\\\"unknown\\\",\\\"imageServerCode\\\":\\\"\\\",\\\"laneNo\\\":1,\\\"latitude\\\":\\\"24.85522072\\\",\\\"longitude\\\":\\\"67.02630244\\\",\\\"passID\\\":\\\"953CFE64-391F-E54B-82E2-E33040D161F7\\\",\\\"passTime\\\":\\\"2025-08-11T11:47:28.093+05:00\\\",\\\"picServerIndexCode\\\":\\\"7233e9c7-a308-4531-87a5-63d3ae614278\\\",\\\"platePicUrl\\\":\\\"BADA781F-D9E8-7844-9D03-6EFF6428880E\\\",\\\"recognitionSign\\\":1,\\\"regionIndexCode\\\":\\\"1e9242c9273348e0a07fc862a09144ce\\\",\\\"uuid\\\":\\\"20250811114728872001EIFLvSyXTuRbFk1xsg4BolXCqwI6BMQAdFcleONTNrt\\\",\\\"vehicleBackgroundImageResolution\\\":{\\\"height\\\":1632,\\\"width\\\":2560},\\\"vehicleColorDepth\\\":\\\"2\\\",\\\"vehicleLen\\\":0,\\\"vehicleSpeed\\\":0,\\\"alarmID\\\":\\\"ivehicle_1a5dd3190941440a9eb2cf00ae0b3640\\\",\\\"libCode\\\":null,\\\"alarmType\\\":\\\"555\\\",\\\"violativeAction\\\":\\\"555\\\"},\\\"targetPicUrl\\\":\\\"7F5B8BB1-B311-AF4A-AA0F-BE4D5C7AAD88\\\",\\\"taskID\\\":\\\"1\\\",\\\"vehiclePositionControl\\\":0}]}\"\r\n            }\r\n        ],\r\n        \"quids\": [\r\n            \"user1\",\r\n            \"PS-Artillery\",\r\n            \"Traffic\",\r\n            \"admin\"\r\n        ],\r\n        \"sendTime\": \"2025-08-11T11:47:28.093+05:00\"\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_BASE_URL}}/api/event-feed",
+							"host": [
+								"{{API_BASE_URL}}"
+							],
+							"path": [
+								"api",
+								"event-feed"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ANPR Request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"alarmtriggerStrore\": null,\r\n    \"attribute\": \"{\\\"vehicleColor\\\":\\\"gray\\\",\\\"passId\\\":\\\"61E64232-2F67-C24A-9A52-FF8F6463BBF9\\\",\\\"sequenceId\\\":\\\"61E64232-2F67-C24A-9A52-FF8F6463BBF9\\\",\\\"vehicleType\\\":\\\"gray\\\",\\\"plateColor\\\":\\\"other\\\"}\",\r\n    \"componentId\": \"ivehicle\",\r\n    \"data\": {\r\n        \"deployLevel\": \"m\",\r\n        \"extends\": \"{\\\"libCode\\\":\\\"2USBwRO\\\",\\\"libName\\\":\\\"erv testing\\\"}\",\r\n        \"libCode\": \"2USBwRO\",\r\n        \"libName\": \"erv testing\"\r\n    },\r\n    \"deploySubType\": \"3\",\r\n    \"deploymentId\": \"ivehicle_1a5dd3190941440a9eb2cf00ae0b3640\",\r\n    \"deploymentName\": \"Vehicle Deploy\",\r\n    \"eventConfirmStatus\": null,\r\n    \"eventId\": \"c23ecb22551a4d2a98be99de5b66d498\",\r\n    \"eventLvl\": null,\r\n    \"eventObjectiveIndexCode\": \"ATL644\",\r\n    \"eventOjectiveName\": \"ATL644\",\r\n    \"eventType\": 3271565313,\r\n    \"happenTime\": \"2025-08-01T16:48:01.303+05:00\",\r\n    \"hexEventType\": \"0x00000000c3002001\",\r\n    \"refrencePicUrl\": null,\r\n    \"remark\": null,\r\n    \"similarity\": null,\r\n    \"snappedPicUrl\": \"http://10.0.3.65:6120/pic?E208D0120C40E801B1C7*hcs6bbc0dcd763c40ce82025/234/19694;175404324010612858328?pic*1216778201*256837*6945*E208D0120C40E801B1C7-2*1754048861\",\r\n    \"sourceUuid\": null,\r\n    \"srcIndex\": \"ce7c7f863af240079a53fe1b87257196\",\r\n    \"srcName\": \"I.I.Chindrigar road Lakhani Chowk\",\r\n    \"srcParentIndex\": null,\r\n    \"srcType\": \"CROSS\",\r\n    \"status\": 0,\r\n    \"strEventType\": \"3\",\r\n    \"tags\": [\r\n        {\r\n            \"name\": \"{è½¦ç‰Œå·ç }\",\r\n            \"value\": \"ATL644\"\r\n        },\r\n        {\r\n            \"name\": \"{è½¦é€Ÿ}\",\r\n            \"value\": \"0km/h\"\r\n        },\r\n        {\r\n            \"name\": \"{è¿‡è½¦æ—¶é—´}\",\r\n            \"value\": \"2025-08-01 16:48:01\"\r\n        },\r\n        {\r\n            \"name\": \"{plateNo}\",\r\n            \"value\": \"ATL644\"\r\n        },\r\n        {\r\n            \"name\": \"{æ–¹å‘åç§°}\",\r\n            \"value\": \"Unknown\"\r\n        },\r\n        {\r\n            \"name\": \"{direction}\",\r\n            \"value\": \"Unknown\"\r\n        },\r\n        {\r\n            \"name\": \"{è½¦é“åç§°}\",\r\n            \"value\": \"null\"\r\n        },\r\n        {\r\n            \"name\": \"{lane}\",\r\n            \"value\": \"null\"\r\n        },\r\n        {\r\n            \"name\": \"{å¡å£åç§°}\",\r\n            \"value\": \"I.I.Chindrigar road Lakhani Chowk\"\r\n        }\r\n    ],\r\n    \"timeout\": -1,\r\n    \"transInfo\": \"{\\\"sendTime\\\":\\\"2025-08-01T16:47:40.482+05:00\\\",\\\"picUploadInterval\\\":\\\"13\\\",\\\"channelID\\\":1,\\\"channelName\\\":\\\"II CHN Road-Lakhani Chowk ANPR-1\\\",\\\"dataType\\\":\\\"vehicle\\\",\\\"dateTime\\\":\\\"2025-08-01T16:48:01.303+05:00\\\",\\\"eventDescription\\\":\\\"vehicleAlarmResult\\\",\\\"eventType\\\":\\\"vehicleAlarmResult\\\",\\\"ipAddress\\\":\\\"172.31.3.166\\\",\\\"portNo\\\":8000,\\\"recvTime\\\":\\\"2025-08-01T16:47:40.465+05:00\\\",\\\"vehicleAlarmResult\\\":[{\\\"target\\\":[{\\\"rect\\\":{\\\"height\\\":0.147,\\\"width\\\":0.113,\\\"x\\\":0.452,\\\"y\\\":0.219},\\\"vehicle\\\":{\\\"country\\\":{\\\"value\\\":228},\\\"dangmark\\\":{\\\"value\\\":\\\"no\\\"},\\\"envprosign\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"isMainVehicle\\\":\\\"true\\\",\\\"pendant\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"pilotSafebelt\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"pilotSunvisor\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"plateArea\\\":{\\\"value\\\":0},\\\"plateColor\\\":{\\\"value\\\":\\\"other\\\"},\\\"plateNo\\\":{\\\"confidence\\\":100.0,\\\"value\\\":\\\"ATL644\\\"},\\\"plateRect\\\":{\\\"height\\\":0.013,\\\"width\\\":0.021,\\\"x\\\":0.506,\\\"y\\\":0.33},\\\"plateType\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"uphone\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"vehicleColor\\\":{\\\"value\\\":\\\"gray\\\"},\\\"vehicleHead\\\":{\\\"value\\\":\\\"forward\\\"},\\\"vehicleLogo\\\":{\\\"value\\\":\\\"1102\\\"},\\\"vehicleModel\\\":{\\\"value\\\":\\\"0\\\"},\\\"vehicleSubLogo\\\":{\\\"value\\\":\\\"0\\\"},\\\"vehicleType\\\":{\\\"value\\\":\\\"vehicle\\\"},\\\"vicePilotSafebelt\\\":{\\\"value\\\":\\\"unknown\\\"},\\\"vicePilotSunvisor\\\":{\\\"value\\\":\\\"unknown\\\"}},\\\"vehicleInfo\\\":{\\\"color\\\":\\\"gray\\\",\\\"colorDepth\\\":\\\"2\\\",\\\"index\\\":2072,\\\"length\\\":0,\\\"tollRoadVehicleSeries\\\":1,\\\"tollRoadVehicleType\\\":1,\\\"vehicleLogoRecog\\\":1102}}],\\\"targetAttrs\\\":{\\\"IACPicUp\\\":\\\"@1754048860468@1754048860481@2@\\\",\\\"areaCode\\\":\\\"afb4f2b7b10d4aae87860b654fd00080\\\",\\\"cameraAddress\\\":\\\"II CHN Road-Lakhani Chowk ANPR-1\\\",\\\"cameraIndexCode\\\":\\\"96bfbf6b3f1a411b9adc9d38116632a8\\\",\\\"cameraName\\\":\\\"II CHN Road-Lakhani Chowk ANPR-1\\\",\\\"cameraType\\\":\\\"COMMON\\\",\\\"cascade\\\":\\\"0\\\",\\\"crossingExternalCode\\\":\\\"eec48c4209b24e8bb900b902649e3475\\\",\\\"crossingId\\\":\\\"8\\\",\\\"crossingIndexCode\\\":\\\"ce7c7f863af240079a53fe1b87257196\\\",\\\"crossingLatitude\\\":\\\"24.8499570\\\",\\\"crossingLongitude\\\":\\\"67.0099621\\\",\\\"crossingName\\\":\\\"I.I.Chindrigar road Lakhani Chowk\\\",\\\"dataAnalysis\\\":0,\\\"deviceIndexCode\\\":\\\"13752aa52d5b4fdb94879588a852efe9\\\",\\\"deviceLatitude\\\":\\\"\\\",\\\"deviceLongitude\\\":\\\"\\\",\\\"deviceName\\\":\\\"II CHN Road-Lakhani Chowk ANPR-1\\\",\\\"deviceType\\\":\\\"100001\\\",\\\"directionIndex\\\":\\\"unknown\\\",\\\"imageServerCode\\\":\\\"7233e9c7-a308-4531-87a5-63d3ae614278\\\",\\\"laneNo\\\":1,\\\"passID\\\":\\\"61E64232-2F67-C24A-9A52-FF8F6463BBF9\\\",\\\"passTime\\\":\\\"2025-08-01T16:48:01.303+05:00\\\",\\\"platePicUrl\\\":\\\"http://10.0.3.65:6120/pic?E208D0120C40E801B1C7*hcs6bbc0dcd763c40ce82025/234/19694;175404324010612858328?pic*1216775332*2869*6944*E208D0120C40E801B1C7-2*1754048861\\\",\\\"recognitionSign\\\":1,\\\"regionIndexCode\\\":\\\"afb4f2b7b10d4aae87860b654fd00080\\\",\\\"uuid\\\":\\\"2025080116480163800SooOfsPyOVdGbFThKM3EgtGsTYCbanGkhoSvW8ykDeOv\\\",\\\"vehicleBackgroundImageResolution\\\":{\\\"height\\\":1328,\\\"width\\\":1920},\\\"vehicleColorDepth\\\":\\\"2\\\",\\\"vehicleLen\\\":0,\\\"vehicleSpeed\\\":0,\\\"alarmID\\\":\\\"ivehicle_1a5dd3190941440a9eb2cf00ae0b3640\\\",\\\"libCode\\\":null,\\\"alarmType\\\":\\\"555\\\",\\\"violativeAction\\\":\\\"555\\\"},\\\"targetPicUrl\\\":\\\"http://10.0.3.65:6120/pic?E208D0120C40E801B1C7*hcs6bbc0dcd763c40ce82025/234/19694;175404324010612858328?pic*1216778201*256837*6945*E208D0120C40E801B1C7-2*1754048861\\\",\\\"taskID\\\":\\\"1\\\",\\\"vehiclePositionControl\\\":0}]}\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Sample request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\": \"FE7D7A819C204A62A061D9DA2F729DC1\",\r\n    \"componentType\": \"TARGET_ALARM\",\r\n    \"deploymentId\": \"ivehicle_1a5dd3190941440a9eb2cf00ae0b3640\",\r\n    \"deployName\": \"Vehicle Deploy\",\r\n    \"alarmEventComponentId\": \"ivehicle\",\r\n    \"deploySubType\": \"2\",\r\n    \"alarmEventLevel\": \"m\",\r\n    \"alarmEventObjName\": \"SPB930\",\r\n    \"inputSourceName\": \"Railway ground II Chundirgarh Rd\",\r\n    \"inputSourceIndexCode\": \"7ce0029e166d49bf8edcfc7bbc97f0f1\",\r\n    \"snappedPicUrl\": \"/ngx/proxy?i=aHR0cDovLzEwLjAuMy42NTo2MTIwL3BpYz8zRTBGODAxNzA4QjA3NjA3QkI2NypoY3M2YmJjMGRjZDc2M2M0MGNlODIwMjUvMjM0LzE5Njk0OzE3NTQwNDI4ODcxNDcxNjE1ODMyNT9waWMqMTA5MDk3MTk4MSozMzQyOTcqOTMzNiozRTBGODAxNzA4QjA3NjA3QkI2Ny0yKjE3NTQwNTk0OTkmQWNjZXNzS2V5SWQ9SENTMlY3ODBkMDA0ODJwM3QxMjI2QVgxUVE0WDRYN08mRXhwaXJlcz0xNzU0MDYzNDc4JlNpZ25hdHVyZT1aT0FHRDYvRkRRREFtMmtnUlVBRnQ2Ym9pVkU9\",\r\n    \"refrencePicUrl\": null,\r\n    \"alarmEventType\": \"3\",\r\n    \"alarmTime\": \"2025-08-01T22:30:45.746+05:00\",\r\n    \"alarmTimeUTC\": 1754069445746,\r\n    \"deviceType\": null,\r\n    \"analysisType\": null,\r\n    \"similarity\": null,\r\n    \"attribute\": \"{\\\"passId\\\": \\\"1205A938-2BA1-7142-8199-56E3FEE91BF3\\\", \\\"plateColor\\\": \\\"other\\\", \\\"sequenceId\\\": \\\"1205A938-2BA1-7142-8199-56E3FEE91BF3\\\", \\\"vehicleType\\\": \\\"gray\\\", \\\"vehicleColor\\\": \\\"gray\\\"}\",\r\n    \"alarmEventObjIndexCode\": \"SPB930\",\r\n    \"transInfo\": null,\r\n    \"triggers\": null,\r\n    \"alarmTime4Global\": \"2025-08-01T22:30:45.746+05:00\",\r\n    \"userIds\": \"PS-Artillery,Traffic,admin,user1\",\r\n    \"reservedField1\": null,\r\n    \"reservedField2\": null,\r\n    \"archivedFlag\": \"0\",\r\n    \"sourceUuid\": null,\r\n    \"longitude\": null,\r\n    \"latitude\": null,\r\n    \"backUrl\": null,\r\n    \"resourceType\": null,\r\n    \"vehicleAlarmObject\": \"SPB930\",\r\n    \"credentialsNum\": null,\r\n    \"humanName\": null,\r\n    \"detail\": null,\r\n    \"diffType\": null,\r\n    \"diffLogo\": null,\r\n    \"diffColor\": null\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get User Details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{API_BASE_URL}}/admin/get/users/details/29965",
+							"host": [
+								"{{API_BASE_URL}}"
+							],
+							"path": [
+								"admin",
+								"get",
+								"users",
+								"details",
+								"29965"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Dispatch Alert",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"vehicle_id\": 29965\r\n}\r\n\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_BASE_URL}}/admin/vehicle/dispatch/create",
+							"host": [
+								"{{API_BASE_URL}}"
+							],
+							"path": [
+								"admin",
+								"vehicle",
+								"dispatch",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Notify created Dispetched alert",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"vehicle\": {\r\n        \"id\": 29965,\r\n        \"alert_type_id\": 1,\r\n        \"anpr_snapped_dt\": \"2025-08-07 08:39:43\",\r\n        \"high_alert\": \"1\",\r\n        \"anpr_vehicle_speed\": \"0\",\r\n        \"anpr_vehicle_numplate\": \"GPA797\",\r\n        \"anpr_vehicle_type\": \"vehicle\",\r\n        \"anpr_vehicle_color\": \"gray\",\r\n        \"anpr_vehicle_manufacturer\": null,\r\n        \"anpr_vehicle_model\": \"0\",\r\n        \"violation_seat_belt\": \"0\",\r\n        \"violation_mobile_use\": \"0\",\r\n        \"violations\": [\r\n            {}\r\n        ],\r\n        \"violation_details\": \"Unknown\",\r\n        \"location_id\": 42,\r\n        \"location_id_name\": \"Jilani Center\",\r\n        \"reference_location_id\": \"Jilani Center\",\r\n        \"camera_id\": null,\r\n        \"camera_id_name\": null,\r\n        \"reference_camera_id\": \"JILANI CENTER  ANPR-01\",\r\n        \"full_image_path\": \"/vehicle/2025-08/vehicle_705e045c-5b57-4010-8a6e-25fe2db78891.jpg\",\r\n        \"num_plate_image_path\": \"/vehicle/2025-08/Num_Plate_57d111d3-9140-4270-89d6-9e54896c164b.jpg\",\r\n        \"anpr_video_url\": null,\r\n        \"action_id\": null,\r\n        \"action_id_name\": null,\r\n        \"action_remarks\": null,\r\n        \"last_action_medias\": null,\r\n        \"created_at\": \"2025-08-07T00:00:00.000000Z\",\r\n        \"updated_at\": \"2025-08-07T00:00:00.000000Z\",\r\n        \"camera_feed\": {\r\n            \"aclc\": {},\r\n            \"anpr\": {},\r\n            \"excise\": {},\r\n            \"alert_type_id\": 1,\r\n            \"lat\": \"25.00031601\",\r\n            \"long\": \"67.00209711\",\r\n            \"camera_1\": {},\r\n            \"camera_2\": {},\r\n            \"camera_3\": {},\r\n            \"vehicle_1\": {},\r\n            \"vehicle_2\": {},\r\n            \"vehicle_3\": {},\r\n            \"note\": \"This vehicle matched with a flagged criminal record.\",\r\n            \"details\": {}\r\n        },\r\n        \"cro_feed\": null,\r\n        \"missed_location_ids\": null,\r\n        \"action_user_id\": null,\r\n        \"action_user_id_name\": null,\r\n        \"action_dt\": null,\r\n        \"ack_user_id\": 1,\r\n        \"ack_user_id_name\": \"admin\",\r\n        \"ack_dt\": \"2025-08-07T15:34:25.000000Z\",\r\n        \"latest_reviewed_by_user_id\": null,\r\n        \"latest_reviewed_by_user_id_name\": null,\r\n        \"reviewed_datetime\": null,\r\n        \"is_reviewed\": 0,\r\n        \"licence_plate_number\": null,\r\n        \"capture_time\": null,\r\n        \"capture_device\": null,\r\n        \"arming_type\": null,\r\n        \"arming_name\": null,\r\n        \"arming_target\": null,\r\n        \"arming_reason\": null,\r\n        \"note\": null,\r\n        \"details\": null\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://10.0.3.209:8210/vehicle/dispatch/create",
+							"protocol": "http",
+							"host": [
+								"10",
+								"0",
+								"3",
+								"209"
+							],
+							"port": "8210",
+							"path": [
+								"vehicle",
+								"dispatch",
+								"create"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Admin Copy",
+			"item": [
+				{
+					"name": "UserAuth",
+					"item": [
+						{
+							"name": "User Login List",
+							"protocolProfileBehavior": {
+								"disabledSystemHeaders": {
+									"accept": true
+								}
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/users?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[full_name]=Abdus&filters[email]=salam",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"users"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "select[]",
+											"value": "username",
+											"disabled": true
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[full_name]",
+											"value": "Abdus"
+										},
+										{
+											"key": "filters[status]",
+											"value": "inactive",
+											"disabled": true
+										},
+										{
+											"key": "filters[email]",
+											"value": "salam"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Signup",
+							"event": [
+								{
+									"listen": "prerequest",
+									"script": {
+										"exec": [
+											""
+										],
+										"type": "text/javascript"
+									}
+								}
+							],
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"username\": \"abdul\",\r\n    \"full_name\": \"Abdul Basit\",\r\n    \"email\": \"abdulbasit@tollplaza.com\",\r\n    \"password\": \"password\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/user/signup",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"user",
+										"signup"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Signin",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"admin@safecity.com\",\r\n    \"password\": \"password\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/user/signin",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"signin"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "SendEmailForgotPassword",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"admin@tollplaza.com\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/user/sendemailotpusingemail",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"user",
+										"sendemailotpusingemail"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "VerifyOTP",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email_otp_code\": \"237771\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/user/verifyemailotp",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"user",
+										"verifyemailotp"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "UpdatePassword",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"id\": 2,\r\n    \"email\": \"abdulbasit@tollplaza.com\",\r\n    \"new_password\": \"password1\",\r\n    \"confirm_new_password\": \"password1\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/user/update/forget/password",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"user",
+										"update",
+										"forget",
+										"password"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Signout",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/user/signout",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"user",
+										"signout"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Users",
+					"item": [
+						{
+							"name": "List",
+							"protocolProfileBehavior": {
+								"disabledSystemHeaders": {
+									"accept": true
+								}
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/users?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"users"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "select[]",
+											"value": "username",
+											"disabled": true
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[full_name]",
+											"value": "Abdus",
+											"disabled": true
+										},
+										{
+											"key": "filters[status]",
+											"value": "inactive",
+											"disabled": true
+										},
+										{
+											"key": "filters[email]",
+											"value": "salam",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"full_name\": \"po3\",\r\n    \"email\": \"po3@safecity.com\",\r\n    \"password\": \"password\",\r\n    \"extension\": \"7878\",\r\n    \"status\": \"active\",\r\n    \"role_id\": 2,\r\n    \"location_ids\": [\r\n        32,\r\n        49,\r\n        34,\r\n        47,\r\n        44,\r\n        46,\r\n        2,\r\n        41,\r\n        45,\r\n        40,\r\n        1,\r\n        50,\r\n        38,\r\n        43,\r\n        48,\r\n        30,\r\n        39,\r\n        35,\r\n        37,\r\n        42,\r\n        36\r\n    ],\r\n    \"shift_start_time\": null,\r\n    \"shift_end_time\": null,\r\n    \"username\": null\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/users",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"users"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"id\" :  1,\r\n    \"full_name\": \"XXAbdul Basit\",\r\n    \"email\": \"admin@tollplaza.com\",\r\n    \"xpassword\": \"12345678\",\r\n    \"status\": \"inactive\",\r\n    \"role_id\": 1,\r\n    \"location_ids\": [1],\r\n    \"shift_start_time\" : \"10:00\", \r\n    \"shift_end_time\" : \"19:00\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/users/1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"users",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "New Request",
+							"request": {
+								"method": "GET",
+								"header": []
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Cameras",
+					"item": [
+						{
+							"name": "List",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/cameras?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[name]=Camera 2&filters[location_id_name]=Toll Plaza",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"cameras"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "select[]",
+											"value": "name",
+											"disabled": true
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[reference_camera_id]",
+											"value": "1",
+											"disabled": true
+										},
+										{
+											"key": "filters[name]",
+											"value": "Camera 2"
+										},
+										{
+											"key": "filters[is_active]",
+											"value": "0",
+											"disabled": true
+										},
+										{
+											"key": "filters[location_id_name]",
+											"value": "Toll Plaza"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\" : \"KHI M1 Camera 1\",\r\n    \"reference_camera_id\": \"1\",\r\n    \"location_id\": 1,\r\n    \"is_active\": 1\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/cameras",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"cameras"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\" : \"KHI M1 Camera 2\",\r\n    \"reference_camera_id\": \"1\",\r\n    \"location_id\": 1,\r\n    \"is_active\": 0\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/cameras/1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"cameras",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Locations",
+					"item": [
+						{
+							"name": "List",
+							"protocolProfileBehavior": {
+								"disabledSystemHeaders": {
+									"accept": true
+								}
+							},
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{TOKEN}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/locations?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=500&current_page=1&filters[name]=Toll&filters[my_location_only]=true",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"locations"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "select[]",
+											"value": "name",
+											"disabled": true
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "500"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[name]",
+											"value": "Toll"
+										},
+										{
+											"key": "filters[city_id_name]",
+											"value": "Hyderabad",
+											"disabled": true
+										},
+										{
+											"key": "filters[district_id_name]",
+											"value": "Hyderabad",
+											"disabled": true
+										},
+										{
+											"key": "filters[is_active]",
+											"value": "false",
+											"disabled": true
+										},
+										{
+											"key": "filters[my_location_only]",
+											"value": "true"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"id\": 0,\r\n    \"name\": \" HBL Plaza Main Gate\",\r\n    \"longitude\": \"67.005747069\",\r\n    \"latitude\": \"24.849709015\",\r\n    \"city_id\": 7,\r\n    \"city_id_name\": \"\",\r\n    \"area_id\": 5,\r\n    \"area_id_name\": \"\",\r\n    \"forward_location_ids\": [\r\n        40\r\n    ],\r\n    \"reference_location_id\": \" HBL Plaza Main Gate\",\r\n    \"status\": \"active\",\r\n    \"created_at\": \"\",\r\n    \"updated_at\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/locations",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"locations"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"reference_location_id\": \"\",\r\n    \"name\": \"XToll Notification of Sialkot (Sambrial) Kharian Motorway\",\r\n    \"latitude\": 124.9827,\r\n    \"longitude\": 167.2277,\r\n    \"is_active\": \"\",\r\n    \"city_id\": 2,\r\n    \"district_id\": 2\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/locations/1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"locations",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "LookupCities",
+					"item": [
+						{
+							"name": "List",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/lookupcities?select[]=id&select[]=name&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=500&current_page=1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"lookupcities"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "id"
+										},
+										{
+											"key": "select[]",
+											"value": "name"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "500"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"Hyderabad2\",\r\n    \"district_id\": 4\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/lookupcities",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"lookupcities"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"Hyderabad2\",\r\n    \"district_id\": 4\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/lookupcities/4",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"lookupcities",
+										"4"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "LookupDistricts",
+					"item": [
+						{
+							"name": "List",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/lookupdistricts?select[]=id&select[]=name&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=500&current_page=1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"lookupdistricts"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "id"
+										},
+										{
+											"key": "select[]",
+											"value": "name"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "500"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Create",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"Hyderabad2\",\r\n    \"district_id\": 4\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/lookupdistricts",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"lookupdistricts"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"Hyderabad2\",\r\n    \"district_id\": 4\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/lookupdistricts/4",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"lookupdistricts",
+										"4"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Roles",
+					"item": [
+						{
+							"name": "List",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/roles?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[name]=Admin",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"roles"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[name]",
+											"value": "Admin"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Vehicles",
+					"item": [
+						{
+							"name": "List",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost/safecity-api/public/admin/vehicles?current_page=1&filters%5Bis_reviewed%5D=0&sort_by%5B0%5D%5Bfield%5D=id&sort_by%5B0%5D%5Border%5D=desc&per_page=50",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"path": [
+										"safecity-api",
+										"public",
+										"admin",
+										"vehicles"
+									],
+									"query": [
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[id]",
+											"value": "9",
+											"disabled": true
+										},
+										{
+											"key": "filters[violation_type_ids][0]",
+											"value": "4",
+											"disabled": true
+										},
+										{
+											"key": "filters[violation_type_ids][1]",
+											"value": "5",
+											"disabled": true
+										},
+										{
+											"key": "filters[location_id]",
+											"value": "1",
+											"disabled": true
+										},
+										{
+											"key": "filters[date_from]",
+											"value": "2023-12-29",
+											"description": "\n",
+											"disabled": true
+										},
+										{
+											"key": "filters[date_to]",
+											"value": "2023-12-30",
+											"disabled": true
+										},
+										{
+											"key": "filters%5Bis_reviewed%5D",
+											"value": "0"
+										},
+										{
+											"key": "sort_by%5B0%5D%5Bfield%5D",
+											"value": "id"
+										},
+										{
+											"key": "sort_by%5B0%5D%5Border%5D",
+											"value": "desc"
+										},
+										{
+											"key": "per_page",
+											"value": "50"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Camera Feed",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"aclc\": {\r\n        \"crime\": null,\r\n        \"status\": null,\r\n        \"fir_num\": null,\r\n        \"fir_date\": null,\r\n        \"police_station\": null,\r\n        \"registration_num\": null\r\n    },\r\n    \"anpr\": {\r\n        \"anpr_snapped_dt\": \"2025-08-08T17:58:03\",\r\n        \"anpr_vehicle_speed\": 0,\r\n        \"anpr_vehicle_numplate\": \"ATL644\",\r\n        \"anpr_vehicle_type\": \"vehicle\",\r\n        \"anpr_vehicle_color\": \"gray\",\r\n        \"anpr_vehicle_manufacturer\": null,\r\n        \"anpr_vehicle_model\": \"0\",\r\n        \"violation_seat_belt\": null,\r\n        \"violation_mobile_use\": null,\r\n        \"violation_details\": \"Unknown\",\r\n        \"reference_location_id\": \"I.I.Chindrigar road Lakhani Chowk\",\r\n        \"reference_camera_id\": \"II CHN Road-Lakhani Chowk ANPR-1\",\r\n        \"full_image_path\": \"/vehicle/2025-08/vehicle_c0fc1122-9bae-4bba-84f1-b920e80c9059.jpg\",\r\n        \"num_plate_image_path\": \"/vehicle/2025-08/Num_Plate_a8d9d2ad-e2d4-402a-9f70-441432a2e71c.jpg\",\r\n        \"anpr_video_url\": null\r\n    },\r\n    \"excise\": {\r\n        \"book_number\": null,\r\n        \"registration_date\": null,\r\n        \"last_tax_paid\": null,\r\n        \"chassis_number\": null,\r\n        \"manufacturer_name\": null,\r\n        \"engine_number\": null,\r\n        \"model_year\": null,\r\n        \"color\": null,\r\n        \"anpr_vehicle_type\": null,\r\n        \"owner_name\": null,\r\n        \"owner_address\": null,\r\n        \"owner_mobile_number\": null,\r\n        \"owner_type\": null,\r\n        \"cplc_status\": null\r\n    }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/vehicles/camera/feed",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"vehicles",
+										"camera",
+										"feed"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Camera Feed Copy",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"aclc\": {\r\n        \"crime\": null,\r\n        \"status\": null,\r\n        \"fir_num\": null,\r\n        \"fir_date\": null,\r\n        \"police_station\": null,\r\n        \"registration_num\": null\r\n    },\r\n    \"anpr\": {\r\n        \"anpr_snapped_dt\": \"2025-08-07T08:39:43\",\r\n        \"anpr_vehicle_speed\": 0,\r\n        \"anpr_vehicle_numplate\": \"GPA797\",\r\n        \"anpr_vehicle_type\": \"vehicle\",\r\n        \"anpr_vehicle_color\": \"gray\",\r\n        \"anpr_vehicle_manufacturer\": null,\r\n        \"anpr_vehicle_model\": \"0\",\r\n        \"violation_seat_belt\": null,\r\n        \"violation_mobile_use\": null,\r\n        \"violation_details\": \"Unknown\",\r\n        \"reference_location_id\": \"Jilani Center\",\r\n        \"reference_camera_id\": \"JILANI CENTER  ANPR-01\",\r\n        \"full_image_path\": \"/\",\r\n        \"num_plate_image_path\": \"/\",\r\n        \"anpr_video_url\": null\r\n    },\r\n    \"excise\": {\r\n        \"book_number\": null,\r\n        \"registration_date\": null,\r\n        \"last_tax_paid\": null,\r\n        \"chassis_number\": null,\r\n        \"manufacturer_name\": null,\r\n        \"engine_number\": null,\r\n        \"model_year\": null,\r\n        \"color\": null,\r\n        \"anpr_vehicle_type\": null,\r\n        \"owner_name\": null,\r\n        \"owner_address\": null,\r\n        \"owner_mobile_number\": null,\r\n        \"owner_type\": null,\r\n        \"cplc_status\": null\r\n    }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/vehicles/camera/feed",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"vehicles",
+										"camera",
+										"feed"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Camera Feed - CRO",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"anpr\": {\r\n        \"anpr_snapped_dt\": \"2025-08-08T10:43:22\",\r\n        \"violation_details\": \"Criminal\",\r\n        \"reference_location_id\": \"II CHN Road-Lakhani Chowk FR-2\"\r\n    },\r\n    \"cro\": {\r\n        \"cro_id\": \"GreyBook24\",\r\n        \"criminal_name\": \"SajidsajidDaqeetsoHajiyousufSaath\",\r\n        \"similarity\": \"71%\",\r\n        \"snapped_pic_url\": \"/cro_snapped/2025-08/cro_snapped_e46ca6d0-8c63-4a5c-9d0b-2ae8cd20ee99.jpg\",\r\n        \"refernce_pic_url\": \"527854_ReferencePic_03072025101545.jpg\",\r\n        \"age\": 30,\r\n        \"gender\": \"male\"\r\n    }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/vehicles/camera/feed",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"vehicles",
+										"camera",
+										"feed"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Notify Alert",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"vehicle\": {\r\n        \"anpr_vehicle_type\": \"mini bus\",\r\n        \"anpr_vehicle_color\": \"Blue\",\r\n        \"anpr_vehicle_speed\": \"0\",\r\n        \"anpr_snapped_dt\": \"2024-01-05T14:48:32\",\r\n        \"full_image_path\": \"\\/2024-01\\/BRF688_Full_03012024144832.jpg\",\r\n        \"num_plate_image_path\": \"\\/2024-01\\/BRF688_Full_03012024144832.jpg\",\r\n        \"anpr_vehicle_numplate\": \"BRF688\",\r\n        \"violation_details\": \"Color Mismatched\",\r\n        \"violation_seat_belt\": false,\r\n        \"anpr_vehicle_manufacturer\": \"Suzuki\",\r\n        \"violation_mobile_use\": false,\r\n        \"reference_location_id\": \"Sassi Toll Plaza In\",\r\n        \"high_alert\": false,\r\n        \"camera_feed\": {\r\n            \"aclc\": {\r\n                \"crime\": null,\r\n                \"status\": null,\r\n                \"fir_num\": null,\r\n                \"fir_date\": null,\r\n                \"police_station\": null,\r\n                \"registration_num\": null\r\n            },\r\n            \"anpr\": {\r\n                \"anpr_vehicle_type\": \"mini bus\",\r\n                \"anpr_vehicle_color\": \"Blue\",\r\n                \"anpr_vehicle_speed\": \"0\",\r\n                \"anpr_snapped_dt\": \"2024-01-05T14:48:32\",\r\n                \"full_image_path\": \"\\/2024-01\\/BRF688_Full_03012024144832.jpg\",\r\n                \"num_plate_image_path\": \"\\/2024-01\\/BRF688_Full_03012024144832.jpg\",\r\n                \"anpr_vehicle_numplate\": \"BRF688\",\r\n                \"violation_details\": \"Color Mismatched\",\r\n                \"violation_seat_belt\": \"Unknown\",\r\n                \"anpr_vehicle_manufacturer\": \"Suzuki\",\r\n                \"violation_mobile_use\": \"Unknown\",\r\n                \"reference_location_id\": \"Sassi Toll Plaza In\",\r\n                \"high_alert\": false\r\n            },\r\n            \"excise\": {\r\n                \"color\": \"GRPT GRAY\",\r\n                \"model_year\": 2019,\r\n                \"owner_name\": \"SAMAD KHAN HPA SONERI BANK LTD\",\r\n                \"owner_type\": \"Personal\",\r\n                \"book_number\": \"A0682402\",\r\n                \"cplc_status\": \"Vehicle is Clear\",\r\n                \"anpr_vehicle_type\": \"SALOON\",\r\n                \"engine_number\": \"PK10K150831\",\r\n                \"last_tax_paid\": \"Mar 31, 2020\",\r\n                \"owner_address\": \"IKHLAQ COLONY DHABEJI MARKET DISTT THATTA GHARO\",\r\n                \"chassis_number\": \"NF1AVK31H10050811\",\r\n                \"manufacturer_name\": \"SUZUKI\",\r\n                \"registration_date\": \"Jan 3, 2020\",\r\n                \"owner_mobile_number\": \"03462498750\"\r\n            }\r\n        },\r\n        \"location_id\": 1,\r\n        \"updated_at\": 1704460800,\r\n        \"created_at\": 1704460800,\r\n        \"id\": 8,\r\n        \"violations\": [\r\n            {\r\n                \"id\": 6,\r\n                \"name\": \"Color Mismatched\"\r\n            }\r\n        ]\r\n    },\r\n    \"rpt_location_summery_daily\": {\r\n        \"id\": 2,\r\n        \"date\": \"2024-01-05\",\r\n        \"year\": 2024,\r\n        \"month\": 1,\r\n        \"day\": 5,\r\n        \"location_id\": 1,\r\n        \"location_id_name\": \"\",\r\n        \"violation_criminal\": 0,\r\n        \"violation_excise\": 0,\r\n        \"violation_num_plate_mismatched\": 0,\r\n        \"violation_color_mismatched\": 15,\r\n        \"violation_stolen\": 0,\r\n        \"violation_made_mismatched\": 0,\r\n        \"violation_seat_belt\": 0,\r\n        \"violation_mobile_use\": 0,\r\n        \"violation_critical\": 0,\r\n        \"violation_minor\": 15,\r\n        \"last_violation_critical\": 0,\r\n        \"last_violation_minor\": 0\r\n    }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://172.16.1.117:3000/notify/alert",
+									"protocol": "http",
+									"host": [
+										"172",
+										"16",
+										"1",
+										"117"
+									],
+									"port": "3000",
+									"path": [
+										"notify",
+										"alert"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Report",
+					"item": [
+						{
+							"name": "All Location Hourly Report",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/report/alllocations/hourly?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[date]=2024-01-05",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"report",
+										"alllocations",
+										"hourly"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[date]",
+											"value": "2024-01-05"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "All Location Daily Report",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/report/alllocations/daily?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[date]=2024-01-05",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"report",
+										"alllocations",
+										"daily"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[date]",
+											"value": "2024-01-05"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Location Hourly Report",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/report/dashboard/hourly?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[date]=2023-12-29&filters[location_id]=1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"report",
+										"dashboard",
+										"hourly"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[date]",
+											"value": "2023-12-29"
+										},
+										{
+											"key": "filters[location_id]",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Location Daily Report",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/report/dashboard/daily?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[date]=2023-12-29&filters[location_id]=1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"report",
+										"dashboard",
+										"daily"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[date]",
+											"value": "2023-12-29"
+										},
+										{
+											"key": "filters[location_id]",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Location Monthly Report",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/report/dashboard/monthly?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[date_from]=2024-01-01&filters[location_id]=1&filters[date_to]=2024-01-08",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"report",
+										"dashboard",
+										"monthly"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[date_from]",
+											"value": "2024-01-01"
+										},
+										{
+											"key": "filters[location_id]",
+											"value": "1"
+										},
+										{
+											"key": "filters[date_to]",
+											"value": "2024-01-08"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Location Yearly Report",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/report/dashboard/yearly?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[date_from]=2024-01-01&filters[location_id]=1&filters[date_to]=2024-12-31",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"report",
+										"dashboard",
+										"yearly"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[date_from]",
+											"value": "2024-01-01"
+										},
+										{
+											"key": "filters[location_id]",
+											"value": "1"
+										},
+										{
+											"key": "filters[date_to]",
+											"value": "2024-12-31"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Vehicle Report",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/vehicles/report/download?select[]=*&sort_by[0][field]=id&sort_by[0][order]=asc&per_page=2&current_page=1&filters[date_from]=2024-01-01&filters[location_id]=1&filters[date_to]=2024-12-31",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"vehicles",
+										"report",
+										"download"
+									],
+									"query": [
+										{
+											"key": "select[]",
+											"value": "*"
+										},
+										{
+											"key": "sort_by[0][field]",
+											"value": "id"
+										},
+										{
+											"key": "sort_by[0][order]",
+											"value": "asc"
+										},
+										{
+											"key": "per_page",
+											"value": "2"
+										},
+										{
+											"key": "current_page",
+											"value": "1"
+										},
+										{
+											"key": "filters[date_from]",
+											"value": "2024-01-01"
+										},
+										{
+											"key": "filters[location_id]",
+											"value": "1"
+										},
+										{
+											"key": "filters[date_to]",
+											"value": "2024-12-31"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "LookupArea",
+					"item": [
+						{
+							"name": "New Request",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"id\": 0,\r\n    \"name\": \"Malir City\",\r\n    \"city_id\": 7,\r\n    \"city_id_name\": \"\",\r\n    \"latitude\": \"24.874569\",\r\n    \"longitude\": \"67.193267\",\r\n    \"status\": \"active\",\r\n    \"created_at\": \"\",\r\n    \"updated_at\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/admin/lookupareas",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"admin",
+										"lookupareas"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Web Copy",
+			"item": [
+				{
+					"name": "Vechicle",
+					"item": [
+						{
+							"name": "Update",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "vehicle_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "action_id",
+											"value": "2",
+											"type": "text"
+										},
+										{
+											"key": "action_remarks",
+											"value": "TEST2",
+											"type": "text"
+										},
+										{
+											"key": "action_media_files[0]",
+											"type": "file",
+											"src": "/C:/Users/user/Pictures/Screenshots/Screenshot (475).png"
+										},
+										{
+											"key": "action_media_files[1]",
+											"type": "file",
+											"src": "/C:/Users/user/Pictures/Screenshots/Screenshot (477).png"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/vehicles/updateaction/1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"vehicles",
+										"updateaction",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Make Call",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "vehicle_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "action_id",
+											"value": "2",
+											"type": "text"
+										},
+										{
+											"key": "action_remarks",
+											"value": "TEST2",
+											"type": "text"
+										},
+										{
+											"key": "action_media_files[0]",
+											"type": "file",
+											"src": "/C:/Users/user/Pictures/Screenshots/Screenshot (475).png"
+										},
+										{
+											"key": "action_media_files[1]",
+											"type": "file",
+											"src": "/C:/Users/user/Pictures/Screenshots/Screenshot (477).png"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/avaya/makecall",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"avaya",
+										"makecall"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "List",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/vehicles",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"vehicles"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "ViewVideo",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/vehicles/viewvideo/1",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"vehicles",
+										"viewvideo",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "User",
+					"item": [
+						{
+							"name": "Signin",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"username\" : \"tablet@tollplaza.com\",\r\n    \"password\": \"password\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/user/signin",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"signin"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Signup",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"username\": \"abdulbasitclient\",\r\n    \"full_name\": \"Abdul Basit\",\r\n    \"email\": \"abdulbasit_client@tollplaza.com\",\r\n    \"password\": \"password\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/user/signup",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"signup"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Update Location",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"latitude\": \"24.9462784\",\r\n    \"longitude\": \"67.0695424\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/user/location",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"location"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "SendEmailForgotPassword",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\" : \"abdul.basit2@syenrgates.com\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/forgotpassword/sendemailotp",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"forgotpassword",
+										"sendemailotp"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "VerifyOTP",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\" : \"abdul.basit2@syenrgates.com\",\r\n    \"email_otp_code\" : \"1234\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/forgotpassword/verifyemailotp",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"forgotpassword",
+										"verifyemailotp"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "UpdatePassword",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{TOKEN}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"new_password\": \"password123\",\r\n    \"confirm_password\": \"password123\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/forgotpassword/updatepassword",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"forgotpassword",
+										"updatepassword"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Signout",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{API_BASE_URL}}/api/user/signout",
+									"host": [
+										"{{API_BASE_URL}}"
+									],
+									"path": [
+										"api",
+										"user",
+										"signout"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "{{TOKEN}}",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}

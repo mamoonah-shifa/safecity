@@ -1,0 +1,815 @@
+<?php
+
+namespace App\Http\Controllers\Api\Web;
+
+use App\Entities\Location\Location;
+use App\Entities\User;
+use App\Entities\Vehicle\Vehicle;
+use App\Enums\AlertType;
+use App\Enums\HikAlertComponentType;
+use App\Enums\ViolationType;
+use App\Helpers\ColorClusterHelper;
+use App\Helpers\HikVisionImageHelper;
+use App\Helpers\WebSocketClientHelper;
+use App\Http\Controllers\Controller;
+use App\Models\HikEventFeed;
+use App\Models\VehicleManufacture;
+use App\Services\ViolationResolver;
+use Carbon\Carbon;
+use Exception;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
+
+class HikVisionFeedController extends Controller
+{
+    public function anprAlert(Request $request)
+    {
+        $timestamp = now()->format('Y-m-d H:i:s');
+        $logPrefix = "ANPR-ALERT | $timestamp";
+        $reqParams = $request->all();
+        Log::info("[$logPrefix][START] ANPR alert request received.", [
+            'params' => $reqParams,
+        ]);
+        try {
+            $events = $reqParams['params']['events'] ?? [];
+            if (empty($events) || !is_array($events)) {
+                Log::warning("[$logPrefix][ERROR] Invalid or missing events data.");
+                return response()->json([
+                    'success' => false,
+                    'message' => 'Events data not found or invalid format.'
+                ], 400);
+            }
+            Log::info("[$logPrefix][INFO] Processing " . count($events) . " event(s).");
+            foreach ($events as $index => $event) {
+                $eventIndex = $index + 1;
+                $eventPrefix = "$logPrefix | Event#$eventIndex";
+                Log::info("[$eventPrefix][START] Processing event.");
+                Log::debug("[$eventPrefix][DATA] Raw event data", $event);
+                $firstEvent = $event ?? null;
+                try {
+                    Log::info("Processing event: " . json_encode($firstEvent, JSON_PRETTY_PRINT));
+                    // Decode `attribute` JSON from the first event
+                    $attribute = json_decode($firstEvent['attribute'], true);
+                    Log::info("Decoded attribute: " . json_encode($attribute, JSON_PRETTY_PRINT));
+                    if (isset($attribute['diffDetail']) && is_string($attribute['diffDetail'])) {
+                        $attribute['diffDetail'] = json_decode($attribute['diffDetail'], true);
+                    }
+                    $violationsDetected = [];
+                    $thirdParsed = [];
+                    $hkParsed = [];
+                    if (!empty($attribute['hkAndTh']) && is_string($attribute['hkAndTh'])) {
+                        $hkAndTh = $attribute['hkAndTh'];
+                        preg_match('/HK:(.*),THIRD:/', $hkAndTh, $hkMatch);
+                        preg_match('/THIRD:(.*)$/', $hkAndTh, $thirdMatch);
+                        $hkValue = $hkMatch[1] ?? null;
+                        $thirdValue = $thirdMatch[1] ?? null;
+                        Log::info("HK and THIRD parsed", [
+                            'hkValue' => $hkValue,
+                            'thirdValue' => $thirdValue
+                        ]);
+                        if (preg_match('/Deatail\((.*)\)/', $thirdValue, $matches)) {
+                            $inside = $matches[1];
+                            $parts = array_map('trim', explode(',', $inside));
+                            foreach ($parts as $part) {
+                                [$key, $value] = array_map('trim', explode('=', $part, 2));
+                                $thirdParsed[$key] = $value;
+                            }
+                        }
+                        if (preg_match('/Vehicle\((.*)\)/', $hkValue, $matches)) {
+                            $inside = $matches[1];
+                            $parts = array_map('trim', explode(',', $inside));
+                            foreach ($parts as $part) {
+                                [$key, $value] = array_map('trim', explode('=', $part, 2));
+                                if (preg_match('/ValueInfo\(value=(.*)\)/', $value, $valMatch)) {
+                                    $value = $valMatch[1];
+                                }
+                                $hkParsed[$key] = $value;
+                            }
+                        }
+                        function skipInvalidThirdKey(array &$hkParsed, array &$thirdParsed, string $key, string $thirdKey = null)
+                        {
+                            $thirdKey = $thirdKey ?? $key;
+                            if (
+                                !empty($hkParsed[$key]) &&
+                                isset($thirdParsed[$thirdKey]) &&
+                                (
+                                    $thirdParsed[$thirdKey] === "NOT DEFINED" ||
+                                    $thirdParsed[$thirdKey] === "" ||
+                                    is_null($thirdParsed[$thirdKey])
+                                )
+                            ) {
+                                unset($thirdParsed[$thirdKey]);
+                                Log::info("Violation skipped for {$key} due to invalid THIRD value", [
+                                    'hkValue' => $hkParsed[$key],
+                                    'thirdValue' => $thirdParsed[$thirdKey] ?? null
+                                ]);
+                            }
+                        }
+                        skipInvalidThirdKey($hkParsed, $thirdParsed, 'vehicleColor', 'color');
+                        skipInvalidThirdKey($hkParsed, $thirdParsed, 'vehicleType', 'vehicleType');
+                        skipInvalidThirdKey($hkParsed, $thirdParsed, 'vehicleLogo', 'manufacturerName');
+                        // Logs
+                        Log::info("Parsed HK details", $hkParsed);
+                        Log::info("Parsed THIRD details", $thirdParsed);
+                        $vehicleManufactureName = $hkParsed['vehicleLogo'] ?? null;
+                        $anprVehicleColor = $hkParsed['vehicleColor'] ?? null;
+                        $anprVehicleColor = $hkParsed['vehicleColor'] ?? null;
+                    }
+                    if (!$attribute) {
+                        return response()->json([
+                            'success' => false,
+                            'message' => 'Invalid attribute JSON.'
+                        ], 200);
+                    }
+                    $componentId = null;
+                    $alarmHumans = null;
+                    // First try VEHICLE_ARMING_ALERT
+                    $resolver = app(ViolationResolver::class);
+                    if (isset($firstEvent['componentId']) && $firstEvent['componentId'] === HikAlertComponentType::VEHICLE_ARMING_ALERT) {
+                        $componentId = HikAlertComponentType::VEHICLE_ARMING_ALERT;
+                        Log::info("Trying VEHICLE_ARMING_ALERT");
+                        Log::info("Alarm for VEHICLE: " . json_encode($alarmHumans, JSON_PRETTY_PRINT));
+                        Log::info("Component ID: " . $componentId);
+                        $transInfo = isset($firstEvent['transInfo']) ? json_decode($firstEvent['transInfo'], true) : [];
+                        $anprVehicleNumber = $transInfo['vehicleAlarmResult'][0]['target'][0]['vehicle']['plateNo']['value'] ?? null;
+                        Log::info("ANPR Vehicle Number: " . $anprVehicleNumber);
+                        $formattedPlateNo = null;
+                        if (!empty($anprVehicleNumber)) {
+                            $formattedPlateNo = preg_replace('/^([A-Za-z]+)(\d+)$/', '$1-$2', $anprVehicleNumber);
+                            Log::info("ANPR Vehicle Number formatted: " . $formattedPlateNo);
+                        }
+                        Log::info("ANPR Vehicle Number formatted Inside the FirstEvent ComponentId condition: " . $formattedPlateNo);
+                        try {
+                            Log::info("Starting Excise API check", ['regNo' => $formattedPlateNo]);
+                            // Call Excise API
+                            $exciseResponse = Http::withHeaders([
+                                'Accept' => 'application/json',
+                            ])
+                                ->withoutVerifying()
+                                ->get(url('/api/get/excise/vehicle-info'), [
+                                    'regNo' => $formattedPlateNo,
+                                ]);
+                            Log::info("Excise API HTTP Status", ['status' => $exciseResponse->status()]);
+                            // Log::info("Final Vehicle Violations", $responsePayload);
+                            $exciseData = $exciseResponse->json() ?? [];
+                            Log::debug("Excise API Raw Response", $exciseData);
+                            // Extract records safely (ignore if not available)
+                            $exciseRecords = !empty($exciseData['data']['excise']) && is_array($exciseData['data']['excise'])
+                                ? $exciseData['data']['excise']
+                                : [];
+                            $avlcRecords = !empty($exciseData['data']['avlc']) && is_array($exciseData['data']['avlc'])
+                                ? $exciseData['data']['avlc']
+                                : [];
+                            $cplcRecords = !empty($exciseData['data']['cplc']) && is_array($exciseData['data']['cplc'])
+                                ? $exciseData['data']['cplc']
+                                : [];
+                            Log::info("Parsed Data Counts", [
+                                'excise_count' => count($exciseRecords),
+                                'avlc_count' => count($avlcRecords),
+                                'cplc_count' => count($cplcRecords),
+                            ]);
+                            // Vehicle info from Excise (if available)
+                            $vehicleInfo = !empty($exciseRecords) ? $exciseRecords[0] : [];
+                            Log::info("Vehicle Info from Excise", $vehicleInfo);
+                            // Vehicle info from AVLC (if available)
+                            $vehicleAvlcInfo = !empty($avlcRecords) ? $avlcRecords[0] : [];
+                            $vehicleCplcInfo = $cplcRecords;
+                            $violationCodes = [];
+                            $plateNo = $formattedPlateNo ?? null;
+                            if (
+                                $plateNo &&
+                                preg_match('/^AFR[- ]?\d{4}$/i', $plateNo) &&
+                                empty($exciseRecords) // excise record NA ho
+                            ) {
+                                $violationCodes[] = 'NOT_REGISTERED_AFR';
+                            }
+                            // Vehicle type mismatch (only if both exist)
+                            $eventVehicleType = $transInfo['vehicleAlarmResult'][0]['target'][0]['vehicle']['vehicleType']['value'] ?? null;
+                            $exciseVehicleType = $vehicleInfo['vehicleType'] ?? null;
+                            if ($eventVehicleType && $exciseVehicleType && strcasecmp($eventVehicleType, $exciseVehicleType) !== 0) {
+                                $violationCodes[] = 'TYPE_MISMATCHED';
+                                Log::notice("Vehicle type mismatch detected", [
+                                    'event' => $eventVehicleType,
+                                    'excise' => $exciseVehicleType,
+                                ]);
+                            }
+                            // Color mismatch (only if both exist)
+                            $eventColor = $transInfo['vehicleAlarmResult'][0]['target'][0]['vehicle']['color']['value'] ?? null;
+                            $exciseColor = $vehicleInfo['color'] ?? null;
+                            if ($eventColor && $exciseColor) {
+                                $eventCluster = ColorClusterHelper::getActualColor($eventColor);
+                                $exciseCluster = ColorClusterHelper::getActualColor($exciseColor);
+                                if (strcasecmp($exciseColor, 'NOT DEFINED') === 0) {
+                                    $violationCodes[] = 'NOT_IN_DB_PROVINCIAL';
+                                    Log::notice("Excise color not defined", [
+                                        'event' => $eventColor,
+                                        'excise' => $exciseColor,
+                                    ]);
+                                } elseif ($eventCluster !== $exciseCluster) {
+                                    $violationCodes[] = 'COLOR_MISMATCHED';
+                                    Log::notice("Color mismatch detected (cluster)", [
+                                        'event' => $eventColor,
+                                        'event_cluster' => $eventCluster,
+                                        'excise' => $exciseColor,
+                                        'excise_cluster' => $exciseCluster,
+                                    ]);
+                                } else {
+                                    $violationCodes[] = 'NOT_IN_DB_PROVINCIAL';
+                                    Log::notice("Excise violation raised despite cluster match", [
+                                        'event' => $eventColor,
+                                        'excise' => $exciseColor,
+                                        'cluster' => $eventCluster,
+                                    ]);
+                                }
+                            }
+                            // Manufacturer mismatch (only if both exist)
+                            $eventManufacture = $vehicleManufactureName ?? null;
+                            $exciseManufacture = $vehicleInfo['manufacturerName'] ?? null;
+                            if ($eventManufacture && $exciseManufacture && strcasecmp($eventManufacture, $exciseManufacture) !== 0) {
+                                $violationCodes[] = 'MADE_MISMATCHED';
+                                Log::notice("Manufacturer mismatch detected", [
+                                    'event' => $eventManufacture,
+                                    'excise' => $exciseManufacture,
+                                ]);
+                            }
+                            // AVLC Crime check (only if AVLC data available)
+                            if (!empty($avlcRecords)) {
+                                $record = $avlcRecords[0];
+                                $crime = strtoupper(trim($record['Crime'] ?? ''));
+                                $statusRaw = trim((string) ($record['Status'] ?? ''));
+                                // normalize for comparisons
+                                $status = strtolower($statusRaw);
+                                Log::info("Checking AVLC record", ['crime' => $crime, 'status' => $statusRaw]);
+                                // if status explicitly shows vehicle recovered -> skip violation mapping
+                                if ($status !== '' && strpos($status, 'recover') !== false) {
+                                    Log::notice("AVLC status indicates recovered â€” skipping violation mapping", ['status' => $statusRaw]);
+                                } else {
+                                    // Only apply mapping if status is pending-like OR status is empty OR other cases (adjustable)
+                                    $isPendingLike = $status === '' ||
+                                        strpos($status, 'pend') !== false ||
+                                        strpos($status, 'open') !== false ||
+                                        strpos($status, 'in progress') !== false;
+                                    if ($isPendingLike) {
+                                        $crimeMapping = [
+                                            'STOLEN' => 'STOLEN',
+                                            'BURNT' => 'BURNT',
+                                            'SNATCHED' => 'SNATCHED',
+                                        ];
+                                        if (isset($crimeMapping[$crime])) {
+                                            $violationCodes[] = $crimeMapping[$crime];
+                                            Log::notice("Crime violation detected", ['crime' => $crime, 'status' => $statusRaw]);
+                                        } elseif (!empty($crime)) {
+                                            $violationCodes[] = 'WANTED';
+                                            Log::notice("Unmapped crime, marking as WANTED", ['crime' => $crime, 'status' => $statusRaw]);
+                                        } else {
+                                            Log::info("No crime value to map", ['status' => $statusRaw]);
+                                        }
+                                    } else {
+                                        // Non-pending and non-recovered statuses â€” currently skipping mapping.
+                                        Log::info("AVLC status not pending â€” skipping mapping", ['status' => $statusRaw]);
+                                    }
+                                }
+                            }
+                            if (!empty($formattedPlateNo) && preg_match('/^(GS|GP|SP)/i', $formattedPlateNo)) {
+                                $violationCodes[] = 'GOVERNMENT_ARMING';
+                                Log::info("Violation Detected: Government vehicle detected", [
+                                    'plate' => $formattedPlateNo
+                                ]);
+                            }
+                            // Fetch violation details if any
+                            $resolver = app(ViolationResolver::class);
+                            /** =========================
+                             *  RESOLVE TO IDS (FINAL)
+                             *  ========================= */
+                            /* $violationIds = array_values(
+                                array_unique(
+                                    array_filter($resolver->resolveMany($violationCodes))
+                                )
+                            );
+                            Log::info("Resolved violation IDs", ['ids' => $violationIds]); */
+                            if (empty($violationIds)) {
+                                $exciseFailed = true;
+                                if ($exciseFailed) {
+                                    $violationCodes[] = 'EXCISE_AVLC_SERVICE_DOWN';
+                                } else {
+                                    $violationCodes[] = 'NOT_IN_DB_PROVINCIAL';
+                                }
+                                $violationIds[] = $resolver->resolve(
+                                    $exciseFailed ? 'EXCISE_AVLC_SERVICE_DOWN' : 'NOT_IN_DB_PROVINCIAL'
+                                );
+                            }
+                            $violationIds = array_values(
+                                array_unique(
+                                    array_filter($resolver->resolveMany($violationCodes))
+                                )
+                            );
+                            Log::info("Resolved violation IDs", ['ids' => $violationIds]);
+                            $violationDetails = [];
+                            $violationNames = null;
+                            if (!empty($violationIds)) {
+                                /* Log::info("Fetching violation details for IDs", ['ids' => $violationIds]);
+                                $violationDetails = DB::table('lookup_violation_types')
+                                    ->whereIn('id', $violationIds)
+                                    ->get()
+                                    ->toArray();
+                                $violationNames = implode(',', array_column($violationDetails, 'name'));
+                                Log::info("Violation details fetched", ['violations' => $violationDetails]); */
+                                $violationDetails = DB::table('lookup_violation_types')
+                                    ->whereIn('id', $violationIds)
+                                    ->pluck('name')
+                                    ->implode(',');
+
+                                Log::info("[$eventPrefix] Final Violations", [
+                                    'codes' => $violationCodes,
+                                    'ids' => $violationIds
+                                ]);
+                            }
+                            Log::info("Final violation codes for the event", ['codes' => $violationCodes, 'ids' => $violationIds, 'names' => $violationDetails]);
+                            // Final payload
+                            $responsePayload = [
+                                'vehicle_info' => $vehicleInfo,
+                                'vehicle_violations' => $violationIds,
+                                'violation_details' => $violationDetails,
+                                'avlc_info' => $vehicleAvlcInfo,
+                                'cplc_info' => $vehicleCplcInfo,
+                            ];
+                            Log::info("Final Vehicle Violations", $responsePayload);
+                            if (!empty($violationIds)) {
+                                Log::warning("Violations Detected", [
+                                    'regNo' => $formattedPlateNo,
+                                    'violations' => $violationDetails,
+                                ]);
+                            } else {
+                                Log::info("No Violations Detected", ['regNo' => $formattedPlateNo]);
+                            }
+                        } catch (Exception $e) {
+                            Log::error("Excise API call failed", [
+                                'regNo' => $formattedPlateNo ?? $anprVehicleNumber ?? null,
+                                'error' => $e->getMessage(),
+                                'trace' => $e->getTraceAsString(),
+                            ]);
+                        }
+                    } else {
+                        $componentId = HikAlertComponentType::CRIMINAL_ARMING_ALERT;
+                        $alarmHumans = $attribute['alarmHumans'] ?? null;
+                        Log::info("Using CRIMINAL_ARMING_ALERT directly");
+                        Log::info("Alarm humans for CRIMINAL: " . json_encode($alarmHumans, JSON_PRETTY_PRINT));
+                        Log::info("Component ID: " . $componentId);
+                        foreach ($alarmHumans as $index => $human) {
+                            $alarmHumans[$index]['similarity'] = $human['similarity'] * 100;
+                        }
+                        usort($alarmHumans, function ($a, $b) {
+                            return $b['similarity'] <=> $a['similarity'];
+                        });
+                        $highestSimilarityHuman = $alarmHumans[0];
+                        $highestSimilarityHuman['similarity'] = intval($highestSimilarityHuman['similarity']) . '%';
+                        Log::info("Highest similarity human: " . json_encode($highestSimilarityHuman, JSON_PRETTY_PRINT));
+                    }
+                    // $transInfo = isset($firstEvent['transInfo']) ? json_decode($firstEvent['transInfo'], true) : [];
+                    function getTagValue($tags, $keyName)
+                    {
+                        foreach ($tags as $tag) {
+                            if ($tag['name'] === $keyName) {
+                                return $tag['value'];
+                            }
+                        }
+                        return null;
+                    }
+                    // Prepare data for `cameraFeed` request
+                    if ($componentId === HikAlertComponentType::VEHICLE_ARMING_ALERT) {
+                        if (!empty($violationIds)) {
+                            $violationsDetected = $violationIds;
+                        } else {
+                            $violationsDetected = [$resolver->resolve('NOT_IN_DB_PROVINCIAL')];
+                        }
+                    } else {
+                        $violationsDetected = [$resolver->resolve('CRO_17_1_25')];
+                    }
+                    Log::info("Violations detected: " . json_encode($violationsDetected, JSON_PRETTY_PRINT));
+                    try {
+                        if ($componentId === HikAlertComponentType::VEHICLE_ARMING_ALERT) {
+                            $vehicleManufactureKey = $transInfo['vehicleAlarmResult'][0]['target'][0]['vehicle']['vehicleColor']['value'] ?? null;
+                            Log::info("vehicleManufactureKey");
+                            Log::info($vehicleManufactureKey);
+                            $isFromLocalStorage = env('IS_FROM_LOCALSTORAGE');
+                            $isFromHikStorage = env('IS_FROM_HIKSTORAGE');
+                            $snappedPicUrl = $firstEvent['snappedPicUrl'] ?? null;
+                            $numPlatePicUrl = $transInfo['vehicleAlarmResult'][0]['targetAttrs']['platePicUrl'] ?? null;
+                            // Prepare payload
+                            $payload = [];
+                            if ($isFromLocalStorage) {
+                                $payload["anpr_snapped_photo_path"] = $snappedPicUrl ? '/' . (new HikVisionImageHelper())->downloadFullImagePathToLocal($snappedPicUrl, 'vehicle') : null;
+                                $payload["anpr_numplate_photo_path"] = $numPlatePicUrl ? '/' . (new HikVisionImageHelper())->downloadNumPlateImagePathToLocal($numPlatePicUrl, 'Num_Plate') : null;
+                                $payload["anpr_snapped_photo_path_origin"] = null;
+                                $payload["anpr_numplate_photo_path_origin"] = null;
+                            } elseif ($isFromHikStorage) {
+                                $payload["anpr_snapped_photo_path"] = $snappedPicUrl ?? null;
+                                $payload["anpr_numplate_photo_path"] = $numPlatePicUrl ?? null;
+                                unset($payload["anpr_snapped_photo_path_origin"], $payload["anpr_numplate_photo_path_origin"]);
+                            } else {
+                                $payload["anpr_snapped_photo_path"] = $snappedPicUrl;
+                                $payload["anpr_numplate_photo_path"] = $numPlatePicUrl;
+                                $payload["anpr_snapped_photo_path_origin"] = $snappedPicUrl;
+                                $payload["anpr_numplate_photo_path_origin"] = $numPlatePicUrl;
+                            }
+                            Log::info("vehicleManufactureName");
+                            $notInDbProvincialFlag = in_array('NOT_IN_DB_PROVINCIAL', $violationsDetected);
+                            Log::info("notInDbProvincialFlag");
+                            Log::info($notInDbProvincialFlag);
+                            $forwardData = [
+                                // "feed_data" => $reqParams,
+                                "component_id" => HikAlertComponentType::VEHICLE_ARMING_ALERT,
+                                "alert_type_id" => AlertType::VECHILCE,
+                                "violation_ids" => $violationsDetected ?? ($notInDbProvincialFlag ? [$resolver->resolve('NOT_IN_DB_PROVINCIAL')] : null),
+                                "camera_index_code" => $transInfo['vehicleAlarmResult'][0]['targetAttrs']['cameraIndexCode'] ?? null,
+                                "anpr_snapped_dt" => isset($firstEvent['happenTime']) ? Carbon::parse($firstEvent['happenTime'])->format('Y-m-d\TH:i:s') : now()->format('Y-m-d\TH:i:s'),
+                                "anpr_vehicle_speed" => $transInfo['vehicleAlarmResult'][0]['targetAttrs']['vehicleSpeed'] ?? null,
+                                "anpr_vehicle_numplate" => $transInfo['vehicleAlarmResult'][0]['target'][0]['vehicle']['plateNo']['value'] ?? null,
+                                "anpr_vehicle_type" => $transInfo['vehicleAlarmResult'][0]['target'][0]['vehicle']['vehicleType']['value'] ?? null,
+                                "anpr_vehicle_color" => $transInfo['vehicleAlarmResult'][0]['target'][0]['vehicle']['vehicleColor']['value'] ?? null,
+                                "anpr_vehicle_manufacturer" => $vehicleManufactureName ?? null,
+                                "anpr_vehicle_model" => $transInfo['vehicleAlarmResult'][0]['target'][0]['vehicle']['vehicleModel']['value'] ?? null,
+                                "anpr_violation_details" => $violationDetails,
+                                "anpr_reference_location_id" => $firstEvent['srcName'] ?? null,
+                                "anpr_reference_camera_id" => $transInfo['vehicleAlarmResult'][0]['targetAttrs']['cameraName'] ?? null,
+                                "anpr_snapped_photo_path" => isset($firstEvent['snappedPicUrl']) ? '/' . (new HikVisionImageHelper())->downloadFullImagePathToLocal($firstEvent['snappedPicUrl'], 'vehicle') : null,
+                                "anpr_snapped_photo_path_origin" => $firstEvent['snappedPicUrl'] ?? null,
+                                "anpr_numplate_photo_path" => isset($transInfo['vehicleAlarmResult'][0]['targetAttrs']['platePicUrl']) ? '/' . (new HikVisionImageHelper())->downloadNumPlateImagePathToLocal($transInfo['vehicleAlarmResult'][0]['targetAttrs']['platePicUrl'], 'Num_Plate') : null,
+                                "anpr_numplate_photo_path_origin" => $transInfo['vehicleAlarmResult'][0]['targetAttrs']['platePicUrl'] ?? null,
+                                "ex_book_number" => $vehicleInfo['bookNumber'] ?? null,
+                                "ex_registration_date" => $vehicleInfo['registrationDate'] ?? null,
+                                "ex_latest_tax_paid" => $vehicleInfo['lastTaxPaid'] ?? null,
+                                "ex_chassis_number" => $vehicleInfo['chassisNumber'] ?? null,
+                                "ex_manufacturer_name" => $vehicleInfo['manufacturerName'] ?? null,
+                                "ex_engine_number" => $vehicleInfo['engineNumber'] ?? null,
+                                "ex_model_year" => $vehicleInfo['modelYear'] ?? null,
+                                "ex_color" => $vehicleInfo['color'] ?? null,
+                                "ex_anpr_vehicle_type" => $vehicleInfo['vehicleType'] ?? null,
+                                "ex_owner_name" => $vehicleInfo['ownerName'] ?? null,
+                                "ex_owner_address" => $vehicleInfo['ownerAddress'] ?? null,
+                                "ex_owner_mobile_number" => $vehicleInfo['ownerMobileNumber'] ?? null,
+                                "ex_owner_type" => $vehicleInfo['ownerType'] ?? null,
+                                "ex_cplc_status" => $vehicleInfo['cplcStatus'] ?? null,
+                                "avlc_crime" => $vehicleAvlcInfo['Crime'] ?? null,
+                                "avlc_status" => $vehicleAvlcInfo['Status'] ?? null,
+                                "avlc_fir_num" => $vehicleAvlcInfo['FirNo'] ?? null,
+                                "avlc_fir_date" => $vehicleAvlcInfo['FirDate'] ?? null,
+                                "avlc_police_station" => $vehicleAvlcInfo['PoliceStation'] ?? null,
+                                "avlc_registration_num" => $vehicleAvlcInfo['RegNo'] ?? null,
+                            ];
+                        } else {
+                            Log::info("Processing CRIMINAL_ARMING_ALERT: ");
+                            Log::info($violationsDetected);
+                            $croBydefaultViolationId = 'CRO_17_1_25';
+                            $forwardData = [
+                                // "feed_data" => $reqParams,
+                                "component_id" => HikAlertComponentType::CRIMINAL_ARMING_ALERT,
+                                "alert_type_id" => AlertType::CRIMINAL,
+                                "violation_ids" => $violationsDetected ?? (in_array('CRO_17_1_25', $violationsDetected) ? [$resolver->resolve('CRO_17_1_25')] : [$resolver->resolve($croBydefaultViolationId)]),
+                                "cro_id" => $highestSimilarityHuman['certificateNumber'] ?? null,
+                                "cro_criminal_name" => $attribute['humanName'] ?? null,
+                                "camera_index_code" => $attribute['cameraIndexCode'] ?? null,
+                                "cro_similarity" => $highestSimilarityHuman['similarity'] ?? null,
+                                "cro_snapped_photo_path" => isset($attribute['facePicUrl']) ? '/' . (new HikVisionImageHelper())->downloadSnappedPicImagePathToLocalForCro($attribute['facePicUrl'], 'cro_snapped') : null,
+                                "cro_snapped_photo_path_origin" => $attribute['facePicUrl'] ?? null,
+                                "cro_reference_photo_path" => isset($highestSimilarityHuman['facePicUrl']) ? '/' . (new HikVisionImageHelper())->downloadReferencePicImagePathToLocalForCro($highestSimilarityHuman['facePicUrl'], 'cro_reference') : null,
+                                "cro_reference_photo_path_origin" => $highestSimilarityHuman['facePicUrl'] ?? null,
+                                "cro_age" => $attribute['age'] ?? null,
+                                "cro_gender" => $attribute['gender'] ?? null,
+                                "cro_details" => $firstEvent['remark'] ?? null,
+                                "anpr_snapped_dt" => isset($firstEvent['happenTime']) ? Carbon::parse($firstEvent['happenTime'])->format('Y-m-d\TH:i:s') : now()->format('Y-m-d\TH:i:s'),
+                                "anpr_violation_details" => "FR Violation detected" ?? null,
+                                "anpr_reference_location_id" => $firstEvent['srcName'] ?? null,
+                                "anpr_reference_camera_id" => $attribute['cameraName'] ?? null,
+                                "anpr_snapped_photo_path" => isset($attribute['bkgPicUrl']) ? '/' . (new HikVisionImageHelper())->downloadCapturedCroFullPicPathToLocal($attribute['bkgPicUrl'], 'capturedCroFullPicUrl') : null,
+                                "anpr_snapped_photo_path_origin" => $attribute['bkgPicUrl'] ?? null,
+                                "anpr_numplate_photo_path" => null,
+                            ];
+                        }
+                        Log::info('Forwarding data to cameraFeed endpoint', [
+                            'componentId' => $componentId,
+                            'payload' => $forwardData,
+                        ]);
+                        try {
+                            $response = Http::post(url('/admin/violations/create'), $forwardData);
+                            if ($response->failed()) {
+                                Log::error('Failed to forward data to cameraFeed endpoint', [
+                                    'componentId' => $componentId,
+                                    'response' => $response->body(),
+                                ]);
+                                HikEventFeed::create([
+                                    'hik_feed' => json_encode($reqParams),
+                                    'cad_request_body' => json_encode($forwardData),
+                                    'cad_response_body' => $response->body(),
+                                    'cad_response_code' => $response->status()
+                                ]);
+                                return response()->json([
+                                    'success' => false,
+                                    'message' => 'Failed to forward data to cameraFeed endpoint.',
+                                    'error' => $response->body()
+                                ], 500);
+                            }
+                        } catch (\Throwable $e) {
+                            Log::error('Exception during forward to cameraFeed endpoint', [
+                                'componentId' => $componentId,
+                                'error' => $e->getMessage(),
+                            ]);
+                            HikEventFeed::create([
+                                'hik_feed' => json_encode($reqParams),
+                                'cad_request_body' => json_encode($forwardData),
+                                'cad_response_body' => $e->getMessage(),
+                                'cad_response_code' => $e->getCode()
+                            ]);
+                            return response()->json([
+                                'success' => false,
+                                'message' => 'Exception occurred while forwarding data.',
+                                'error' => $e->getMessage()
+                            ], 500);
+                        }
+                        // Log the successful forwarding
+                        HikEventFeed::create([
+                            'hik_feed' => json_encode($reqParams),
+                            'cad_request_body' => json_encode($forwardData),
+                            'cad_response_body' => $response->body(),
+                            'cad_response_code' => $response->status()
+                        ]);
+                        // Log the successful forwarding
+                        Log::info('Forwarded data to /admin/violations/create', [
+                            'hikFeed' => $request->all(),
+                            'componentId' => $componentId,
+                            'payload' => $forwardData,
+                            'status' => $response->status(),
+                        ]);
+                    } catch (\Throwable $e) {
+                        Log::error('Failed to forward data to cameraFeed endpoint', [
+                            'componentId' => $componentId,
+                            'error' => $e->getMessage(),
+                        ]);
+                        return response()->json([
+                            'success' => false,
+                            'message' => 'Failed to forward data to cameraFeed endpoint.',
+                            'error' => $e->getMessage()
+                        ], 500);
+                    }
+                    return response()->json([
+                        'message' => 'Request transformed and forwarded successfully.',
+                        'forwarded_data' => $forwardData,
+                        'response_from_cameraFeed' => $response->json()
+                    ], 200);
+                } catch (\Throwable $e) {
+                    Log::error("$logPrefix [Event #$index][$eventIndex] Failed to process event.", [
+                        'error' => $e->getMessage(),
+                        'trace' => $e->getTraceAsString(),
+                    ]);
+                    // Continue with next event (do not break)
+                    continue;
+                }
+            }
+            Log::info("$logPrefix All events processed successfully.");
+            return response()->json(['status' => 'success', 'message' => 'All events processed'], 200);
+        } catch (\Throwable $e) {
+            Log::critical("[$logPrefix][CRASH] Unhandled exception during ANPR processing.", [
+                'error' => $e->getMessage(),
+                'trace' => $e->getTraceAsString(),
+            ]);
+            return response()->json([
+                'success' => false,
+                'message' => 'Unhandled exception occurred.',
+                'error' => $e->getMessage(),
+            ], 500);
+        }
+    }
+    public function getExciseVehicleInfo(Request $request)
+    {
+        $request->validate([
+            'regNo' => 'required|string',
+        ]);
+        $regNo = $request->regNo;
+        $url = env('EXCISE_VM_API'); // e.g. http://10.0.3.210/safecity-api/public/api/get/vehicle-info/excise/within/url
+        try {
+            Log::info('Vehicle Info API from 210 called', [
+                'regNo' => $regNo,
+                'endpoint' => $url,
+                'timestamp' => now()->toDateTimeString(),
+            ]);
+            $response = Http::withHeaders([
+                'Accept' => 'application/json',
+            ])
+                ->withoutVerifying()
+                ->get($url, ['regNo' => $regNo]);
+            $status = $response->status();
+            $body = $response->json() ?? [];
+            Log::info('Middleware API response received', [
+                'status' => $status,
+                'response' => $body,
+            ]);
+            return response()->json([
+                'data' => $body,
+            ]);
+        } catch (Exception $e) {
+            Log::error('Middleware API call failed', [
+                'regNo' => $regNo,
+                'error' => $e->getMessage(),
+            ]);
+            return response()->json([
+                'success' => false,
+                'message' => 'Failed to fetch Middelware API vehicle info. Please try again later.',
+            ], 500);
+        }
+    }
+    public function getExciseVehicleData(Request $request)
+    {
+        try {
+            Log::info('ðŸš¦ [Middleware API] Vehicle Info request received', [
+                'regNo' => $request->regNo,
+                'timestamp' => now()->toDateTimeString(),
+            ]);
+            $request->validate([
+                'regNo' => 'required|string'
+            ]);
+            // API URLs from .env
+            $exciseUrl = env('EXCISE_API_URL');
+            $avlcUrl = env('AVLC_API_URL');
+            $cplcUrl = env('CPLC_API_URL');
+            Log::info('ðŸ”— [Middleware API] External API URLs', [
+                'exciseUrl' => $exciseUrl,
+                'avlcUrl' => $avlcUrl,
+                'cplcUrl' => $cplcUrl,
+            ]);
+            // Common headers
+            $headers = [
+                'Accept' => 'application/json',
+                'Accept-Encoding' => 'gzip',
+                'Authorization' => 'Basic c2luZGhwb2xpY2U6TWQxOTZBTHAyQUY2dHlXag==',
+            ];
+            // --- Excise API ---
+            $exciseResponse = [];
+            try {
+                $start = microtime(true);
+                $exciseResponse = $this->fetchExciseData($exciseUrl, $headers, $request->regNo);
+                $duration = round(microtime(true) - $start, 2);
+                Log::info('[Middleware API] Excise API Response', [
+                    'regNo' => $request->regNo,
+                    'duration' => "{$duration}s",
+                    'response_sample' => substr(json_encode($exciseResponse), 0, 500),
+                ]);
+            } catch (\Throwable $e) {
+                Log::error('[Middleware API] Excise API failed', [
+                    'regNo' => $request->regNo,
+                    'url' => $exciseUrl,
+                    'error' => $e->getMessage(),
+                ]);
+                $exciseResponse = [];
+            }
+            // --- AVLC API ---
+            $avlcResponse = [];
+            try {
+                $regNoWithoutHyphen = str_replace('-', '', $request->regNo);
+                Log::info("[Middleware API] Formatted Registration No", [
+                    'original' => $request->regNo,
+                    'withoutHyphen' => $regNoWithoutHyphen,
+                ]);
+                $start = microtime(true);
+                $avlcResponse = Http::asForm()
+                    ->withHeaders([
+                        'api_key' => env('AVLC_API_KEY'),
+                        'secret_key' => env('AVLC_SECRET_KEY'),
+                        'Content-Type' => 'application/x-www-form-urlencoded',
+                    ])
+                    ->withoutVerifying()
+                    ->timeout(10) // 10s timeout
+                    ->post($avlcUrl, [
+                        'type' => 1, // registration number search
+                        'input' => $regNoWithoutHyphen,
+                    ])
+                    ->json();
+                $duration = round(microtime(true) - $start, 2);
+                Log::info('âœ… [Middleware API] AVLC API Response', [
+                    'regNo' => $request->regNo,
+                    'duration' => "{$duration}s",
+                    'response_sample' => substr(json_encode($avlcResponse), 0, 500),
+                ]);
+            } catch (\Throwable $e) {
+                Log::error('[Middleware API] AVLC API failed', [
+                    'regNo' => $request->regNo,
+                    'url' => $avlcUrl,
+                    'error' => $e->getMessage(),
+                ]);
+                $avlcResponse = [];
+            }
+            // --- CPLC API (future use) ---
+            $cplcResponse = []; // Placeholder
+            Log::info('[Middleware API] Final consolidated response prepared', [
+                'regNo' => $request->regNo,
+                'excise_count' => count($exciseResponse['data'] ?? []),
+                'avlc_count' => count($avlcResponse['data'] ?? []),
+                'cplc_count' => count($cplcResponse['data'] ?? []),
+            ]);
+            Log::info("Response of Excise");
+            // Log::info($exciseResponse['data']);
+            Log::info("Response of AVLC");
+            Log::info($avlcResponse['data']);
+            return response()->json([
+                'excise' => $exciseResponse['data'] ?? [],
+                'avlc' => $avlcResponse['data'] ?? [],
+                'cplc' => $cplcResponse['data'] ?? [],
+            ]);
+        } catch (\Throwable $e) {
+            Log::error('[Middleware API] Vehicle Info failed at root level', [
+                'regNo' => $request->regNo ?? null,
+                'error' => $e->getMessage(),
+                'trace' => $e->getTraceAsString(),
+            ]);
+            return response()->json([
+                'success' => false,
+                'message' => 'Failed to fetch vehicle info. Please try again later.',
+            ], 500);
+        }
+    }
+    public function getVehicleVerificationData(Request $request)
+    {
+        // Validate request
+        $request->validate([
+            'regNo' => 'required|string',
+            //'exciseLive' => 'nullable|boolean',
+            //'avlc' => 'nullable|boolean',
+        ]);
+        $regNo = $request->input('regNo');
+        Log::info("regNo for Vehicle Verification Data on 209: {$regNo}");
+        $url = env('EXCISE_VM_API'); // Middleware endpoint
+        try {
+            // Incoming log
+            Log::info('ðŸš— [Main API] Vehicle Verification Data called', [
+                'regNo' => $regNo,
+                'endpoint' => $url,
+                'timestamp' => now()->toDateTimeString(),
+            ]);
+            $start = microtime(true);
+            // Call Middleware API with timeout
+            /*$response = Http::withHeaders([
+                'Accept' => 'application/json',
+            ])
+                ->withoutVerifying()
+                ->timeout(10) // 10s timeout
+            ->get($url, ['regNo' => $regNo]);*/
+            $response = Http::withHeaders([
+                'Accept' => 'application/json',
+            ])
+                ->withoutVerifying()
+                ->get(url('/api/get/excise/vehicle-info'), [
+                    'regNo' => $regNo,
+                ]);
+            Log::info("response");
+            Log::info($response);
+            $duration = round(microtime(true) - $start, 2);
+            $status = $response->status();
+            $body = $response->json() ?? [];
+            // Log Middleware API response
+            Log::info('âœ… [Main API] Middleware API response received', [
+                'regNo' => $regNo,
+                'status' => $status,
+                'duration' => "{$duration}s",
+                'response_sample' => substr(json_encode($body), 0, 500), // log sample only
+            ]);
+            // return response()->json($body);
+            return response()->json($body['data']);
+            /* return response()->json([
+                'data' => $body,
+        ]);*/
+        } catch (Exception $e) {
+            Log::error('âŒ [Main API] Middleware API call failed', [
+                'regNo' => $regNo,
+                'endpoint' => $url,
+                'error' => $e->getMessage(),
+            ]);
+            return response()->json([
+                'success' => false,
+                'message' => 'Failed to fetch Middleware API vehicle info. Please try again later.',
+            ], 500);
+        }
+    }
+    private function fetchExciseData(string $url, array $headers, string $regNo): ?array
+    {
+        foreach (['2w', '4w'] as $db) {
+            Log::info("Calling Excise API for DB: {$db}");
+            $response = Http::withHeaders($headers)
+                ->withoutVerifying()
+                ->timeout(10)
+                ->get($url, [
+                    'DB' => $db,
+                    'regNo' => $regNo,
+                ])
+                ->json();
+            Log::info("Excise Response ({$db})", $response ?? []);
+            // Only return if actual data is found
+            if (!empty($response['data'])) {
+                Log::info("Excise API Final Response (DB {$db})", $response);
+                return $response;
+            }
+        }
+        Log::warning("Excise API: No valid data found for {$regNo} in both 2W & 4W");
+        return null;
+    }
+}

@@ -1,0 +1,214 @@
+HikVision Artemis API — AK/SK Authentication & Usage Guide
+1. API Access Rules
+Item	Description
+Transmission Mode	HTTPS (secure)
+URL Format	https://${hostname}:${port}/artemis${uri}
+hostname: IP or domain of platform
+port: platform web access port
+uri: API path (e.g., /api/video/v1/cameras/previewURLs)
+Submission Method	POST
+Data Format	JSON (UTF-8)
+Security Authentication	AK/SK signature required (AppKey & AppSecret)
+Permission Control	API must be authorized, unauthorized access returns error
+Certificate Requirement	Not required currently
+2. API Response Format
+
+All API responses are JSON, fields in camelCase.
+
+Common Structure:
+{
+  "code": "0",       // Success = "0", Failure = hexadecimal string
+  "msg": "Message for connection/debugging",
+  "data": { ... }    // Depends on API
+}
+
+Examples
+
+Single Data Item:
+
+{
+  "code": "0",
+  "msg": "Success",
+  "data": {
+    "userId": 123,
+    "name": "John Doe"
+  }
+}
+
+
+Multiple Items with Paging:
+
+{
+  "code": "0",
+  "msg": "Success",
+  "data": {
+    "total": 5,
+    "pageSize": 20,
+    "pageNo": 1,
+    "list": [
+      {"userId": 123, "name": "John Doe"},
+      {"userId": 124, "name": "Jane Smith"}
+    ]
+  }
+}
+
+
+List without Paging:
+
+{
+  "code": "0",
+  "msg": "Success",
+  "data": {
+    "total": 5,
+    "list": [
+      {"userId": 123, "name": "John Doe"},
+      {"userId": 124, "name": "Jane Smith"}
+    ]
+  }
+}
+
+
+Error Example:
+
+{
+  "code": "0x0190020f",
+  "msg": "API authorization failed",
+  "data": ""
+}
+
+3. AK/SK Security Authentication
+3.1 Overview
+
+AppKey/AppSecret identify the caller.
+
+Request signature calculated using HMAC-SHA256 with AppSecret as key.
+
+Signature sent in X-Ca-Signature header.
+
+Optional headers:
+
+X-Ca-Timestamp (milliseconds since 1970)
+
+X-Ca-Nonce (unique ID per request to avoid replay)
+
+Required headers for signature:
+
+X-Ca-Key, X-Ca-Signature-Headers, and optionally Content-MD5, Date.
+
+3.2 Signature Calculation Rules
+
+StringToSign structure:
+
+HTTP_METHOD + "\n" +
+Accept + "\n" +
+Content-MD5 + "\n" +
+Content-Type + "\n" +
+Date + "\n" +
+CanonicalHeaders +  // headers in lowercase, sorted by dictionary
+Path + QueryString + BodyForm
+
+
+Headers for canonical string:
+
+Only include non-standard headers starting with X-Ca- or custom headers.
+
+Exclude: X-Ca-Signature, X-Ca-Signature-Headers, Accept, Content-Type, Content-MD5, Date, Content-Length, Host, Connection.
+
+Content-MD5:
+
+Calculate MD5 of JSON body (UTF-8), then Base64 encode.
+
+$contentMd5 = base64_encode(md5($bodyJson, true));
+
+
+Canonical Headers:
+
+Lowercase keys
+
+Sort alphabetically
+
+Format: key:value\n
+
+Trim whitespace around values
+
+Signature generation:
+
+signature = Base64(HMAC-SHA256(stringToSign, AppSecret))
+
+
+Send headers:
+
+X-Ca-Key: [AppKey]
+X-Ca-Signature: [calculated signature]
+X-Ca-Signature-Headers: [comma-separated lowercase header keys used in signature]
+X-Ca-Timestamp: [optional timestamp]
+X-Ca-Nonce: [optional nonce]
+
+3.3 URL & Body Parameters
+
+URL path + query + body form sorted alphabetically for signature.
+
+If body/query parameter is empty, include key only without =.
+
+Example:
+
+Path: /artemis/api/example
+Query: qa=a, qb=B
+BodyForm: a-body=a, x-body=x
+URL in StringToSign:
+/artemis/api/example?a-body=a&qa=a&qb=B&x-body=x
+
+3.4 Example Signature
+
+Request Address:
+
+http://example.com/artemis/api/example?qa=a&qb=B
+
+
+Headers:
+
+Accept: */*
+Content-Type: text/plain;charset=UTF-8
+X-Ca-Key: 29666671
+X-Ca-Timestamp: 1479968678000
+X-Ca-Nonce: 123456
+header-A: A
+header-B: b
+
+
+StringToSign:
+
+POST
+*/*
+dGhpcyBpcyBhIGV4YW1wbGU=
+text/plain;charset=UTF-8
+<empty-date>
+header-a:A
+header-b:b
+x-ca-key:29666671
+x-ca-timestamp:1479968678000
+/artemis/api/example?a-body=a&qa=a&qb=B&x-body=x
+
+
+Calculated Signature:
+
+XeBEg2Ifh+FOfeProHLMYz8luWkJ00Exx7N7tJuats8=
+
+
+Final Headers to Send:
+
+X-Ca-Key: 29666671
+X-Ca-Signature: XeBEg2Ifh+FOfeProHLMYz8luWkJ00Exx7N7tJuats8=
+X-Ca-Signature-Headers: header-a,header-b,x-ca-key,x-ca-timestamp
+
+4. Tips
+
+Always calculate Content-MD5 if body is non-empty JSON.
+
+Use X-Ca-Timestamp + X-Ca-Nonce to avoid replay.
+
+Log your StringToSign for debugging.
+
+Ensure line breaks \n exactly match spec.
+
+Sort headers and query/body parameters alphabetically.

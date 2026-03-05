@@ -1,0 +1,65 @@
+{
+	"info": {
+		"_postman_id": "01b99922-2a69-4ee0-a7f3-3aa6c253d5b4",
+		"name": "KP TP",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48599546",
+		"_collection_link": "https://asifleos-6545616.postman.co/workspace/Asif-Iqbal's-Workspace~44124773-1801-44d0-8d57-5e57398e2927/collection/48599546-01b99922-2a69-4ee0-a7f3-3aa6c253d5b4?action=share&source=collection_link&creator=48599546"
+	},
+	"item": [
+		{
+			"name": "https://webservices.ptpkp.gov.pk/api/v1/license/by-cnic",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "x-api-key",
+						"value": "dlms_kkkWI7KyRDQxeq3jkQmJe8RVssF1StoRIMAddLWo",
+						"type": "text"
+					},
+					{
+						"key": "X-API-Secret",
+						"value": "WaqlTGz19ovyqJSDbFvgTToGxSQ3zgRc7hr3FGpBJmj7IFFltlNutbLq4XpoGDJP",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"cnic\": \"1730134209589\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://webservices.ptpkp.gov.pk/api/v1/license/by-cnic",
+					"protocol": "https",
+					"host": [
+						"webservices",
+						"ptpkp",
+						"gov",
+						"pk"
+					],
+					"path": [
+						"api",
+						"v1",
+						"license",
+						"by-cnic"
+					],
+					"query": [
+						{
+							"key": "cnic",
+							"value": "1730134209589",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

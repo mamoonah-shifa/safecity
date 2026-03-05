@@ -1,0 +1,68 @@
+# create patch
+Compress-Archive -Path "app", "database", "routes", "resources", "config" -DestinationPath "C:\wamp64\www\tollplaza-api-$(Get-Date -UFormat %Y-%m-%d).zip"
+
+# backup file and databases
+
+cd /var/www/live/safecity-ng-api
+tar -czvf /var/www/live/backups/safecity-ng-api-$(date +\%Y\%m\%d_\%H\%M).tar.gz app database routes resources config
+
+cd /var/www/live/safecity-ng-app/dist/production
+// tar -czf /var/www/html/backups/tollplaza-ng-app-$(date +\%Y\%m\%d_\%H\%M).tar.gz production
+tar -czvf browser-backup-$(date +%F).tar.gz browser
+Restore the Backup file :
+tar -xzvf browser-backup-2025-09-12.tar.gz
+
+cd /var/www/live/safecity-ng-websocket
+tar -czf /var/www/backups/safecity-ng-websocket-$(date +\%Y\%m\%d_\%H\%M).tar.gz .env index.js package.json package-lock.json routes view
+tar -czf /var/www/backups/safecity-ng-websocket-$(date +\%Y\%m\%d_\%H\%M).tar.gz .env index.js package.json package-lock.json routes view
+
+mysqldump -uroot -pStr0ng123 safecity > /var/www/live/backups/safecity-$(date +\%Y\%m\%d_\%H\%M).sql // taking backup from production
+mysqldump -uroot -p l_safecity > C:\wamp64\www\safecity-$(date +\%Y\%m\%d_\%H\%M).sql // taking backup from production
+mysqldump -uroot -pStr0ng l_safecity3 > /var/www/live/backups/l_safecity3-$(date +\%Y\%m\%d_\%H\%M).sql // taking backup from production
+mysqldump -uroot -p safecity_live > /var/www/live/backups/l_safecity3-$(date +\%Y\%m\%d_\%H\%M).sql // taking backup from production
+
+mysql -u root -p safecity < "D:\l_safecity3-20250903_1325.sql"
+mysql -u l_safecity -pStr0ng l_safecity < "/var/www/html/backup/safecity_live.sql"  // uploading on staging
+mysql -u root -pStr0ng123 safecity < "/var/www/backups/safecity-20250923_1429.sql"
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=safecity
+DB_USERNAME=l_safecity
+DB_PASSWORD=Str0ng
+DB_STRICT=false
+
+
+# apply patch
+cd /var/www/html/tollplaza-api
+unzip tollplaza-api.zip
+
+
+run this command on database server after all the installation
+ALTER TABLE app_setting DROP INDEX app_setting_key_unique;
+ALTER TABLE app_setting ADD COLUMN status ENUM('Updated', 'Deprecated', 'Beta') DEFAULT 'Deprecated';
+
+tar -czf /var/www/live/backups/safecity-ng-api-$(date +\%Y\%m\%d_\%H\%M).tar.gz app bootstrap config database docs resources routes tests
+tar -czf /var/www/live/backups/safecity-ng-api-$(date +\%Y\%m\%d_\%H\%M).tar.gz vehicle cro_snapped cro_reference cro_full
+tar -czf /var/www/live/backups/safecity-ng-api-$(date +\%Y\%m\%d_\%H\%M).tar.gz app bootstrap config database docs resources routes tests
+tar -czf /var/www/live/backups/safecity-ng-app-$(date +\%Y\%m\%d_\%H\%M).tar.gz production
+tar -czf /var/www/live/backups/safecity-ng-websocket-$(date +\%Y\%m\%d_\%H\%M).tar.gz .env index.js package.json package-lock.json routes view
+
+
+----------Step 1:---------------
+cd /var/www/live/safecity-assets/
+tar -czf /var/www/live/backups/safecity-assets-$(date +\%Y\%m\%d_\%H\%M).tar.gz karachimap
+
+
+-------------Step 2------------------
+cd /var/www/live/safecity-ng-app/dist
+tar -czf /var/www/live/backups/safecity-ng-app-$(date +\%Y\%m\%d_\%H\%M).tar.gz production
+tar -czf /var/www/live/backups/safecity-ng-app-$(date +\%Y\%m\%d_\%H\%M).tar.gz browser
+
+-------------- Step 3 -----------
+cd /var/www/live/safecity-ng-websocket/
+tar -czf /var/www/live/backups/safecity-ng-websocket-$(date +\%Y\%m\%d_\%H\%M).tar.gz docs db.js .env .env.live.env .env.localhost.env .env.staging.env error.log .git .gitignore index.js node_modules output.log package.json package-lock.json routes view
+
+------------Step 4------------------
+cd /var/www/live/safecity-ng-api
+tar -czf /var/www/live/backups/safecity-ng-api-$(date +\%Y\%m\%d_\%H\%M).tar.gz app artisan composer.json composer.lock config database docs .editorconfig .env .env.example .env.live .env.localhost .env.staging .git .gitattributes .gitignore lang Noto_Nastaliq_Urdu package.json package-lock.json phpunit.xml README.md resources routes scripts tests vendor vite.config.js

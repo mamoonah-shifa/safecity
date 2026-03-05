@@ -1,0 +1,1015 @@
+﻿Camera Name,Area,IP Address,Online Status,Status Duration,Recording Status,Inspection Time,Resource Code
+(S192) Mumtaz H Rd Txtile AR1,root/Mumtaz Hassan Road Textile Plaza,172.30.1.20,Offline,1.70h,--,10-02-26 17:07,30e281e8f8ef4cd88883c1165eff3955
+(S192) Mumtaz H Rd Txtile AR2,root/Mumtaz Hassan Road Textile Plaza,172.30.1.21,Offline,0.19h,--,10-02-26 17:08,149b143f403b486290df35f3f2aeb69e
+(S201) MTK Rd U-Trn Near AR1,root/MT Khan Road U Turn Near Behria Complex 2,172.31.1.164,Offline,42Day4.05h,--,10-02-26 17:07,d1eed10e78584b4f985d146d0f043c5b
+(S201) MTK Rd U-Trn Near AR2,root/MT Khan Road U Turn Near Behria Complex 2,172.31.1.165,Offline,42Day4.05h,--,10-02-26 17:07,221f26d2df4242c187bcd36d4b2666fe
+(S209) Ferry Trmnl undr KPT AR1,root/Ferry Terminal under KPT Bridge,172.30.1.116,Offline,0.18h,--,10-02-26 17:08,9a2153a3f5f84e4a91507c839916ab67
+(S217) HBL Drgh Rd NASTP AR1,root/Habib Bank Near Drigh Road Bazar NASTP Uni Gate,172.29.1.132,Offline,29Day16.80h,--,10-02-26 17:07,32a4ad3fff98464d8eb48ddef643697d
+(S219) Razi RD Sh faisal FR1,root/RAZI RD SHAHRAH E FAISAL,172.28.2.29,Offline,0.71h,--,10-02-26 17:08,165f67bd2e19457c91d563d80096dcd9
+(S219) Razi RD Sh faisal FR2,root/RAZI RD SHAHRAH E FAISAL,172.28.2.28,Offline,0.71h,--,10-02-26 17:08,d9f31478788b4148b55bd5d42b2ca5f8
+(S220) Nursry Frnitre MKT FR1,root/NURSERY FURNITURE MKT,172.28.2.8,Offline,0.71h,--,10-02-26 17:08,43445fc71a4749e7bc9b3255176337eb
+(S24)Haqqani Chwk (AR),root/Haqqani Chowk,172.31.2.233,Offline,0.70h,--,10-02-26 17:07,49c71f467688456aacd7c5e584088761
+(S274) FTC Site A AR2,root/FTC Site A,172.28.1.198,Offline,0.71h,--,10-02-26 17:08,c3814f2f62c9437ca7a81ed47dd80424
+(S274) FTC Site A Ar1,root/FTC Site A,172.28.1.197,Offline,0.71h,--,10-02-26 17:08,065dcaa96e104fb9aa987edeb04f37ba
+(S281)  Core HQ ShFaisal AR1,root/Adjacent Core Head Quarters,172.28.1.148,Offline,51Day21.24h,--,10-02-26 17:07,7eff30c6e42c463b80ccd3b29e5aa716
+(S281)  Core HQ ShFaisal AR2,root/Adjacent Core Head Quarters,172.28.1.149,Offline,51Day21.24h,--,10-02-26 17:07,10f41fc56c434517af7705408d3a6479
+(S297) Ayesha Bwni Sh Faisal AR1,root/Ayesha Bawani,172.28.1.36,Offline,0.71h,--,10-02-26 17:08,4a60b98fcf3e432d83cf9a3d29abf7e0
+(S297) Ayesha Bwni Sh Faisal AR2,root/Ayesha Bawani,172.28.1.37,Offline,0.71h,--,10-02-26 17:08,caaa3a631fda4e75ae5032b35031252b
+(S298) RoomiMosq ShFaisal FR1,root/Cut Roomi Masjid Block-6 PECHS,172.28.2.141,Offline,2.22h,--,10-02-26 17:07,1cb545fe27a340bf9c6065b47036ca3f
+(S298) RoomiMosq ShFaisal FR2,root/Cut Roomi Masjid Block-6 PECHS,172.28.2.140,Offline,2.22h,--,10-02-26 17:07,5d40ae76e95f4ed7a2967511839512a8
+(S41) Wireless gate AR1,root/Wireless Gate,172.26.1.84,Offline,0.21h,--,10-02-26 17:07,6fe79881a99b42888e47e3985cc87f89
+(S41) Wireless gate AR2,root/Wireless Gate,172.26.1.85,Offline,0.21h,--,10-02-26 17:07,b498a0c60e404d1f9d23310625d87c9f
+(S67) Twrds Mazr e Quaid (AR02),root/TOWARDS MAZAR E QUAID,172.28.1.245,Offline,0.71h,--,10-02-26 17:08,3b5dd77f2bcf4a74bead06d426df0efd
+ADJACENT HABIB METRO HEAD OFFICE,root/Terminal 1,172.31.3.25/10.0.111.12,Offline,3.74h,--,10-02-26 17:07,bc22020d2e61477788de19cd4b86ba1d
+Additional Regen Plaza ANPR-1,root/Additional Regen Plaza,172.28.1.52,Offline,11Day10.24h,--,10-02-26 17:07,309c86f5b10f4eb29e34c746ef7334f8
+Additional Regen Plaza AR2,root/Additional Regen Plaza,172.28.1.53,Offline,11Day10.24h,--,10-02-26 17:07,538c829efc294daa92df27029fb2ea9b
+Adjacent Habib Metro Head Office,root/Adjacent Habib Metro Head Office ,172.31.3.28,Offline,0.21h,--,10-02-26 17:07,bbeac65355ae46fbbb40c5fa4464d763
+Adjacent Habib Metro Head Office FR1,root/Adjacent Habib Metro Head Office ,172.31.3.24,Offline,0.70h,--,10-02-26 17:07,cd5aeb322e454a4eb2b8982ad3c78125
+Adjacent Habib Metro Head Office FR2,root/Adjacent Habib Metro Head Office ,172.31.3.22,Offline,0.19h,--,10-02-26 17:08,5aa8a51209e04851a8e79d2261f6d4f4
+Arts Council Gate 1 FR2,root/Arts Council Gate 1,172.31.4.100,Offline,0.70h,--,10-02-26 17:07,ea57d59ac61443a5b7b88ffc4819c181
+Arts Council Gate 1 FR4,root/Arts Council Gate 1,172.31.4.105,Offline,0.18h,--,10-02-26 17:08,8699fd596f7c4df6bd141d4d18095c21
+Ayesha Bhawani FR1,root/Ayesha Bawani,172.28.1.39,Offline,0.71h,--,10-02-26 17:08,322271103d284b7c9525237a57ac42c2
+Ayesha Bhawani FR2,root/Ayesha Bawani,172.28.1.40,Offline,0.71h,--,10-02-26 17:08,c5c295f93fc6432fa92e4daffa51df55
+Banglow B6 Near Kikri Ground IG House RD FR 01,root/Banglow B6 Near Kikri Ground IG House RD,172.24.2.236,Offline,4.25h,--,10-02-26 17:07,e2bb3026edd842618f4473f41ff33ed6
+Cut Dehli Sweet Hamdard Univers,root/Terminal 7,172.28.2.105/10.0.108.12,Offline,3Day6.08h,--,10-02-26 17:08,a557c99f5e264516afd64977e6d85e82
+Cut Dehli Sweet Hamdard Univers,root/Terminal 7,172.28.2.104/10.0.108.12,Offline,3Day6.08h,--,10-02-26 17:08,d0feb244619a496b8c72becf8392861d
+Cut Roomi Masjid Block-6 PECHS ANPR-1,root/Cut Roomi Masjid Block-6 PECHS,172.28.2.134,Offline,2.23h,--,10-02-26 17:07,7fff47fc2aa44182aa97991b3778edbb
+Cut Roomi Masjid Block-6 PECHS ANPR-2,root/Cut Roomi Masjid Block-6 PECHS,172.28.2.135,Offline,2.23h,--,10-02-26 17:07,d363fe258c674be3a4b745e76b10f3a2
+Data corner FR1,root/Data corner,172.31.3.157,Offline,0.21h,--,10-02-26 17:07,66be70e150154db6bd58197f83d232ec
+Data corner FR2,root/Data corner,172.31.3.148,Offline,0.21h,--,10-02-26 17:07,e66de2e4b34148fd96717caa40e384ed
+Expo Centre Gate Opp SSGC FR-2,root/Expo Centre Gate Opp SSGC,172.29.1.124,Offline,11Day10.24h,--,10-02-26 17:07,43f46592882945c6870a49221273d6ac
+FOREGION AFFAIRS ANPR 1,root/Foreign affairs,172.28.1.212,Offline,0.71h,--,10-02-26 17:08,f0cc21f852fd48c4beeab50086c77c8e
+FOREGION AFFAIRS ANPR 2,root/Foreign affairs,172.28.1.214,Offline,0.71h,--,10-02-26 17:08,7c246f3881544ebe8572dcf6fb49dd1f
+ferv,root/Foreign affairs,172.28.1.213,Offline,0.71h,--,10-02-26 17:08,0a469778b2c54f2a86f8df8a5134d5ff
+FOREGION AFFAIRS ANPR 4,root/Foreign affairs,172.28.1.215,Offline,0.71h,--,10-02-26 17:08,58d7e42c4e3445fd9e32b22f3901f93d
+GPO Sharah-e-Faisal Site B,root/Terminal 7,172.28.2.41/10.0.108.12,Offline,0.71h,--,10-02-26 17:08,900598a2841a40f897f936ffe5fc326c
+HIMILTON COURT,root/Terminal 4,172.24.1.40/10.0.112.12,Offline,19Day2.77h,--,10-02-26 17:07,163fc1c6741a417b87a44b8f39045107
+Haqqani Chowk FR3,root/Haqqani Chowk,172.31.2.232,Offline,3Day12.65h,--,10-02-26 17:07,4c6ff308164b4f97ac47f7232a313e67
+Haqqani Chowk FR6,root/Haqqani Chowk,172.31.2.230,Offline,0.21h,--,10-02-26 17:07,f2f9284b51924afd826449507f270003
+Himilton Court ITS-01,root/Terminal 4,172.24.1.41/10.0.112.12,Offline,19Day2.77h,--,10-02-26 17:07,e246b9b4c20041a08250681707555c26
+IPCamera 03,root/Terminal 4,172.24.3.41/10.0.112.12,Offline,19Day2.77h,--,10-02-26 17:07,d9c8df9595a740fb8865c26675515278
+IPCamera 04,root/Terminal 4,172.24.3.40/10.0.112.12,Offline,19Day2.77h,--,10-02-26 17:07,c94d285325434a78b3a9cf2e9370789f
+IPdome,root/FTC Site A,172.28.1.196,Offline,0.71h,--,10-02-26 17:08,2ea45a37a1fd4c1190846536d29fb1bd
+Jinnah Bridge FLY Over Mauripur ,root/Jinnah Bridge Flyover Mauripur road side start of bridge,172.30.1.93,Offline,0.18h,--,10-02-26 17:08,45afe2d5522d4ced81cddd9304356c97
+MT Khan Road Arif Habib ANPR1,root/MT Khan Road Arif Habib,172.31.1.132,Offline,0.21h,--,10-02-26 17:07,f3f3b8f3258a4712bf3ad179579bfe3c
+MT Khan Road Arif Habib ANPR2,root/MT Khan Road Arif Habib,172.31.1.133,Offline,0.21h,--,10-02-26 17:07,b0d61067556140509e34776a696efa32
+MT Khan Road Arif Habib ANPR3,root/MT Khan Road Arif Habib,172.31.1.134,Offline,0.21h,--,10-02-26 17:07,b02bc637c1f440ec9236df982a28e47b
+MT Khan Road Arif Habib FR-1,root/MT Khan Road Arif Habib,172.31.1.140,Offline,0.20h,--,10-02-26 17:07,7ee62243213b4009945ab826953e5dc8
+MT Khan Road Arif Habib FR-2,root/MT Khan Road Arif Habib,172.31.1.141,Offline,0.20h,--,10-02-26 17:07,b04cea647be1465c89d8eb3b655c7dc2
+Mazar Army Public School Rd ANPR-1,root/Mazar Army Public School Rd,172.17.1.116,Offline,0.71h,--,10-02-26 17:08,a4bc930223744f70aca2211f7fe11f2b
+Mazar Army Public School Rd ANPR-2,root/Mazar Army Public School Rd,172.17.1.117,Offline,0.71h,--,10-02-26 17:08,20b5256c098d446abc598e1d9fb06a06
+Mazar Army Public School Rd FR 1,root/Mazar Army Public School Rd,172.17.1.125,Offline,0.71h,--,10-02-26 17:08,ea22c30df314446b9d447fa6c1f0fbdd
+Mazar Army Public School Rd FR 2,root/Mazar Army Public School Rd,172.17.1.126,Offline,0.71h,--,10-02-26 17:08,6ec3210e5e3243a19f7c09d5e124de48
+Metrolpole avari tower ANPR-1,root/Metrolpole avari tower,172.21.2.4,Offline,14Day19.13h,--,10-02-26 17:07,06c214ed4d7649b59d0b462e3abdf1d1
+Metrolpole avari tower ANPR-2,root/Metrolpole avari tower,172.21.2.5,Offline,14Day19.13h,--,10-02-26 17:07,75c718de65bb47abb898f729566e7753
+Metropole from PC Hotel-72,root/Traffic Violation,172.21.2.72/10.0.3.150,Offline,76Day14.78h,--,10-02-26 17:07,b4fc617de31c45f8bd461e91630e6864
+Mumtaz Hassan Road Textile Plaza FR2,root/Mumtaz Hassan Road Textile Plaza,172.30.1.24,Offline,0.21h,--,10-02-26 17:07,e592788b450249f4948b09692b88f1a0
+Natha Khan ANPR-1,root/Falaknaz Tower Shahr e faisal,172.25.1.37,Offline,23Day22.64h,--,10-02-26 17:07,54924b76fe494d26b3c6d2a5c0d23270
+Natha Khan ANPR-2,root/Falaknaz Tower Shahr e faisal,172.25.1.36,Offline,9Day3.63h,--,10-02-26 17:07,2e5c6100c6d0483898dbfef2ac22a2e8
+Nursery Furniture MKT ANPR-1,root/NURSERY FURNITURE MKT,172.28.2.4,Offline,0.71h,--,10-02-26 17:08,ac91e3843c604162b8d081543d820efa
+Nursery Furniture MKT ANPR-2,root/NURSERY FURNITURE MKT,172.28.2.5,Offline,0.71h,--,10-02-26 17:08,ed698b6b06ba4c909307f984bb68ea23
+Nursery Furniture MKT FR2,root/NURSERY FURNITURE MKT,172.28.2.7,Offline,0.71h,--,10-02-26 17:08,9f62be9d784942ac8664566647edb72f
+Opposite Ghalib ANPR 1,root/Side road opposite Tipu Sultan Fly over,172.28.2.229,Offline,14.86h,--,10-02-26 17:07,b9e111b0df6c4b91aa1e976fd8699ae6
+PASSPORT OFFICE FR1,root/Passport office,172.27.1.39,Offline,3Day20.74h,--,10-02-26 17:07,883af26fb42d4be29d7a2ba58f8194c2
+PASSPORT OFFICE FR2,root/Passport office,172.27.1.40,Offline,3Day20.74h,--,10-02-26 17:07,2b7d17d541344bfead67ad44e4b9c4e5
+PIDC CHOCK SITE B ITS 2,root/Terminal 1,172.31.2.201/10.0.111.12,Offline,3.74h,--,10-02-26 17:07,c583b46e9f644b18aed7aa1c86da9906
+PIDC CHOWK SITE B,root/Terminal 1,172.31.2.200/10.0.111.12,Offline,3.74h,--,10-02-26 17:07,31704232056b46f3ae943d0e0f5863ca
+PS Preedy ANPR-1,root/PS Preedy,172.27.1.68,Offline,3Day20.74h,--,10-02-26 17:07,de4230d82ca54c2696f99f67e809a968
+PS Preedy FR1,root/PS Preedy,172.27.1.70,Offline,3Day20.74h,--,10-02-26 17:07,7b3262ca9410465fb52768073468f83b
+PS Preedy FR2,root/PS Preedy,172.27.1.77,Offline,3Day20.74h,--,10-02-26 17:07,6c358aba3b214d119f506af2c9c959f9
+Passport Chowrangi ANPR-1,root/Passport Chowrangi,172.27.1.52,Offline,3Day20.74h,--,10-02-26 17:07,925e2dd775ef479aac1522cde458b1e0
+Passport Chowrangi ANPR-2,root/Passport Chowrangi,172.27.1.53,Offline,3Day20.74h,--,10-02-26 17:07,92d8934dd82a4d09ba26a2125ddec114
+Passport Chowrangi FR1,root/Passport Chowrangi,172.27.1.55,Offline,3Day20.74h,--,10-02-26 17:07,798ce15a4bc24f4999ab9e696f9233a7
+Passport Chowrangi FR2,root/Passport Chowrangi,172.27.1.56,Offline,3Day20.74h,--,10-02-26 17:07,b042f21ae10143d2afb20c33e34d7b2b
+Preedy Street PS ANPR-1,root/Preedy Street PS,172.27.1.20,Offline,3Day20.74h,--,10-02-26 17:07,a09feacf071f47b4a107f2f64851d04e
+Preedy Street PS ANPR-2,root/Preedy Street PS,172.27.1.21,Offline,3Day20.74h,--,10-02-26 17:07,75be6a1cebe344548e57e8efd7238000
+Preedy Street PS FR1,root/Preedy Street PS,172.27.1.28,Offline,3Day20.74h,--,10-02-26 17:07,748b09ce2aa24bd3b8ea3965613fc56d
+Preedy Street PS FR2,root/Preedy Street PS,172.27.1.29,Offline,3Day20.74h,--,10-02-26 17:07,896798290b864903ac213de61d75cd4e
+RAZI RD SHAHRAH E FAISAL ANPR-1,root/RAZI RD SHAHRAH E FAISAL,172.28.2.20,Offline,0.71h,--,10-02-26 17:08,aeb62d4645044e6cb9b96988a9cf8283
+RAZI RD SHAHRAH E FAISAL ANPR-2,root/RAZI RD SHAHRAH E FAISAL,172.28.2.21,Offline,0.71h,--,10-02-26 17:08,542dff4693964797bf18de0d7e1f711c
+Razi RD Shahra e faisal FR3,root/RAZI RD SHAHRAH E FAISAL,172.28.2.25,Offline,0.71h,--,10-02-26 17:08,4da34ce0804147118a373e70adb027b6
+S(30) Passport Office AR1,root/Passport office,172.27.1.36,Offline,3Day20.74h,--,10-02-26 17:07,b012b2ad24b441d7897a14eb305626a2
+S(30) Passport Office AR2,root/Passport office,172.27.1.37,Offline,3Day20.74h,--,10-02-26 17:07,59a0b60e9781449189ac78e90bcfa533
+S(66) Twds Sindhi Mslm Ar1,root/TOWARDS SINDH MUSLIM SOCIETY,172.28.1.228,Offline,0.71h,--,10-02-26 17:08,bbc7507500a44bf7bfc0d4a049647f00
+S(66) Twds Sindhi Mslm Ar2,root/TOWARDS SINDH MUSLIM SOCIETY,172.28.1.229,Offline,0.71h,--,10-02-26 17:08,a2f9184bb132408e981cec597c8b54a2
+SM Law College FR-2,root/SM Law College,172.31.3.55,Offline,0.18h,--,10-02-26 17:08,2994d526c0c74733b684501110df3e53
+Secretariat inside rd FR1,root/Secretariat INSIDE rd,172.31.4.72,Offline,0.21h,--,10-02-26 17:07,7ae5d970b13341128379dfc896caa891
+Secretariat inside rd FR3,root/Secretariat INSIDE rd,172.31.4.76,Offline,1.70h,--,10-02-26 17:07,a18a9c641fb94bdf94e69ff1fb94cfab
+Secretariat inside rd FR4,root/Secretariat INSIDE rd,172.31.4.77,Offline,0.21h,--,10-02-26 17:07,f44be4305dc64416b979b7795ab7e87e
+Shaheen Complex ANPR-1,root/Shaheen Complex,172.31.3.196,Offline,0.21h,--,10-02-26 17:07,6bf598a7f5594a13b7a57c082c2fa00d
+Stock Exchange ITS,root/Terminal 1,172.31.1.249/10.0.111.12,Offline,3.74h,--,10-02-26 17:07,c57681e82e3c4c7fb941903458a43f55
+Supreme Court Registry FR-1,root/Supreme Court Registry,172.31.3.188,Offline,0.20h,--,10-02-26 17:07,441694d8b1c94d9fbba6f6f90a4a88d1
+Towards K electric office II Chundrigarh Rd FR1,root/Towards K electric office II Chundrigarh Rd,172.31.3.220,Offline,3Day12.65h,--,10-02-26 17:07,04d38e9acdb1496b910484d362cced5d
+Towards Ranger Head Quarters 152,root/Terminal 1,172.31.1.249/10.0.111.12,Offline,3.74h,--,10-02-26 17:07,089b465d902f42f5b60ee547fd149d61
+Towards Sindh muslim society,root/TOWARDS SINDH MUSLIM SOCIETY,172.28.1.238,Offline,0.71h,--,10-02-26 17:08,05ebd319953445c8a63f5183b20c2606
+Towards Sindh muslim society,root/TOWARDS SINDH MUSLIM SOCIETY,172.28.1.237,Offline,0.71h,--,10-02-26 17:08,f0aa59806c3c4b95be4d8f19cc956dfc
+Tower Chowk FR1,root/Tower Chowk,172.30.1.55,Offline,3.24h,--,10-02-26 17:07,40ce4e4a9ee5474cb02b01aeffc022a7
+Tower Chowk FR2,root/Tower Chowk,172.30.1.56,Offline,0.21h,--,10-02-26 17:07,878222143b9940d698252e9c1dc564cb
+USA Residence Fatima Jinnah road FR2,root/USA Residence Fatima Jinnah road,172.21.1.44,Offline,4Day5.33h,--,10-02-26 17:07,4e5cde05d04b4e1b8853fa05e5d27b6d
+Wireless gate,root/Wireless Gate,172.26.1.93,Offline,0.20h,--,10-02-26 17:07,975ffd3b408b4e078179dc590d98e977
+Wireless gate,root/Wireless Gate,172.26.1.92,Offline,0.20h,--,10-02-26 17:07,9921329fc48f41dbbdc4a0d42cee73d6
+(243) City Station ovr Brdg AR1,root/City Station Over Head Bridge Entrance Near Race Course,172.21.1.180,Online,1Day21.21h,Recording,10-02-26 17:07,9bfc6481559048b893834c17da91f8d7
+(244) Bridge View Aptt AR1,root/Near Bridge View Appartment,172.21.1.164,Online,1Day21.21h,Recording,10-02-26 17:07,1db81d6b1004441992dc12a3a17da662
+(S05)HBL Plaza Mn Gt (AR01),root/HBL Plaza Main Gate,172.31.1.52,Online,14Day0.42h,Recording,10-02-26 17:07,fdfb29555b684201a0525413f05c18dc
+(S102) Opp IGP House  ANPR,root/Opposite IGP House,172.24.2.201,Online,15.37h,Recording,10-02-26 17:07,b699a3009b634a44ad3179164721f981
+(S102) Opp IGP House AR1,root/Opposite IGP House,172.24.2.198,Online,15.86h,Recording,10-02-26 17:07,155f109d14a34a80b13862faf29c6785
+(S104) Bride Vw Store (AR01),root/Bride View Store,172.21.2.164,Online,25Day9.94h,Recording,10-02-26 17:07,9dfef39f2e8d43f7af895da55821d915
+(S104) Bride Vw Store (AR02),root/Bride View Store,172.21.2.165,Online,25Day9.94h,Recording,10-02-26 17:07,c971acf0eebf4bd2af3f9ab4f0f860a6
+(S106) Shaheen Market Sch AR1,root/Shaheen Market Schon Circle,172.24.2.36,Online,39Day0.93h,Undetected,10-02-26 17:07,c897d1302d674d999da0bcdb6e836647
+(S106) Shaheen Market Sch AR2,root/Shaheen Market Schon Circle,172.24.2.37,Online,39Day0.93h,Recording,10-02-26 17:07,f8d3cebb9c544a189cba3602b76c4872
+(S107) Shn Mkt Blal Statny (AR),root/Shaheen Market Bilal Stationary Corner,172.24.1.101,Online,15.37h,Unrecorded,10-02-26 17:07,7eee470410f345f9baaed58fff71fc9b
+(S110) Opp Kundn Mkt Jmt Kh AR1,root/Opposite Kundan Market Jamat Khana,172.24.2.69,Online,39Day0.93h,Recording,10-02-26 17:07,f6c06258e951483fb9bf9a3deaa50332
+(S110) Opp Kundn Mkt Jmt Kh AR2,root/Opposite Kundan Market Jamat Khana,172.24.2.70,Online,39Day0.93h,Recording,10-02-26 17:07,d35fc01a9c244a32913c43a182d3fdf1
+(S111) St Michael School AR1,root/St. Michael School Blk-7,172.24.3.4,Online,15.37h,Recording,10-02-26 17:07,ca32c3356e5c492087c51de87cbd698d
+(S111) St Michael School AR2,root/St. Michael School Blk-7,172.24.3.5,Online,15.37h,Recording,10-02-26 17:07,94532ef0791d4c44b2c463fa0fe18c4b
+(S112)Trafc Chwki 2 Swrd (AR1) ,root/Traffic Chowki Two Swords,172.24.1.164,Online,15.37h,Undetected,10-02-26 17:07,8393a4cd3e754f288bf1e7d546912ad4
+(S112)Trafc Chwki 2 Swrd (AR2) ,root/Traffic Chowki Two Swords,172.24.1.165,Online,15.37h,Undetected,10-02-26 17:07,63b61635ad4e4a79bcd2a2f9a88f3be0
+(S121) Hijrat Clny Mai Kolac AR1,root/Hijrat Colony Mai Kolachi Road,172.24.5.4,Online,15.37h,Unrecorded,10-02-26 17:07,e05091dd36e247aa9a871eaa3a832a34
+(S122) Bar b q Tonight Mn Rd(AR),root/Bar B Q tonight main road,172.22.2.133,Online,11Day4.17h,Recording,10-02-26 17:07,e79f72e165f741b6ac61eccf8d640c4b
+(S122) Bar b q Tonight Mn Rd(PZ),root/Bar B Q tonight main road,172.22.2.135,Online,11Day4.17h,Unrecorded,10-02-26 17:07,1845a81eb27741a3aaab843ef56788de
+(S129)Bar b q tnyt Svc Rd (AR1),root/Bar B Q Tonight Service Road,172.24.3.37,Online,15.37h,Recording,10-02-26 17:07,c5032bafdfd846348af52efa3eaa6043
+(S129)Bar b q tnyt Svc Rd (AR2),root/Bar B Q Tonight Service Road,172.24.3.38,Online,15.37h,Recording,10-02-26 17:07,1ad57b0f72fb471c956b5e3a95eca805
+(S133) USA Embsy (AR01),root/USA EMBASSY,172.21.1.20,Online,39Day0.93h,Recording,10-02-26 17:07,852f912d7f8045a786c0bac9e7fecc56
+(S133) USA Embsy (AR02),root/USA EMBASSY,172.21.1.21,Online,39Day0.93h,Recording,10-02-26 17:07,bbea929cd4aa4765a2c5c0118749fa6a
+(S136)PIDC Chwk Site A (AR1),root/PIDC Site A,172.31.2.180,Online,14Day0.43h,Recording,10-02-26 17:07,14a1dfcde33f486b9f2d6c8ea3ee2a14
+(S136)PIDC Chwk Site A (AR3),root/PIDC Site A,172.31.2.182,Online,14Day0.43h,Recording,10-02-26 17:07,7437ca7789d647c3b177ecbd48a255b2
+(S137) PIDC chwk Site B AR1,root/PIDC Site B,172.31.2.196,Online,13Day23.42h,Recording,10-02-26 17:07,99a6ec57951545a6a2fa7b3db093e035
+(S137) PIDC chwk Site B AR2,root/PIDC Site B,172.31.2.197,Online,14Day0.43h,Recording,10-02-26 17:07,9414a25c0abc4459976a4ea311ddd1ea
+(S138) CM Hs Crnr AR1,root/CM House Corner,172.31.2.164,Online,3Day16.69h,Recording,10-02-26 17:07,d962786156d74aa8ae42a48228dd4612
+(S138) CM Hs Crnr AR2,root/CM House Corner,172.31.2.165,Online,3Day16.69h,Recording,10-02-26 17:07,0a391aba7fc444ec93168adf6ee1291d
+(S139) Sobraj Hsptl Rd FR,root/Sobraaj Hospital Rd,172.31.3.92,Online,13Day23.41h,Recording,10-02-26 17:07,fc8664821ab04863b875375cd0563af6
+(S141) Al Farooq Mosq AR1,root/Al Farooq masjid CTD house near PIDC,172.31.2.148,Online,3Day16.19h,Recording,10-02-26 17:07,3ec8322992634f25b938dd588843b938
+(S141) Al Farooq Mosq CTD AR2,root/Al Farooq masjid CTD house near PIDC,172.31.2.149,Online,3Day16.19h,Recording,10-02-26 17:07,bb67091db90243c286c4744b00e53f73
+(S142) Sultanabad  AR1,root/Sultanabad,172.31.1.212,Online,14Day0.42h,Recording,10-02-26 17:07,7dcbd8ae9f0b449ea71e835edc420a9c
+(S142) Sultanabad AR 2,root/Sultanabad,172.31.1.213,Online,14Day0.42h,Recording,10-02-26 17:07,603be8afa9134bf69b11d00439877114
+(S143) MTK Rd near PIDC AR1,root/MT khan Road Near PIDC Bridge,172.31.1.228,Online,13Day23.41h,Recording,10-02-26 17:07,d15357c19dba43b4960b873efd985508
+(S145) Cantt Sttn AR1,root/Cant Station,172.21.1.132,Online,17Day15.89h,Recording,10-02-26 17:07,1222c2914cc443ccaa081e9086f4c5c2
+(S145) Cantt Sttn AR2,root/Cant Station,172.21.1.133,Online,0.21h,Recording,10-02-26 17:07,988634d564bc4064b167e4409ab2da93
+(S150)Metropole twrd Gov Hse Anp,root/Metropole towards governor house,172.21.2.214,Online,15.37h,Recording,10-02-26 17:07,1979216642b34c2781a59f4407ad3cde
+(S153) JPMC Opst AR1,root/JPMC Opposite,172.28.1.100,Online,11.83h,Recording,10-02-26 17:07,aa6798a5655f40b6858535295d97323c
+(S154) Hoshang Chwk Site B AR1,root/Hoshang Chowk Site B,172.21.2.116,Online,15.37h,Recording,10-02-26 17:07,df0614a99387463a9fe9a723995e9671
+(S154) Hoshang Chwk Site B AR2,root/Hoshang Chowk Site B,172.21.2.117,Online,15.37h,Recording,10-02-26 17:07,8dc126f03d464c81af3da468b53e89b9
+(S157) Medi Link 2 Tlwr (AR01),root/Medi Link Clifton Do Talwar,172.24.2.87,Online,15.37h,Recording,10-02-26 17:07,35435e5f3eb04f0aa38d2b4d5f5e1211
+(S157) Medi Link 2 Tlwr (AR02),root/Medi Link Clifton Do Talwar,172.24.2.88,Online,15.37h,Recording,10-02-26 17:07,592255213fbb478e8de43260d41c9bcd
+(S158) Khkashan MKT (AR01),root/Kehkashan Market,172.24.1.84,Online,24Day11.71h,Undetected,10-02-26 17:07,21372627be0943ddb84585eaaa3a695b
+(S158) Khkashan MKT (AR02),root/Kehkashan Market,172.24.1.85,Online,24Day11.71h,Undetected,10-02-26 17:07,178f8154494e427e88d77d6bfc75d7bc
+(S159) Saba A Near Shams (AR),root/Saba Avenue Near Kh-e-Shamsheer,172.22.1.100,Online,11Day4.17h,Recording,10-02-26 17:07,5f9ebb5fc2ff48a2a570b3c6af644490
+(S16) Twrds YMCA AR1,root/Towards YMC,172.21.1.212,Online,39Day0.93h,Recording,10-02-26 17:07,674c5e90f89140079a854642d13186c9
+(S16) Twrds YMCA AR2,root/Towards YMC,172.21.1.213,Online,39Day0.93h,Recording,10-02-26 17:07,2d954efe0a72409e8ca116526c387e16
+(S160) Millenium Mall ANPR,root/Millenium Mall,172.29.1.73,Online,2Day2.27h,Recording,10-02-26 17:07,d3f673a13a9b4c56bb9b684f7f57699b
+(S161)St-28 E-St Ph-V (AR),root/Street-28 E-Street Phase-V Ext.,172.22.1.69,Online,11Day4.17h,Recording,10-02-26 17:07,12e8b14c9c8b4220abff98ac43759165
+(S163) ASG Shrine (AR),root/Abdullah Shah Ghazi Shrine,172.22.3.56,Online,11Day4.17h,Recording,10-02-26 17:07,601243d934d1406fb987f0589af14fc8
+(S163) ASG Shrine (AR),root/Abdullah Shah Ghazi Shrine,172.22.3.55,Online,11Day4.17h,Recording,10-02-26 17:07,a8d712c971bf4b75b380913bfea894ba
+(S164) St 31-E (AR),root/Street-31 E-Street Phase-V Ext.,172.22.1.86,Online,8.29h,Recording,10-02-26 17:07,9d00343271fe4fb7a72786491e1adc01
+(S164) St 31-E (AR2),root/Street-31 E-Street Phase-V Ext.,172.22.1.87,Online,8.29h,Recording,10-02-26 17:07,dbe1bcf8c29a49ba8ff256479cbaa2fc
+(S170) 3 Tlwr Gulf Mkt AR1,root/Teen Talwar Gulf Market,172.24.1.68,Online,24Day10.82h,Recording,10-02-26 17:07,df2bcb0ec62d4267b36ef15e24b9ff7f
+(S171) Frnch Cultr AR1,root/French culture,172.24.4.20,Online,15.37h,Recording,10-02-26 17:07,525a58d82e134e088a9b3ba7b0dcd3f6
+(S171) Frnch Cultr AR2,root/French culture,172.24.4.21,Online,15.37h,Recording,10-02-26 17:07,a802b90dcb754eaf99617c45c4e521b3
+(S172) Kalsoom Court AR1,root/Kalsoom Court,172.24.4.228,Online,15.37h,Recording,10-02-26 17:07,3d2c262b107042fe896b695a3b9ba22e
+(S176) Edhi Cntr Blk8 AR1,root/Edhi Centre Block-8,172.24.3.132,Online,15.37h,Recording,10-02-26 17:07,8e8018dd12e141c7990e70dafadd350f
+(S178) Ashiyanan Mkt AR1,root/Ashyana Market,172.24.3.116,Online,15.37h,Undetected,10-02-26 17:07,8508895132704d799ef563614cb0c82e
+(S179) Islamic Chmbr AR1,root/Islamic Chamber,172.24.4.212,Online,15.37h,Recording,10-02-26 17:07,19d009cc7b434270afaaf6d4e6f8a716
+(S180) Bhnd Ashiyanan Mkt AR1,root/Behind Ashyina Market,172.24.3.100,Online,15.37h,Recording,10-02-26 17:07,10f259e4aed8463d94e1849383a9f0eb
+(S183) Uzma Mkt Near Shon AR1,root/Uzma Market near schon circle,172.24.2.52,Online,23Day14.64h,Recording,10-02-26 17:07,f1221211d0184fca8ec9f226839e0f9e
+(S184) Inside NHS Society AR1,root/Inside NHS Society Fleet Chowk Site B/Inside NHS Society Fleet Chowk Site A,172.24.2.100,Online,39Day0.93h,Recording,10-02-26 17:07,4e8bd842418c4e2b9ae4b330d886b323
+(S184) Inside NHS Society AR2,root/Inside NHS Society Fleet Chowk Site B/Inside NHS Society Fleet Chowk Site A,172.24.2.101,Online,39Day0.93h,Recording,10-02-26 17:07,8baee47f88a14dd999f79b6de53e2bf0
+(S185) Inside NHS Society AR1,root/Inside NHS Society Fleet Chowk Site B,172.24.2.116,Online,34Day1.98h,Recording,10-02-26 17:07,cb492645cc904ed2b41d8ffdede42be0
+(S186) Dunkinpole twrds For AR1,root/Dunkin donuts near forum Mall,172.24.4.244,Online,15.37h,Recording,10-02-26 17:07,87ad801462cd489eb71e6461340f3afe
+(S187) Near IDEAS Beh Ocaen AR1,root/Near Ideas Before Ocean Mall,172.24.3.84,Online,15.37h,Recording,10-02-26 17:07,0a2fbee4d4484250a1a86c2a6c5472ff
+(S188) Zamzamapole Bfr Side AR1,root/Zamzama Lane 10 Back Side,172.24.2.132,Online,38Day5.90h,Recording,10-02-26 17:07,04f10cb39814487ab1117c71a2eb7b62
+(S189) MTK Rd Near U-Trn AR1,root/MT Khan Road Near U turn,172.31.2.116,Online,14Day0.42h,Recording,10-02-26 17:07,2396de9ccd3f4abe8ef58f01cd435706
+(S189) MTK Rd Near U-Trn AR2,root/MT Khan Road Near U turn,172.31.2.117,Online,14Day0.42h,Recording,10-02-26 17:07,63aa2531c2e0479f90e2c4208fedacfc
+(S194) Kharadar Chwk AR1,root/Kharadar Chowk,172.30.1.132,Online,4Day20.50h,Recording,10-02-26 17:07,aef76ca65ebc469eae06d91bfdeca7b2
+(S194) Kharadar Chwk AR2,root/Kharadar Chowk,172.30.1.133,Online,1Day14.64h,Recording,10-02-26 17:07,a1e35286627b446fb567189b0bf8f988
+(S195) R Narine Mandir AR1,root/Raam Swami Narine Mandir,172.31.2.68,Online,1Day8.57h,Recording,10-02-26 17:07,c3710bb4652b4075b9861eaa4ab0a3cb
+(S198) Tower Chwk AR1,root/Tower Chowk,172.30.1.52,Online,2.22h,Recording,10-02-26 17:07,6b11d38a579c403ba5a12e6b0faa6ad5
+(S198) Tower Chwk AR2,root/Tower Chowk,172.30.1.53,Online,0.20h,Recording,10-02-26 17:07,e7f4f8d2c1814252b9525118ee613b55
+(S199) Mai Kolchi Rd Near NL AR1,root/Mai koalchi road near NLC Chowrangi,172.31.2.132,Online,13Day23.91h,Undetected,10-02-26 17:07,8b59869f747e489ab2d2edb718ebf688
+(S199) Mai Kolchi Rd Near NL AR2,root/Mai koalchi road near NLC Chowrangi,172.31.2.133,Online,14Day0.43h,Undetected,10-02-26 17:07,de7d185b9eaa47e186767b3b0c903bd4
+(S2) Malir Hlt Bus Stp AR1,root/Malir Halt Bus Stop,172.26.1.116,Online,2Day2.27h,Undetected,10-02-26 17:07,082b66e03b234bc6b743603e00e53e89
+(S20)IIC Rd Lakhani Chwk ANPR-2,root/I.I.Chindrigar road Lakhani Chowk,172.31.3.167,Online,4Day20.50h,Recording,10-02-26 17:07,cfee6ba9d73942e599e2d95af4eb9bf9
+(S200) KPT Fly Ovr near AR1,root/KPT Flyover Near Sultanabad Flyover TS,172.31.2.100,Online,9Day15.26h,Recording,10-02-26 17:07,73db83aed7f945b9b6b55f084fe43f7f
+(S200) KPT Fly Ovr near AR2,root/KPT Flyover Near Sultanabad Flyover TS,172.31.2.101,Online,9Day15.26h,Recording,10-02-26 17:07,bcb185465eaa483590f4118f34cbc396
+(S202) Jinnah Brdg Twrds Mar AR1,root/Jinnah Bridge Towards Mauripur Road,172.30.1.100,Online,1Day20.71h,Recording,10-02-26 17:07,b1a51cc23e194c8e8bb366f77cf6259d
+(S202) Jinnah Brdg Twrds Mar AR2,root/Jinnah Bridge Towards Mauripur Road,172.30.1.101,Online,4Day20.50h,Recording,10-02-26 17:07,a6c3544a61e04f7090a4d07287f02c86
+(S203) Jinnah Brdg Rnd abt AR1,root/Jinnah Bridge Road Near PRC Tower,172.31.2.52,Online,14Day0.43h,Recording,10-02-26 17:07,c8670b9ddcdc46ac8d03edd2603c91b7
+(S204) Jinnah Brdg rnd abt AR1,root/Jinnah Bridge Round about near netty jetty bridge,172.31.2.84,Online,14Day0.43h,Recording,10-02-26 17:07,ce29f6eebf0746ec8d014a403a8774bd
+(S205) Jinnah Brdg rnd abt AR1,root/Jinnah Bridge Round about near KPT Head Office,172.30.1.68,Online,3.23h,Recording,10-02-26 17:07,f76bc20c10f1497794a13a2d8b8a9095
+(S205) Jinnah Brdg rnd abt AR2,root/Jinnah Bridge Round about near KPT Head Office,172.30.1.69,Online,0.71h,Recording,10-02-26 17:07,94c8be5ebe4647219eb0ff21f996c44e
+(S206) Jinnah Brdg FLY Ovr AR1,root/Jinnah Bridge Flyover MT Khan Road Side,172.31.1.116,Online,1Day14.13h,Recording,10-02-26 17:07,3d3d562dd0d9419eb6cdc929ba8883fa
+(S207) Jinnah Brdg FLY Ovr AR1,root/Jinnah Bridge Flyover Mauripur road side start of bridge,172.30.1.84,Online,0.71h,Recording,10-02-26 17:07,eda8d58f0b744afdbb5b48f3202edcbb
+(S208) Malir Court AR1,root/Malir Court,172.26.1.180,Online,2Day2.27h,Recording,10-02-26 17:07,86fc97a0db7545c79c60038e9b4fa642
+(S208) Malir Court AR2,root/Malir Court,172.26.1.181,Online,2Day2.27h,Recording,10-02-26 17:07,1387406662854d8a96f06140b57187a5
+(S209) Ferry Trmnl undr KPT AR2,root/Ferry Terminal under KPT Bridge,172.30.1.117,Online,1.19h,Recording,10-02-26 17:07,66e83354d02545ab92161047b9959508
+(S210) Near Edhi Cntr Twr AR1,root/Near Edhi Centre Tower,172.31.1.100,Online,13Day23.92h,Undetected,10-02-26 17:07,8e86d08844d947a6a9b0214a3d818724
+(S210) Near Edhi Cntr Twr AR2,root/Near Edhi Centre Tower,172.31.1.101,Online,13Day23.41h,Undetected,10-02-26 17:07,9207b9e8268f497fb9841cad4b5d4a8f
+(S213) Mltry Gte Main rd Sh AR1,root/Military Gate Main Road Shahrah-e-Faisal 4 Side,172.25.1.52,Online,2Day2.27h,Recording,10-02-26 17:07,05a4834565404239af7bd7b4da7fc614
+(S213) Mltry Gte Main rd Sh AR2,root/Military Gate Main Road Shahrah-e-Faisal 4 Side,172.25.1.53,Online,2Day2.27h,Recording,10-02-26 17:07,a69700a168ad4a2f9f71744d792619dc
+(S213) Mltry Gte Main rd Sh AR3,root/Military Gate Main Road Shahrah-e-Faisal 4 Side,172.25.1.54,Online,2Day2.27h,Recording,10-02-26 17:07,a1d744d12ab74108b56ec43ec3ee0a4f
+(S214) Drgh Rd Brdg AR1,root/Drigh Road Bridge,172.18.1.229,Online,2Day2.27h,Recording,10-02-26 17:07,379ce35767d1454aa001f5b91bda68a1
+(S217) HBL Drgh Rd NASTP AR2,root/Habib Bank Near Drigh Road Bazar NASTP Uni Gate,172.29.1.133,Online,2Day2.27h,Undetected,10-02-26 17:07,442da4baff9e46c89ac496a2ce03218a
+(S217) HBL Drgh Rd NASTP AR3,root/Habib Bank Near Drigh Road Bazar NASTP Uni Gate,172.29.1.134,Online,2Day2.27h,Undetected,10-02-26 17:07,a4d0f3baf5d74c81936a9f62ba05ab6b
+(S217) HBL Drgh Rd NASTP AR4,root/Habib Bank Near Drigh Road Bazar NASTP Uni Gate,172.29.1.135,Online,2Day2.27h,Undetected,10-02-26 17:07,8076d04009cc4016b463a6c141197606
+(S218) GPO Sh faisal Site B FR1,root/GPO SHAHRAH E FAISAL SITE B,172.28.2.40,Online,11.83h,Recording,10-02-26 17:07,caf81268ac814bc187bc522a985a9fae
+(S223) Kala Board AR1,root/Kala Board,172.26.1.148,Online,2Day2.27h,Recording,10-02-26 17:07,859de7c5f6af4b149a6ea2904a47579f
+(S223) Kala Board AR2,root/Kala Board,172.26.1.149,Online,2Day2.27h,Recording,10-02-26 17:07,89b59914b5f74b8d81034b8c4b3f1b61
+(S228) Punjab Chwrngi AR1,root/Punjab Chowrangi,172.24.3.164,Online,12.34h,Recording,10-02-26 17:07,0995a3ecb2ae4050911b5882ad4f1303
+(S228) Punjab Chwrngi AR2,root/Punjab Chowrangi,172.24.3.165,Online,12.34h,Recording,10-02-26 17:07,b923dd236e28456185db72e830035b5b
+(S237) Askari Store AR1,root/Near Askari Store,172.24.4.4,Online,15.37h,Recording,10-02-26 17:07,4fe8d7f0c3a544daab16bf71d078ec77
+(S237) Askari Store AR2,root/Near Askari Store,172.24.4.5,Online,15.37h,Recording,10-02-26 17:07,8c13734a6423486c9be3ca1fa5ca4ceb
+(S238) Jamiet Hispotal AR1,root/Near Jamiet Hospital,172.24.3.212,Online,15.37h,Recording,10-02-26 17:07,52243048a3a641a0851722c9f7004d8a
+(S239) SZABIST Strt Brdg AR1,root/Start Over Head Bridge Szabist University Clifton,172.24.4.68,Online,15.37h,Recording,10-02-26 17:07,d2d083f8551544fea6576c7e6dd4ddcb
+(S239) SZABIST Strt Brdg AR2,root/Start Over Head Bridge Szabist University Clifton,172.24.4.69,Online,15.37h,Recording,10-02-26 17:07,2bf5636848dd447e98f7a4c87704af56
+(S24)Haqqani Chowk (AR),root/Haqqani Chowk,172.31.2.236,Online,2.73h,Recording,10-02-26 17:08,d8bb3f20429b44c9927e39ee95efbc67
+(S241) Undr Ovr Hd Brdg (AR1),root/Under Overhead Bridge,172.21.2.196,Online,15.86h,Recording,10-02-26 17:07,35247f01a52b466aa64ecccbf60d1187
+(S242) LilyBrdg Undr AR1,root/Under Lily Bridge,172.21.1.84,Online,16Day23.71h,Recording,10-02-26 17:07,a6084cb0da674f0c97b815aa861bc2f3
+(S246) PSO Hse Prking AR1,root/Behind PSO parking Parking,172.24.4.100,Online,15.37h,Recording,10-02-26 17:07,82c959c5b8944a8b8a573546e5645d5c
+(S251) Eidgah Clftn AR1,root/Eidgah clifton,172.24.4.196,Online,15.37h,Recording,10-02-26 17:07,81e347324e464990a4ac5f51aa72bc00
+(S252) Malir15 Flyover AR1,root/Malir 15 Flyover end,172.26.1.164,Online,2Day2.27h,Recording,10-02-26 17:07,645ccd8599b34e4da232c13b60dae8ff
+(S252) Malir15 Flyover AR2,root/Malir 15 Flyover end,172.26.1.166,Online,2Day2.27h,Unrecorded,10-02-26 17:07,8486e835a8534da59204fb9a9675a6e1
+(S253) Punjabi Sodagran Off AR1,root/Near Punjabi Sodagran Office,172.24.3.244,Online,15.37h,Recording,10-02-26 17:07,2825cbae911b4a58afea82f166b5b9a4
+(S254) GoshtMarket Dehli Col AR1,root/Near Gosht Market Delhi Colony,172.24.3.180,Online,15.37h,Recording,10-02-26 17:07,d38598ebd2c8411e8c45137013b24939
+(S255) Opp I Allahwala Sch AR1,root/Opposite Ismail Allaha Wala School,172.24.3.196,Online,15.37h,Recording,10-02-26 17:07,5da06f881214478b902ccea210b45271
+(S256) Race Course B  AR1,root/Race Course Ground Site B,172.24.4.148,Online,15.37h,Recording,10-02-26 17:07,3fb5e41ee9e24e6781dc12de586fd27b
+(S257) Wireless gate Rlwy AR1,root/Wireless Gate Near Railway Phatak Shamsi Society Mor,172.25.1.20,Online,2Day2.27h,Recording,10-02-26 17:07,87f0db7b80764601a447cb168bb929df
+(S257) Wireless gate Rlwy AR2,root/Wireless Gate Near Railway Phatak Shamsi Society Mor,172.25.1.21,Online,2Day2.27h,Recording,10-02-26 17:07,363b93e53b664eae890fb392aa19ee6a
+(S258) Malir Halt AR1,root/Malir Halt,172.26.1.132,Online,2Day2.27h,Undetected,10-02-26 17:07,f2c8765f7c4c47f8a439eb46976b33a3
+(S258) Malir Halt AR2,root/Malir Halt,172.26.1.133,Online,2Day2.27h,Recording,10-02-26 17:07,6897a2d871b743e197e3d5ee18e486db
+(S259) Tank More Malir A AR1,root/Tankmore， Malir cant Near Airport Location B/Tankmore， Malir cant Near Airport Location A,172.18.1.164,Online,2Day2.27h,Recording,10-02-26 17:07,a266b4558f644cd89a78d33e4e1d920c
+(S259) Tank More Malir A AR2,root/Tankmore， Malir cant Near Airport Location B/Tankmore， Malir cant Near Airport Location A,172.18.1.165,Online,2Day2.27h,Recording,10-02-26 17:07,1cac15c26fe4426e9e6c1607c34b62a0
+(S26) Pakistan Chwk C (AR1),root/Pakistan Chowk C,172.31.4.21,Online,4Day20.50h,Undetected,10-02-26 17:07,fd017e5973ea4b2f98f13cdbbc1d4f2d
+(S26) Pakistan Chwk C (AR2),root/Pakistan Chowk C,172.31.4.22,Online,4Day20.50h,Undetected,10-02-26 17:07,5bdd594fdaa9456ea0a3dd77a46dc0b2
+(S260) Tank More Malir B AR1,root/Tankmore， Malir cant Near Airport Location B,172.18.1.180,Online,2Day2.27h,Recording,10-02-26 17:07,d87d02512e5849e5bad9c992843cedfb
+(S260) Tank More Malir B AR2,root/Tankmore， Malir cant Near Airport Location B,172.18.1.181,Online,2Day2.27h,Recording,10-02-26 17:07,f0c44a961f274871948df72e0c3e4cfa
+(S261) Amin MosqJinah Av AR02,root/Amin Masjid,172.18.1.21,Online,8.29h,Recording,10-02-26 17:07,7bd83afdd931474ab603c5875c92da0c
+(S261)Amin MosqJinah Av AR1,root/Amin Masjid,172.18.1.22,Online,8.29h,Recording,10-02-26 17:07,e724e1830f2f4b5caa6716a78a70ade8
+(S262) MT Khan Rd Salimar AR1,root/MT Khan Road Shalimar Hotel,172.31.1.196,Online,13Day23.41h,Recording,10-02-26 17:07,19f67f38983b40dd8c40222e5fee6eb3
+(S263) MT Khan Rd Khokar AR1,root/MT Khan Road Near Khokhar Autos,172.31.1.180,Online,14Day0.43h,Recording,10-02-26 17:07,0a17b0687f8c4da89e3c9afb6e799710
+(S264) Bahria Cmplx MTKhan AR1,root/Behria complex,172.31.1.148,Online,14Day0.42h,Recording,10-02-26 17:07,7e7bd167896f427985a7e0dc762c99b1
+(S264) Bahria Cmplx MTKhan AR2,root/Behria complex,172.31.1.149,Online,14Day0.42h,Recording,10-02-26 17:07,55fba081e2f6421baaabb8b36c5b31bd
+(S267) Sabz Mosq BurnsRd (AR1),root/sabaz mosque,172.31.3.116,Online,2.73h,Recording,10-02-26 17:07,4448e9f4bed74d9a97ba528a613e491e
+(S267) Sabz Mosq BurnsRd (AR2),root/sabaz mosque,172.31.3.117,Online,8.28h,Recording,10-02-26 17:08,ff13e67e5de94093b26e6f60e52f98a0
+(S27) Pak Chwk Site B (AR1),root/Pakistan Chowk Site B,172.31.4.4,Online,6Day15.98h,Recording,10-02-26 17:07,bf9fd705c3fe40979ce7626d11896f37
+(S27) Pak Chwk Site B (AR2),root/Pakistan Chowk Site B,172.31.4.5,Online,6Day22.54h,Undetected,10-02-26 17:07,bd05f5e729db4c0db632312ce39cfb7f
+(S271) Assembly Gate FR 2,root/Sindh Assembly building gate,172.31.3.141,Online,4Day20.50h,Recording,10-02-26 17:07,e07365d6432f410c937ca62532710634
+(S273) Mehran Hotel Adjct (AR1),root/Adjacent mehran hotel,172.21.2.20,Online,39Day0.93h,Recording,10-02-26 17:07,ce976ba04f1f44fe8a29ae68ad314f6d
+(S273) Mehran Hotel Adjct Ar2,root/Adjacent mehran hotel,172.21.2.21,Online,39Day0.93h,Recording,10-02-26 17:07,9f29b71283ca433595dd259c652bd162
+(S275) KPO ShFaisal B Ar1,root/Karachi Police Office (KPO B),172.17.1.148,Online,13Day23.41h,Recording,10-02-26 17:07,eae822049b7a4482b3c3058d1d8e2ffa
+(S276) KPO ShFaisal A AR1,root/Karachi Police Office (KPO) (A),172.17.1.132,Online,3Day21.75h,Recording,10-02-26 17:07,2634df880b6a4ab187cfc86336c4d481
+(S276) KPO Site A (AR),root/Karachi Police Office (KPO) (A),172.17.1.133,Online,3Day21.75h,Recording,10-02-26 17:07,6fe433de480a46e5a3c4e39fc4d4f381
+(S277) FG College JPMC AR1,root/Federal Govt College chowk Near JPMC,172.28.1.116,Online,11.33h,Recording,10-02-26 17:07,c0593352188549fa950089a80b0bc6d7
+(S277) FG College JPMC AR2,root/Federal Govt College chowk Near JPMC,172.28.1.117,Online,11.33h,Recording,10-02-26 17:07,cd6466a980ab45f198da5f317063d577
+(S278) CantStation Faisal AR1,root/Faisal movers near cant station Road,172.28.1.132,Online,11.83h,Recording,10-02-26 17:07,782f6d02806b479cacb08b894316e0f1
+(S278) CantStation Faisal AR2,root/Faisal movers near cant station Road,172.28.1.133,Online,11.83h,Recording,10-02-26 17:07,3ac8ba7a2c68460a902678ac5997e24a
+(S279) PS Saddar AR3,root/PS Saddar,172.28.1.22,Online,11.83h,Recording,10-02-26 17:07,ddf91fa14d374b9d927d72ca55af605d
+(S286) CSD Supr Mkt AR1,root/CSD Supermarket,172.28.2.164,Online,11.83h,Recording,10-02-26 17:07,4a437046667b43a19a49cee4c580a988
+(S286) CSD Supr Mkt AR2,root/CSD Supermarket,172.28.2.165,Online,11.83h,Recording,10-02-26 17:07,f7183f9044fb423f82ede7dbce2de887
+(S287) JPMC Cardio AR1,root/Jinnah Cardio,172.28.1.68,Online,11.83h,Recording,10-02-26 17:07,5290f6d4ccd1443fa517c0b2e7d0010a
+(S288) Lcky Str Loc C Ar1,root/Lucky Star Location C,172.17.1.100,Online,13Day12.29h,Recording,10-02-26 17:07,f1ca0d97ff6e433aa0bf2aa28ec4eb84
+(S288) Lcky Str Loc C Ar2,root/Lucky Star Location C,172.17.1.101,Online,13Day12.29h,Recording,10-02-26 17:07,0dddd07d343f4b30a40dea873b304f19
+(S29) Infrnt Of Sectt Gate(AR1),root/Infront OF Secretariat Gate,172.31.3.101,Online,4.24h,Recording,10-02-26 17:07,b9a869a66d5a48f1b85965c967823e23
+(S292) FTC Site B AR1,root/FTC Site B,172.28.2.148,Online,11.83h,Recording,10-02-26 17:07,8241a2002f2c42a4bd371ed445a5b0f3
+(S292) FTC Site B AR2,root/FTC Site B,172.28.2.149,Online,11.83h,Undetected,10-02-26 17:07,7a7906c142314cfcaca41b88a859ebaa
+(S293) Baloch Colny FR1,root/Baloch Colony,172.28.2.248,Online,11.83h,Recording,10-02-26 17:07,474dd1e596c349f398e41e1b46c11d3a
+(S294) KFC Blk6 Sh Faisal FR1,root/KFC CUT BLOCK-6 PECHS SHAHRA E FAISAL,172.28.2.72,Online,11.83h,Recording,10-02-26 17:07,d6732bce7ac3436d8d634b3c57f4f89c
+(S294) KFC Blk6 Sh Faisal FR2,root/KFC CUT BLOCK-6 PECHS SHAHRA E FAISAL,172.28.2.73,Online,11.83h,Recording,10-02-26 17:07,000477c9061142cfb06f42eeb8d28692
+(S295) KarachiSwt ShFaisal FR1,root/Cut Karachi Food Block-6 PECHS,172.28.2.87,Online,11.83h,Recording,10-02-26 17:07,fd9a63b5c6ea42f68640df9644dc787a
+(S295) KarachiSwt ShFaisal FR2,root/Cut Karachi Food Block-6 PECHS,172.28.2.88,Online,11.83h,Recording,10-02-26 17:07,98b4e9ee352047388da197604aecafa2
+(S300) Baloch Brdg Up AR1,root/Baloch colony bridge (Upper side on bridge),172.20.1.132,Online,3.74h,Recording,10-02-26 17:07,870edf0fd29443cea41c5e8fe7074a0c
+(S300) Baloch Brdg Up AR2,root/Baloch colony bridge (Upper side on bridge),172.20.1.133,Online,3.74h,Recording,10-02-26 17:07,3525daf94ced4edcb3256d887e82658f
+(S35) PS Arambagh (AR1),root/PS Arambagh,172.31.2.215,Online,4Day20.50h,Recording,10-02-26 17:07,b424745979574795819bb7d4723bb98b
+(S35) PS Arambagh (AR2),root/PS Arambagh,172.31.2.216,Online,1Day20.71h,Recording,10-02-26 17:07,2564e5f00170420db19484c6cba8e1ad
+(S39) Telecom Foundation(AR01),root/Telecom Foundation,172.26.1.102,Online,2Day2.27h,Recording,10-02-26 17:07,8bbd12c5887b48f4b00a23a4a6285db6
+(S39) Telecom Foundation(AR02),root/Telecom Foundation,172.26.1.103,Online,2Day2.27h,Recording,10-02-26 17:07,0b0e1ce666db4b61997117692b31d7ef
+(S40) Airport Enrtnc Sh Fasl AR1,root/Airport Entrance From Shahre faisal,172.26.1.68,Online,2Day2.27h,Recording,10-02-26 17:07,f87f1e653f61486ca3fef305099b040f
+(S40) Airport Enrtnc Sh Fasl AR2,root/Airport Entrance From Shahre faisal,172.26.1.69,Online,2Day2.27h,Recording,10-02-26 17:07,99344031df6b4ac1b7d0a01f89ef6ab6
+(S45) StarGate A Sh Faisal (AR1),root/Star gate trafic signal Location A,172.26.1.36,Online,2Day2.27h,Recording,10-02-26 17:07,3544029c56954caeae012416ed0c77e3
+(S45) StarGate A Sh Faisal (AR2),root/Star gate trafic signal Location A,172.26.1.37,Online,2Day2.27h,Recording,10-02-26 17:07,fc6b7eff39044e0d921619f9237e9337
+(S46) StarGate B Sh Faisal AR3,root/Star Gate location B,172.26.1.54,Online,2Day2.27h,Recording,10-02-26 17:07,7f395bb351fd4affbf75097992691a5b
+(S46) StarGate B Sh Faisal AR4,root/Star Gate location B,172.26.1.55,Online,2Day2.27h,Recording,10-02-26 17:07,f424a158d5aa4cc88c147560363061c5
+(S47) Metro Sh Faisal AR1,root/Shah Faisal Bridge Near Metro,172.26.1.20,Online,10.82h,Undetected,10-02-26 17:07,1092177e3111460f95b187751dfc2003
+(S47) Metro Sh Faisal AR2,root/Shah Faisal Bridge Near Metro,172.26.1.21,Online,10.82h,Undetected,10-02-26 17:07,b0cebf4499ac457ea0fb9d5e9818a487
+(S48) Mehran Depot Sh AR2,root/Mehran Depo,172.18.1.36,Online,2Day2.27h,Recording,10-02-26 17:07,37f697cc89634a94b1ff85693cab634a
+(S48) Mehran Depot Sh Fail AR1,root/Mehran Depo,172.18.1.37,Online,2Day2.27h,Recording,10-02-26 17:07,d666d0bf22cf4577819c242ece452451
+(S52) Natnl Stadm Bck (AR01),root/National Stadium Back Side,172.19.1.164,Online,2Day2.27h,Recording,10-02-26 17:07,3232dc1fba9e4ad2a3b7e4e6c7d1937d
+(S52) Natnl Stadm Bck (AR02),root/National Stadium Back Side,172.19.1.165,Online,2Day2.27h,Recording,10-02-26 17:07,ec718c753fc84906ba5ffb0fbd8fd0f6
+(S53) Mid City Hsptl ANPR,root/Mid city Hospital,172.19.1.150,Online,2Day2.27h,Recording,10-02-26 17:07,daf24a0dbd9143e69ae1330efc0038c5
+(S55) Expo Cntr GT SSGC(AR1),root/Expo Centre Gate Opp SSGC,172.29.1.117,Online,2Day2.27h,Recording,10-02-26 17:07,54da6c4f810a401d8e9e7d20ce7d1662
+(S55) Expo Cntr GT SSGC(AR2),root/Expo Centre Gate Opp SSGC,172.29.1.118,Online,2Day2.27h,Recording,10-02-26 17:07,a8f775ea311946d58054edc5a717ed92
+(S57) Expo Cntr Gt-2Uni Rd(AR1),root/Expo Centre Gate 2 University Road,172.29.1.100,Online,1.72h,Recording,10-02-26 17:07,c03731e77b30460a9656c3908a0500d5
+(S57) Expo Cntr Gt-2Uni Rd(AR2),root/Expo Centre Gate 2 University Road,172.29.1.101,Online,1.72h,Recording,10-02-26 17:07,ee0c5b9f81c844b68cf9885a57fb4c32
+(S58) Karsaz frm Sh Faisal AR1,root/Karsaz Bridge Ramp from Sh Faisal Towards Karsaz road,172.20.1.164,Online,2Day2.27h,Recording,10-02-26 17:07,d9a2f44cf14145b5a6dd383ac33665bb
+(S58) Karsaz frm Sh Faisal AR2,root/Karsaz Bridge Ramp from Sh Faisal Towards Karsaz road,172.20.1.165,Online,2Day2.27h,Recording,10-02-26 17:07,084781f535dc4fb0aff090180b72a584
+(S59) Karsz Brdg Mn Sh.F (AR4),root/Karsaz Bridge Main Shahra-e-Faisal,172.20.1.151,Online,2Day2.27h,Recording,10-02-26 17:07,7d0b073f5eec4b99a8ad7b51011fc19d
+(S65)Shra Quaidn Brdg Inr (AR2),root/SHAHRA E QAIDEEN BRIDGE INNER,172.28.2.117,Online,11.83h,Recording,10-02-26 17:07,1234db04ed5a4d1faa6106f0765f8e11
+(S70) Gelato Affairs KDA 1(AR01),root/Gelato Affairs KDA Scheme 1,172.20.1.36,Online,2Day2.27h,Recording,10-02-26 17:07,febeffb33f684ccba8e38327b4b49607
+(S71)Maretime Museum (AR01),root/Maritime Museum,172.20.1.20,Online,2Day2.27h,Recording,10-02-26 17:07,c79e0e290ec649df84b8b8ec5136336a
+(S73)Natinl Stdm  Arena (AR1),root/National stadium flyover Arena End,172.19.1.52,Online,2Day2.27h,Recording,10-02-26 17:07,560113076da241d093e1e71b335d5569
+(S73)Natinl Stdm  Arena (AR2),root/National stadium flyover Arena End,172.19.1.53,Online,2Day2.27h,Recording,10-02-26 17:07,b6a4d777303343e7a1093e8b50422d03
+(S77) Chapel Ocean ANPR,root/Chapel Ocean roundabout Beach view round about,172.22.1.185,Online,11Day4.17h,Recording,10-02-26 17:07,30cc8785bec24f9e9236a5a200e5e23e
+(S78) Hatim Alvi Rd  DL BR(AR2),root/Hatim Alvi Road DL Branch Crossing,172.24.1.214,Online,11Day4.17h,Recording,10-02-26 17:07,c64a569173934a6d9bd2d5c50dcd0e1c
+(S78) Hatim Alvi Rd DL BR(AR1),root/Hatim Alvi Road DL Branch Crossing,172.24.1.213,Online,13.35h,Unrecorded,10-02-26 17:07,3556b33747104944b949d7b775131120
+(S81) Ziauddin Ho Clifton (AR1),root/Ziauddin Hospital Clifton,172.22.3.21,Online,11Day4.17h,Recording,10-02-26 17:07,8904b07650a742a98422e06c72498ffd
+(S81) Ziauddin Ho Clifton (AR2),root/Ziauddin Hospital Clifton,172.22.3.22,Online,11Day4.17h,Recording,10-02-26 17:07,d5c0dd664f0c43a6b1767d93ad8650ea
+(S82) PTCL Bldg AR1,root/PTCL Building,172.24.2.9,Online,39Day0.93h,Recording,10-02-26 17:07,202e8f6b2c2a4e2890472ddf7b8bcbe4
+(S87) PSO Pump Opp CSD AR1,root/PSO Pump Opposite CSD,172.28.2.180,Online,11.83h,Undetected,10-02-26 17:07,956d567861574f1595755632145a9139
+(S87) PSO Pump Opp CSD AR2,root/PSO Pump Opposite CSD,172.28.2.181,Online,11.83h,Undetected,10-02-26 17:07,c4f1e01c7c9445afbc84a9a99a5610a0
+(S88) City School adj Bahria AR,root/City School International adjacent to Bahria Tower Bridge,172.22.1.41,Online,11Day4.17h,Recording,10-02-26 17:07,aea58344faee43f0ae15fe8d60ae26a3
+(S91) N Ali Baba Chow (AR1),root/Near Ali Baba Chowrangi Dua Chowrangi,172.22.1.246,Online,11Day4.17h,Recording,10-02-26 17:07,935d5c9c60b14c64a26418a43327b3dd
+(S95) Beach View Park Main ANPR,root/Main gate of Beach View Park,172.22.1.217,Online,19.42h,Recording,10-02-26 17:07,21331543d21d41a4af367d622a33b441
+(S96) Beach view chowrangi (AR),root/Beach view chowrangi,172.22.3.85,Online,21.44h,Undetected,10-02-26 17:07,efd9792741434429ac5dfbaa2b420c38
+(S97) N Af In Inf Dol Mal C (AR),root/Near Afridi Inn infont of Dolmen Mall Clifton,172.22.1.151,Online,11Day4.17h,Recording,10-02-26 17:07,653ea0282fd44fa2a6c58786c9cfdf1e
+(S99) Near Khyber Hotel (AR),root/Near Khyber Hotel,172.22.3.103,Online,11Day4.17h,Recording,10-02-26 17:07,b3bec1681f614f8780d1886d914de809
+(S99) Near Khyber Hotel FR2,root/Near Khyber Hotel,172.22.3.102,Online,11Day4.17h,Recording,10-02-26 17:07,20327beaa31545c2a0c367c0bca74965
+26th Street Ext.V DHA ANPR-1,root/26th Street Ext.V DHA,172.22.1.52,Online,11Day4.17h,Recording,10-02-26 17:07,77273f27c64e49599e4559703b5fde2b
+26th Street Ext.V DHA ANPR-2,root/26th Street Ext.V DHA,172.22.1.53,Online,11Day4.17h,Recording,10-02-26 17:07,17068cb792bb46c883acc45860948de6
+26th Street Ext.V DHA FR1,root/26th Street Ext.V DHA,172.22.1.60,Online,11Day4.17h,Recording,10-02-26 17:07,c777658545294f04b6bd46e68aebc651
+ARTS COUNCIL GATE 1 ANPR-1,root/Arts Council Gate 1,172.31.4.102,Online,1.72h,Recording,10-02-26 17:07,36f78ebf9091410ea340fd1e89f2a629
+ARTS COUNCIL GATE 1 ANPR-2,root/Arts Council Gate 1,172.31.4.103,Online,0.20h,Recording,10-02-26 17:07,18b5591c8a6f4dc4944552b74feb9997
+Abdullah Shah Ghazi Chowrangi ANPR-1,root/Abdullah Shah Ghazi Chowrangi,172.22.1.23,Online,11Day4.17h,Recording,10-02-26 17:07,75e5b5b28a0a4e448ab08b61d988d438
+Abdullah Shah Ghazi Chowrangi FR-1,root/Abdullah Shah Ghazi Chowrangi,172.22.1.28,Online,11Day4.17h,Recording,10-02-26 17:07,bdb7e980cef64682a2d7900afce958ab
+Abdullah Shah Ghazi Chowrangi FR-2,root/Abdullah Shah Ghazi Chowrangi,172.22.1.29,Online,11Day4.17h,Recording,10-02-26 17:07,863b55f7e3f441b49bf842d5450ddc85
+Abdullah Shah Ghazi Shrine FR-1,root/Abdullah Shah Ghazi Shrine,172.22.3.60,Online,11Day4.17h,Recording,10-02-26 17:07,dd9f71c24eba42108358c31a5c53e6fa
+Abdullah Shah Ghazi Shrine FR-2,root/Abdullah Shah Ghazi Shrine,172.22.3.61,Online,11Day4.17h,Recording,10-02-26 17:07,5d291c546ad1412188f8bc01625885ce
+Abdullah Shah Ghazi Shrine FR-3,root/Abdullah Shah Ghazi Shrine,172.22.3.62,Online,11Day4.17h,Recording,10-02-26 17:07,a4cc5ca335a540a6b2d5eef00074971d
+Adjacent Habib Metro HO L2 ANPR,root/Adjacent Habib Metro Head Office ,172.31.3.20,Online,3.23h,Recording,10-02-26 17:07,9e2a22dc44eb4e6fb1006f38ab207fd8
+Airport Entrance From Shahre faisal FR1,root/Airport Entrance From Shahre faisal,172.26.1.71,Online,2Day2.27h,Recording,10-02-26 17:07,3d25d42858ae4b1d88639286248eef9f
+Airport Entrance From Shahre faisal FR2,root/Airport Entrance From Shahre faisal,172.26.1.72,Online,2Day2.27h,Recording,10-02-26 17:07,321371c7b6fd4061a418d9f722f4ef56
+Airport Public Enterance ANPR-1,root/Airport Public Enterance,172.18.1.87,Online,2Day2.27h,Recording,10-02-26 17:07,27a47b5a268c479b9ce8579d039744a1
+Al Farooq Masjid， CTD house near,root/Al Farooq masjid CTD house near PIDC,172.31.2.157,Online,3Day16.19h,Recording,10-02-26 17:07,37c9010cecdc46af977a4f79faa0bfdc
+Al Farooq Masjid， CTD house near,root/Al Farooq masjid CTD house near PIDC,172.31.2.156,Online,3Day16.19h,Recording,10-02-26 17:07,d811a6297bb645159ac0c3d4275e12ff
+Al Farooq Masjid， CTD house near,root/Al Farooq masjid CTD house near PIDC,172.31.2.158,Online,3Day16.19h,Recording,10-02-26 17:07,fa42bb5ff3954e829aa5a355cd03f01c
+Al-Shafa Chowk near Hajj Terminal Airport Location A ANPR-1,root/Al-Shafa Chowk near Hajj Terminal Airport Location A,172.18.1.118,Online,2Day2.27h,Recording,10-02-26 17:07,c3cf1659f2144c90a6490f5ce38b403d
+Al-Shafa Chowk near Hajj Terminal Airport Location A ANPR-2,root/Al-Shafa Chowk near Hajj Terminal Airport Location A,172.18.1.119,Online,2Day2.27h,Recording,10-02-26 17:07,4e9bcdb293fc48a49c859d99cb82cf8d
+Al-Shafa Chowk near Hajj Terminal Airport Location B ANPR 1,root/Al-Shafa Chowk near Hajj Terminal Airport Location B,172.18.1.199,Online,2Day2.27h,Unrecorded,10-02-26 17:07,e477fbb5ec4048a78e56055a1ef2a6b0
+Al-Shafa Chowk near Hajj Terminal Airport Location B ANPR 2,root/Al-Shafa Chowk near Hajj Terminal Airport Location B,172.18.1.198,Online,2Day2.27h,Recording,10-02-26 17:07,6df2e372b60044eaa6553a4b89b58d3c
+Al-Shafa Chowk， near Hajj Termin,root/Al-Shafa Chowk near Hajj Terminal Airport Location A,172.18.1.124,Online,2Day2.27h,Recording,10-02-26 17:07,472334ff79f04fd5b511c74f6498ebd7
+Al-Shafa Chowk， near Hajj Termin,root/Al-Shafa Chowk near Hajj Terminal Airport Location A,172.18.1.125,Online,2Day2.27h,Recording,10-02-26 17:07,be28d30a12a84446a7814cec1a2fce36
+Al-Shafa Chowk， near Hajj Termin,root/Al-Shafa Chowk near Hajj Terminal Airport Location B,172.18.1.205,Online,2Day2.27h,Recording,10-02-26 17:07,e57914623d10446fa058b581dc27c198
+Al-Shafa Chowk， near Hajj Termin,root/Al-Shafa Chowk near Hajj Terminal Airport Location B,172.18.1.204,Online,2Day2.27h,Recording,10-02-26 17:07,e6529ad82df24a918148e1f690f557de
+Amir Khusro Road ANPR 1,root/Amir Khusro Road,172.19.1.68,Online,2Day2.27h,Recording,10-02-26 17:07,c0f1760e5874498cb50a8174e010e87e
+Amir Khusro Road ANPR 2,root/Amir Khusro Road,172.19.1.69,Online,2Day2.27h,Recording,10-02-26 17:07,038abaedca334f488630f69de67658a7
+Amir khusro Road FR,root/Amir Khusro Road,172.19.1.76,Online,2Day2.27h,Undetected,10-02-26 17:07,3db6fa4bf42b4709822d149c28d4f9ba
+ArmsMarket Saddar Lucky Star Location A ANPR-1,root/ArmsMarket Saddar Lucky Star Location A,172.17.1.69,Online,13Day12.80h,Recording,10-02-26 17:07,0511816dc3c1473d8d482501fb9af192
+ArmsMarket Saddar Lucky Star Location A ANPR-2,root/ArmsMarket Saddar Lucky Star Location A,172.17.1.70,Online,13Day12.80h,Recording,10-02-26 17:07,82ca1dd5934947c192c94a4a85a7fa45
+ArmsMarket Saddar Lucky Star Location A FR-1,root/ArmsMarket Saddar Lucky Star Location A,172.17.1.77,Online,13Day12.80h,Recording,10-02-26 17:07,293fa706aea44c6aba425eb28f325212
+ArmsMarket Saddar Lucky Star Location A FR-2,root/ArmsMarket Saddar Lucky Star Location A,172.17.1.76,Online,13Day12.80h,Recording,10-02-26 17:07,dffa6f429e1046c99116a1f5131a2eaf
+ArmsMarket Saddar Lucky Star location B ANPR-1,root/ArmsMarket Saddar Lucky Star location B,172.17.1.84,Online,13Day23.42h,Recording,10-02-26 17:07,8128b6059df6469ca78b2eac7c646a5f
+ArmsMarket Saddar Lucky Star location B ANPR-2,root/ArmsMarket Saddar Lucky Star location B,172.17.1.85,Online,13Day23.42h,Recording,10-02-26 17:07,f2bbc527c15b4d9ba1a320b5ce8e4de7
+ArmsMarket Saddar Lucky Star location B FR-1,root/ArmsMarket Saddar Lucky Star location B,172.17.1.92,Online,13Day23.41h,Recording,10-02-26 17:07,4b7fa424bdde48cb9735aabe66223901
+Arts Council Gate 1 FR1,root/Arts Council Gate 1,172.31.4.108,Online,1.20h,Recording,10-02-26 17:07,f61fc24ecc694023a4a5e68af532a8bd
+Arts Council Gate 1 FR3,root/Arts Council Gate 1,172.31.4.101,Online,1.21h,Unrecorded,10-02-26 17:07,cfd75ec6c3b34d73b8221b5a7e5b62a3
+Ashyana Market FR1,root/Ashyana Market,172.24.3.118,Online,15.37h,Recording,10-02-26 17:07,d4639287674b4524b448fbc2926fe8b8
+Ashyana Market FR2,root/Ashyana Market,172.24.3.119,Online,15.37h,Recording,10-02-26 17:07,1fb2c77383a847b0a02880f215de30ab
+Askari Petrol Pump Millenium,root/Askari Petrol Pump Millenium,172.29.1.92,Online,2Day2.27h,Recording,10-02-26 17:07,2243e8d48214403b898febbe9ae6f357
+Askari Petrol Pump Millenium ANPR-1,root/Askari Petrol Pump Millenium,172.29.1.84,Online,2Day2.27h,Recording,10-02-26 17:07,08fb72d62e16452bbd72f21c7c755ddd
+At Karsaz Main Gate ANPR 1,root/At Karsaz Main Gate,172.20.1.53,Online,2Day2.27h,Recording,10-02-26 17:07,c29bd4c9ec544c3f8736bdefc2b9d071
+At Karsaz Main Gate ANPR 2,root/At Karsaz Main Gate,172.20.1.52,Online,2Day2.27h,Recording,10-02-26 17:07,85c08e6ef391403eb1ef96d28bcbd5cf
+At Karsaz Main Gate ANPR3,root/At Karsaz Main Gate,172.20.1.56,Online,2Day2.27h,Unrecorded,10-02-26 17:07,40351b8f70a541809be7e338d2124adb
+At Karsaz Main Gate FR1,root/At Karsaz Main Gate,172.20.1.55,Online,2Day2.27h,Recording,10-02-26 17:07,be43f7348eea4c4caaaea894b1c9cce9
+Atrium Mall Rd ANPR-1,root/Atrium Mall Rd,172.17.1.20,Online,13Day23.42h,Recording,10-02-26 17:07,c5dac1d1ee0f48be8ba1d55c6e179eed
+Atrium Mall Rd ANPR-2,root/Atrium Mall Rd,172.17.1.21,Online,13Day23.42h,Recording,10-02-26 17:07,79a73491a0504ab3b080230a7db48baf
+Atrium Mall Rd FR 1,root/Atrium Mall Rd,172.17.1.29,Online,13Day23.41h,Recording,10-02-26 17:07,5b4bcc94c0f34778aa5d7d72d5da139b
+Atrium Mall Rd FR 2,root/Atrium Mall Rd,172.17.1.28,Online,13Day23.41h,Recording,10-02-26 17:07,c59779ecc76c46e78396ff6015837831
+Awami Markaz AR1,root/Awami Markaz,172.20.1.196,Online,2Day2.27h,Recording,10-02-26 17:07,f84c6be1a74c4494b95320edda7d3942
+Awami Markaz FR1,root/Awami Markaz,172.20.1.198,Online,2Day2.27h,Recording,10-02-26 17:07,359f2ef0a0864048b58fd201d15a040b
+Awami Markaz FR2,root/Awami Markaz,172.20.1.199,Online,2Day2.27h,Recording,10-02-26 17:07,e464af31f0474e68a828260b70fbbcc1
+Awami Markaz FR3,root/Awami Markaz,172.20.1.200,Online,2Day2.27h,Recording,10-02-26 17:07,f27ae0c3d52c4f0aaabdbc1735465b6a
+Awami Markaz FR4,root/Awami Markaz,172.20.1.201,Online,2Day2.27h,Recording,10-02-26 17:07,4b6e9c3436f343c3b460b12d47b8d5bd
+BQ Park Clifton ANPR,root/BQ Park Clifton,172.24.2.149,Online,15.37h,Recording,10-02-26 17:07,9b625396036c4f718c7c851cbd8da7cf
+BQ Park Clifton FR1,root/BQ Park Clifton,172.24.2.148,Online,15.37h,Recording,10-02-26 17:07,5f233066c34445ec9bcabc9d23541a1f
+BQ Park Clifton FR2,root/BQ Park Clifton,172.24.2.151,Online,15.37h,Recording,10-02-26 17:07,c131f39fcdd5432eb73313c1637d5835
+Bagh e jinnah corner ANPR-2,root/Bagh e jinnah corner,172.22.2.54,Online,11Day4.17h,Recording,10-02-26 17:07,9329bab23d2c432da6ff4cce6cb337e2
+Bahria complex FR-1,root/Behria complex,172.31.1.156,Online,14Day0.42h,Recording,10-02-26 17:07,0f144c7fcf354d23a0a6998da37e846d
+Bahria complex FR-2,root/Behria complex,172.31.1.157,Online,14Day0.42h,Recording,10-02-26 17:07,37043d72eff44bf6ba0a42f0489b530f
+Baloch Colony Bridge (upper side) FR-1,root/Baloch colony bridge (Upper side on bridge),172.20.1.140,Online,3.74h,Recording,10-02-26 17:07,94ae95ffa5454fcda13d0fe34247973a
+Baloch colony ANPR-1,root/Baloch Colony,172.28.2.245,Online,11.83h,Recording,10-02-26 17:07,319bca46f2a846b89c2f2afef97ef4e4
+Baloch colony ANPR-2,root/Baloch Colony,172.28.2.246,Online,11.83h,Recording,10-02-26 17:07,d52d679b768a4fc2af41cccba46602a7
+Banglow B6 Near Kikri Ground IG House RD ANPR-1,root/Banglow B6 Near Kikri Ground IG House RD,172.24.2.228,Online,15.37h,Recording,10-02-26 17:07,1f88ba9e023c4b0d939843b48e4eacfc
+Banglow B6 Near Kikri Ground IG House RD FR 02,root/Banglow B6 Near Kikri Ground IG House RD,172.24.2.237,Online,15.86h,Recording,10-02-26 17:07,12465dbd66dd4a8db869e49f34edf784
+Bar B Q tonight main road FR-1,root/Bar B Q tonight main road,172.22.2.140,Online,11Day4.17h,Recording,10-02-26 17:07,50de5de627a645a0b6eb191afc1fca0b
+Bar B Q tonight main road FR-2,root/Bar B Q tonight main road,172.22.2.141,Online,11Day4.17h,Recording,10-02-26 17:07,e902dfe27c694f9d80d405d1f6e4f355
+Bath Island Blk-7 Near Tikri Colony ANPR-1,root/Bath Island Blk-7 Near Tikri Colony,172.24.2.244,Online,15.37h,Recording,10-02-26 17:07,32065cfbfd634115984e88b84bc53e01
+Bath Island Blk-7 Near Tikri Colony FR-1,root/Bath Island Blk-7 Near Tikri Colony,172.24.2.252,Online,15.37h,Recording,10-02-26 17:07,57ca8abe4ac84a62920796634c39c40a
+Bath Island Blk-7 Near Tikri Colony FR-2,root/Bath Island Blk-7 Near Tikri Colony,172.24.2.253,Online,15.37h,Recording,10-02-26 17:07,072b0db064844a7584b676c3c8c77b43
+Bath Island Blk-7 Near Tikri Colony FR-3,root/Bath Island Blk-7 Near Tikri Colony,172.24.2.254,Online,15.87h,Recording,10-02-26 17:07,8b9ecb22c81d4820a33421d772ae3d4e
+Beach view chowrangi FR-1,root/Beach view chowrangi,172.22.3.92,Online,21.44h,Recording,10-02-26 17:07,eedabba008384f399104c1b72d4d2717
+Beach view chowrangi FR-2,root/Beach view chowrangi,172.22.3.93,Online,21.44h,Recording,10-02-26 17:07,53a794c3dd494669b691224d54a7f20c
+Before park tower ANPR-01,root/Before park tower,172.22.2.84,Online,11Day4.17h,Recording,10-02-26 17:07,e809827395634b44a5560b72d9999160
+Before park tower ANPR-02,root/Before park tower,172.22.2.85,Online,11Day4.17h,Unrecorded,10-02-26 17:07,9b0da92489e74a1b8da92256e2b62228
+Behind Clifton Center FR1,root/Behind Clifton center,172.24.1.132,Online,39Day0.93h,Recording,10-02-26 17:07,0675ccf81eb64718bcd11f92ef36823f
+Behind Clifton Center FR2,root/Behind Clifton center,172.24.1.133,Online,39Day0.93h,Recording,10-02-26 17:07,952d549eb1084c92b8d6af5bd6b39a50
+Behind Clifton Center FR3,root/Behind Clifton center,172.24.1.136,Online,39Day0.93h,Recording,10-02-26 17:07,bc0cb666047a4e7fbbae7e2dec050ce5
+Behind Clifton center ANPR-1,root/Behind Clifton center,172.24.1.134,Online,39Day0.93h,Recording,10-02-26 17:07,0271e7af958f4e9c813df54f9d97fcc8
+Behind Hilal-e-Ahmer ANPR-1,root/Behind Hilal-e-Ahmer,172.24.1.55,Online,39Day0.93h,Recording,10-02-26 17:07,7d2cff6f507249028aa9307e8e03f9cc
+Behind Hilal-e-Ahmer ANPR-2,root/Behind Hilal-e-Ahmer,172.24.1.53,Online,39Day0.93h,Recording,10-02-26 17:07,e52ceda1a9a84c3591bf5664d15099e5
+Behind Hilal-e-Ahmer FR1,root/Behind Hilal-e-Ahmer,172.24.1.60,Online,39Day0.93h,Recording,10-02-26 17:07,754747baff674411a1da594b6075677d
+Behind Hilal-e-Ahmer FR2,root/Behind Hilal-e-Ahmer,172.24.1.61,Online,39Day0.93h,Recording,10-02-26 17:07,2f84111bc8ef44d2bc40b5918bbc9f3d
+Behind Model School ANPR-1,root/Behind Model School,172.24.4.84,Online,15.37h,Recording,10-02-26 17:07,7c8c53b36c304eacb5c102df4011a5c8
+Behind Model School ANPR-2,root/Behind Model School,172.24.4.85,Online,15.37h,Recording,10-02-26 17:07,7e377402e9d946f7886a4ca8e43f0241
+Behind Model School FR,root/Behind Model School,172.24.4.92,Online,15.37h,Recording,10-02-26 17:07,1377acb52ba44a91bddb97aa3b5d7792
+Behind PSO house at parking FR1,root/Behind PSO parking Parking,172.24.4.102,Online,15.37h,Unrecorded,10-02-26 17:07,f7130cd5ba9c4a9aa68ce15878700e86
+Boat Basin Chowrangi ANPR-1,root/Boat Basin Chowrangi,172.24.3.21,Online,15.37h,Recording,10-02-26 17:07,1aa918d2887e4bde91ffd74ba5631867
+Boat Basin Chowrangi ANPR-2,root/Boat Basin Chowrangi,172.24.3.22,Online,15.37h,Recording,10-02-26 17:07,065c5dd678d54a8cadf5364a3192f685
+Boat Basin Chowrangi FR-1,root/Boat Basin Chowrangi,172.24.3.28,Online,15.37h,Recording,10-02-26 17:07,626c72562d4b4ec0a7757d256b1a5fc8
+Boat Basin Chowrangi FR-2,root/Boat Basin Chowrangi,172.24.3.29,Online,15.37h,Recording,10-02-26 17:07,eb75a8e73ab44620b6605b971501311c
+Bride View Store FR-2,root/Bride View Store,172.21.2.173,Online,25Day9.94h,Recording,10-02-26 17:07,b909a6da6b474c2188d7a902ed0f8cb7
+Bride View Store FR1,root/Bride View Store,172.21.2.172,Online,25Day9.94h,Recording,10-02-26 17:07,d46ce5288ad94accb9edc3cb2c55ba6b
+British consulate ANPR-1,root/British consulate,172.22.2.102,Online,11Day4.17h,Recording,10-02-26 17:07,0ed4a7a92bdd421cad0a638fd47d518e
+British consulate FR-1,root/British consulate,172.22.2.108,Online,11Day4.17h,Recording,10-02-26 17:07,6e2fa1098d0546c4a7b9b03ccde83e92
+British consulate FR-2,root/British consulate,172.22.2.109,Online,11Day4.17h,Unrecorded,10-02-26 17:07,3aa096829571418d80157429c4bae308
+Bus Stop Adjecent Karachi Water Board Main Shahra e Faisal ANPR-1,root/Bus Stop Adjecent Karachi Water Board Main Shahra e Faisal,172.20.1.180,Online,2Day2.27h,Recording,10-02-26 17:07,408916543a0e4491993fb4671e2508ee
+Bus Stop Adjecent Karachi Water Board Main Shahra e Faisal FR-1,root/Bus Stop Adjecent Karachi Water Board Main Shahra e Faisal,172.20.1.188,Online,2Day2.27h,Recording,10-02-26 17:07,8bbb223c28674dfbb6eb426ba5fcea4c
+CM House Corner FR-1,root/CM House Corner,172.31.2.172,Online,3Day16.69h,Recording,10-02-26 17:07,59a0c4ee8d4b4050b70884ac11b4327b
+CM House Corner FR-2,root/CM House Corner,172.31.2.173,Online,3Day16.69h,Recording,10-02-26 17:07,d5ad3d6e663845c59e886ced0222e529
+CSD Super MKT,root/CSD Supermarket,172.28.2.174,Online,11.83h,Recording,10-02-26 17:07,3c842293fc454adabf0423b1ec97d63c
+CSD Super MKT,root/CSD Supermarket,172.28.2.173,Online,11.83h,Recording,10-02-26 17:07,ce34eb62bf154a01a65d414ab8ebb4c0
+Camera 01,root/Towards K electric office II Chundrigarh Rd,172.31.3.222,Online,0.20h,Undetected,10-02-26 17:07,5ff10129e9bd4ab390286c7b6468ca12
+Camera 01,root/Terminal 6,172.26.1.25/10.0.110.12,Online,10.82h,Undetected,10-02-26 17:07,9c37b4bb682c48038ae31c83a92cf15b
+Camera 01,root/Himilton Court,172.24.1.37,Online,16Day9.56h,Recording,10-02-26 17:07,a37a6a1236e74ab584b90f109d674378
+Camera 01,root/PS Saddar,172.28.1.21,Online,11.83h,Recording,10-02-26 17:07,d30a92268b8c4e889ca0ef9ed6a20400
+Cant Station FR1,root/Cant Station,172.21.1.135,Online,17Day15.88h,Recording,10-02-26 17:07,c5b393f7752f49eca5737c09253eb63b
+Cant Station FR2,root/Cant Station,172.21.1.137,Online,17Day15.88h,Recording,10-02-26 17:07,b0f999b6310e448ca9c7c8f46f091dd6
+Cant Station FR3,root/Cant Station,172.21.1.136,Online,17Day15.89h,Recording,10-02-26 17:07,d196c89413c742bf9fe8173df57de07f
+Chapel Ocean roundabout Beach view round about ANPR-1,root/Chapel Ocean roundabout Beach view round about,172.22.1.182,Online,11Day4.17h,Recording,10-02-26 17:07,88a8fcddc7934cb69651e0b5bebd3bc1
+Chapel Ocean roundabout Beach view round about FR-1,root/Chapel Ocean roundabout Beach view round about,172.22.1.188,Online,11Day4.17h,Recording,10-02-26 17:07,6b7007f7b10245d68081261509909417
+Chapel Ocean roundabout Beach view round about FR-2,root/Chapel Ocean roundabout Beach view round about,172.22.1.189,Online,11Day4.17h,Recording,10-02-26 17:07,4a9f0947df5f433ab705ee212a9aa3ab
+Circuit House Bath Island ANPR-1,root/Circuit House Bath Island,172.24.2.180,Online,15.37h,Recording,10-02-26 17:07,a3887838c554489390a245dd94598379
+Circuit House Bath Island FR1,root/Circuit House Bath Island,172.24.2.188,Online,15.87h,Recording,10-02-26 17:07,71755a878e884f4e92355608c83bb3e0
+Circuit House Bath Island FR2,root/Circuit House Bath Island,172.24.2.189,Online,15.87h,Recording,10-02-26 17:07,ef594bd82d4b4ce29f818fd49228c912
+City Railway Bridge ANPR-1,root/City Railway Bridge,172.31.2.36,Online,14Day0.43h,Recording,10-02-26 17:07,67da90d09de34fd58df1d08c5d74d4a4
+City Railway Bridge ANPR-2,root/City Railway Bridge,172.31.2.37,Online,14Day0.42h,Recording,10-02-26 17:07,068f698f01494fd3b5d62aad5b18ac15
+City Railway Bridge FR1,root/City Railway Bridge,172.31.2.44,Online,14Day0.42h,Recording,10-02-26 17:07,b34c86760b57470c87611dda12a4a687
+City Railway Bridge FR2,root/City Railway Bridge,172.31.2.45,Online,13Day23.91h,Recording,10-02-26 17:07,79f7254ab67c42ffaf3094e6580c843e
+City School International adjacent to Bahria Tower Bridge ANPR-1,root/City School International adjacent to Bahria Tower Bridge,172.22.1.36,Online,11Day4.17h,Recording,10-02-26 17:07,a120782168df446f876472427af886c9
+City School International adjacent to Bahria Tower Bridge FR-1,root/City School International adjacent to Bahria Tower Bridge,172.22.1.44,Online,11Day4.17h,Recording,10-02-26 17:07,abbf15e59211441799bac57245f34fd6
+City School International adjacent to Bahria Tower Bridge FR-2,root/City School International adjacent to Bahria Tower Bridge,172.22.1.45,Online,11Day4.17h,Recording,10-02-26 17:07,919a537b2cfd47c6afbfa4dba5426ae8
+City Station Over Head Bridge Entrance Near Race Course FR-1,root/City Station Over Head Bridge Entrance Near Race Course,172.21.1.188,Online,1Day21.21h,Recording,10-02-26 17:07,3e8c3c5e869e4d98932359c60858eb7f
+City Station Over Head Bridge Entrance Near Race Course FR-2,root/City Station Over Head Bridge Entrance Near Race Course,172.21.1.189,Online,1Day21.21h,Recording,10-02-26 17:07,f5fd09ab92b34ae4acb822081250e425
+Civic Center Gate - Opp Expo Center ANPR-1,root/Civic Center Gate - Opp Expo Center,172.19.1.180,Online,2Day2.27h,Recording,10-02-26 17:07,a2947a0b08a14510bef82bf989736a31
+Civic Cnte Gate - Opp Expo Centr,root/Civic Center Gate - Opp Expo Center,172.19.1.182,Online,2Day2.27h,Recording,10-02-26 17:07,f66f7faf9f794e22989434ca09515d17
+Com3 Shopping Mall Clifton ANPR-1,root/Com3 Shopping Mall Clifton,172.22.2.149,Online,11Day4.17h,Recording,10-02-26 17:07,cf01b60c27b94fa5aa7fa43dac4c2689
+Com3 Shopping Mall Clifton FR-1,root/Com3 Shopping Mall Clifton,172.22.2.156,Online,11Day4.17h,Recording,10-02-26 17:07,708beb04b1464533b8fe813dac85b5a8
+Com3 Shopping Mall Clifton FR-2,root/Com3 Shopping Mall Clifton,172.22.2.157,Online,11Day4.17h,Recording,10-02-26 17:07,94a022df11f34cb5a7b1d7792fc8317f
+Corner ATC Court road ANPR-1,root/Corner ATC Court road,172.22.2.22,Online,11Day4.17h,Recording,10-02-26 17:07,0ce983f798ba454e9b9352b67905606a
+Corner ATC Court road FR-1,root/Corner ATC Court road,172.22.2.21,Online,11Day4.17h,Recording,10-02-26 17:07,0836a524290245fbbfc243d8ca3db568
+Corner ATC Court road FR-2,root/Corner ATC Court road,172.22.2.28,Online,11Day4.17h,Recording,10-02-26 17:07,944ebb9154c54a6290518120dd11a6a8
+Cut Karachi Food Block-6 PECHS ANPR-1,root/Cut Karachi Food Block-6 PECHS,172.28.2.86,Online,11.83h,Unrecorded,10-02-26 17:07,0687ade838414686a6db2e5f1c230ae6
+DATA CORNER ANPR-01,root/Data corner,172.31.3.149,Online,0.20h,Undetected,10-02-26 17:07,48fcabdd3519411f8b5e077baa7f170b
+DATA CORNER ANPR-02,root/Data corner,172.31.3.150,Online,7.28h,Recording,10-02-26 17:07,428cb43af854468d827de071ce326c57
+DEHLI SWEETS ANPR 2 ,root/Cut Delhi Sweet Hamdard University Block 6,172.28.2.101,Online,8.80h,Recording,10-02-26 17:07,fec20e5e8a4f4c839ae7920dc570840d
+DEHLI SWEETS ANPR 3,root/Cut Delhi Sweet Hamdard University Block 6,172.28.2.102,Online,8.80h,Unrecorded,10-02-26 17:07,4359eeac957f41d0a149164824f4ca36
+DEHLI SWEETS ANPR 4,root/Cut Delhi Sweet Hamdard University Block 6,172.28.2.103,Online,8.80h,Recording,10-02-26 17:07,2a3158aa0f1f4159b8072053dcc0d4fb
+DEHLI SWEETS ANPR New,root/Cut Delhi Sweet Hamdard University Block 6,172.28.2.108,Online,8.79h,Recording,10-02-26 17:07,6edde300c0554a839b0b28d729af50cd
+DJ Science College ANPR-1,root/DJ Science College,172.31.3.68,Online,20.92h,Undetected,10-02-26 17:07,c895bf67011444e1bd86b6aa75f1fdae
+DJ Science College ANPR-2,root/DJ Science College,172.31.3.69,Online,21.44h,Undetected,10-02-26 17:07,3640dfd4a54448e2bf60be049d81f8dd
+DJ Science College FR 1,root/DJ Science College,172.31.3.77,Online,1Day14.13h,Undetected,10-02-26 17:07,b8284b4723ad45f5bcdc48c193469a39
+DJ Science College FR 2,root/DJ Science College,172.31.3.76,Online,1Day20.71h,Undetected,10-02-26 17:07,41c33e4446a145ef831279cdd9b7921b
+DOHS society Rd (AR01),root/DOHS society Rd,172.19.1.116,Online,2Day2.27h,Recording,10-02-26 17:07,6fd8859f53ee4cfca7becb35d323527c
+DOHS society Rd (AR02),root/DOHS society Rd,172.19.1.117,Online,2Day2.27h,Recording,10-02-26 17:07,782aaf49d9274abc9622756fbe4716ac
+DOHS society Rd FR1,root/DOHS society Rd,172.19.1.124,Online,2Day2.27h,Recording,10-02-26 17:07,1eb1280076814d6c9a0e0a54db2d47bc
+Diamond Super Mkt ANPR-1,root/Diamond Super Mkt,172.24.4.36,Online,15.37h,Recording,10-02-26 17:07,8dddda97cb664f31bb36f402b5205d36
+Diamond Super Mkt FR1,root/Diamond Super Mkt,172.24.4.38,Online,15.37h,Recording,10-02-26 17:07,30fe327ced1045ce97301d71b6bfd36b
+Drigh Road Bridge ANPR-2,root/Drigh Road Bridge,172.18.1.230,Online,2Day2.27h,Recording,10-02-26 17:07,ac2584ceeb4244cda5a0b924f7959ff6
+Drigh Road Bridge FR-1,root/Drigh Road Bridge,172.18.1.236,Online,2Day2.27h,Recording,10-02-26 17:07,ad19b2d978234b5a80248556ef998066
+Dunkin donuts NR forum Mall FR1,root/Dunkin donuts near forum Mall,172.24.4.246,Online,15.37h,Recording,10-02-26 17:07,4bd27143ee71420aa187db08b2b0ebe2
+Dunkin donuts NR forum Mall FR2,root/Dunkin donuts near forum Mall,172.24.4.247,Online,15.37h,Undetected,10-02-26 17:07,6a2debdac15a4429a20e51d94a8d6191
+Edhi Centre Block-8 FR-1,root/Edhi Centre Block-8,172.24.3.140,Online,15.37h,Recording,10-02-26 17:07,57129d2f3c584ef982b0b02ddd55ae5f
+Eidgah clifton FR1,root/Eidgah clifton,172.24.4.204,Online,15.37h,Recording,10-02-26 17:07,bfdf3890762247259456ad5409f56176
+Eidgah clifton FR2,root/Eidgah clifton,172.24.4.205,Online,15.37h,Recording,10-02-26 17:07,cc6a16c7a3244b41a390ec3d4611ebf0
+Election Pole Twrds FR-1,root/Election commission,172.21.2.236,Online,4Day12.91h,Recording,10-02-26 17:07,b014410a128140b3ae148674cb0eb19c
+Election Pole Twrds FR-2,root/Election commission,172.21.2.237,Online,4Day12.91h,Recording,10-02-26 17:07,fcebe7b829704671bdd63fd7d62d5863
+Election commission ANPR 1,root/Election commission,172.21.2.228,Online,4Day12.92h,Recording,10-02-26 17:07,ab93d2ac925649479dcb9e1f7fbd14b8
+Election commission ANPR 2,root/Election commission,172.21.2.229,Online,4Day12.92h,Recording,10-02-26 17:07,503b0607b5d34c02a61501872de3ddcc
+Expo Centre Gate Opp SSGC FR-1,root/Expo Centre Gate Opp SSGC,172.29.1.116,Online,2Day2.27h,Recording,10-02-26 17:07,a3bacf2fda924d07892c437d1b5767b2
+Expo Centre Gate Opp SSGC FR-3,root/Expo Centre Gate Opp SSGC,172.29.1.120,Online,2Day2.27h,Recording,10-02-26 17:07,df96d78a89d64a5f9bd122ebb55210ea
+Expo Centre Gate Opp SSGC FR-4,root/Expo Centre Gate Opp SSGC,172.29.1.121,Online,2Day2.27h,Recording,10-02-26 17:07,404cfb9fdf8544728e5ec1d55aa14251
+Expo Cnter Gate 2 Uni Rd FR1,root/Expo Centre Gate 2 University Road,172.29.1.103,Online,1.72h,Recording,10-02-26 17:07,590aa8955271421a972a780bd84eaf39
+Faisal Masjid St 6 Bath Island,root/Faisal Masjid St#6 Bath Island,172.24.2.220,Online,15.37h,Recording,10-02-26 17:07,be369796da7745068963d72579acadfe
+Faisal Masjid St#6 Bath Island,root/Faisal Masjid St#6 Bath Island,172.24.2.221,Online,15.87h,Recording,10-02-26 17:07,afca9df10cce405faed27f1f1cdb8e91
+Faisal Masjid St#6 Bath Island ANPR-1,root/Faisal Masjid St#6 Bath Island,172.24.2.212,Online,15.37h,Recording,10-02-26 17:07,471dc34ca43e4487b527abe870308d32
+Faisal Movrs Nr Cant Station FR1,root/Faisal movers near cant station Road,172.28.1.135,Online,11.83h,Recording,10-02-26 17:07,b23811279ded4072b16f852d1ae09c69
+Faisal Movrs Nr Cant Station FR2,root/Faisal movers near cant station Road,172.28.1.136,Online,11.83h,Recording,10-02-26 17:07,bb94757cbe40441aa5c9474a39f64c45
+Faisal Movrs Nr Cant Station FR3,root/Faisal movers near cant station Road,172.28.1.137,Online,11.83h,Recording,10-02-26 17:07,7342e00cc3cc4603a2a4d96d8b683767
+Falaknaz Tower Shahr e faisal FR1,root/Falaknaz Tower Shahr e faisal,172.25.1.39,Online,2Day2.27h,Undetected,10-02-26 17:07,a35bb78e73f4400194b46aaf98721bc8
+Fizan-e-Jilan Mosque ANPR-1,root/Fizan-e-Jilan Mosque,172.24.3.228,Online,8.29h,Recording,10-02-26 17:07,a4b64afdd5f141c5b30458428a5d144e
+Fizan-e-Jilan Mosque FR-1,root/Fizan-e-Jilan Mosque,172.24.3.230,Online,8.29h,Recording,10-02-26 17:07,c9153ba39b4c40b8af2dbdfbdbde75a8
+France Consulate ANPR-1,root/France Consulate,172.24.2.164,Online,15.37h,Recording,10-02-26 17:07,ff8f9d65e91044bd82c5933d59ba121f
+France Consulate FR1,root/France Consulate,172.24.2.166,Online,15.87h,Recording,10-02-26 17:07,4d77321823104c9ba15c0682c2adcf73
+French Culture FR1,root/French culture,172.24.4.28,Online,15.37h,Recording,10-02-26 17:07,ca8bfbf380c34aaba30be7c5e685b213
+Frere Hall opp Meriott ANPR-1,root/Frere Hall Opp Meriott,172.21.2.84,Online,24Day8.87h,Recording,10-02-26 17:07,164c44fe0fa84d9897fe13f59ae9fa9d
+Frere Hall opp Meriott FR1,root/Frere Hall Opp Meriott,172.21.2.86,Online,24Day8.86h,Recording,10-02-26 17:07,9cb2225d52c24879acc93eb79af15fe8
+Frere Hall opp Meriott FR2,root/Frere Hall Opp Meriott,172.21.2.87,Online,24Day8.86h,Recording,10-02-26 17:07,3bd0735d6ea046368bd137e5ba5debe6
+GPO SHAHRAH E FAISAL SITE A ANPR-1,root/GPO SHAHRAH E FAISAL SITE A,172.28.2.52,Online,11.83h,Recording,10-02-26 17:07,85306397561047ef95ef4fb8cff03f16
+GPO SHAHRAH E FAISAL SITE A ANPR-2,root/GPO SHAHRAH E FAISAL SITE A,172.28.2.53,Online,11.83h,Recording,10-02-26 17:07,e92ba9cc44494e089b45fdf9e30f17ed
+GPO SHAHRAH E FAISAL SITE B ANPR-1,root/GPO SHAHRAH E FAISAL SITE B,172.28.2.36,Online,11.83h,Recording,10-02-26 17:07,c70cc292a7594fbd94998d70b56a327c
+GPO SHAHRAH E FAISAL SITE B ANPR-2,root/GPO SHAHRAH E FAISAL SITE B,172.28.2.37,Online,11.83h,Recording,10-02-26 17:07,010620026e1540d7a3940b70bf48cc24
+Gelato Affairs KDA Scheme 1 FR1,root/Gelato Affairs KDA Scheme 1,172.20.1.37,Online,2Day2.27h,Recording,10-02-26 17:07,c597879379ed459a9f63231454fdd258
+Governer House IT Gate,root/Terminal 2,172.21.1.249/10.0.105.12,Online,1Day21.21h,Recording,10-02-26 17:07,807849fd2f5c45beac86b8f09397c009
+Governer House IT Gate,root/Terminal 2,172.21.1.248/10.0.105.12,Online,1Day21.21h,Recording,10-02-26 17:07,c478f3021bf24c3a861058cfb57fcefd
+Governer house IT gate ANPR-1,root/Governor house IT gate,172.21.1.244,Online,1Day21.22h,Recording,10-02-26 17:07,495543ac7f074bf6a0c765496c80c0b1
+Governer house IT gate ANPR-2,root/Governor house IT gate,172.21.1.245,Online,1Day21.22h,Recording,10-02-26 17:07,c2377ea7bf544c30a59535baadd0c1e9
+Governor House corner ANPR-1,root/Governor House corner,172.21.1.229,Online,23Day13.31h,Recording,10-02-26 17:07,8333187b9c8a4a6f80ebeb8e438f88d8
+Governor House corner ANPR-2,root/Governor House corner,172.21.1.230,Online,23Day13.31h,Recording,10-02-26 17:07,e81d07b18146440aacb5bb880bb52bef
+Governor House corner FR-1,root/Governor House corner,172.21.1.236,Online,23Day13.31h,Recording,10-02-26 17:07,510fb83a3aa34889acdb36d23b7e0577
+Governor House corner FR-2,root/Governor House corner,172.21.1.237,Online,23Day13.31h,Recording,10-02-26 17:07,ec84c01f90dd4ae98f9e18145c34bcc9
+Governor House main gate ANPR-1,root/Governor House main gate,172.21.1.196,Online,39Day0.93h,Recording,10-02-26 17:07,da4ade5b31534397b6db438331dbc421
+Governor House main gate ANPR-2,root/Governor House main gate,172.21.1.197,Online,39Day0.93h,Recording,10-02-26 17:07,4cd7e58ec3af46c390f62daac36f9324
+Governor House main gate FR1,root/Governor House main gate,172.21.1.200,Online,16Day5.00h,Recording,10-02-26 17:07,54dcf26375204f6da2836d447b107181
+HBL Plaza Main Gate AR02,root/HBL Plaza Main Gate,172.31.1.53,Online,14Day0.42h,Recording,10-02-26 17:07,eac607c52d624e83a6cc6edd0867c89f
+HBL Plaza Main Gate FR1,root/HBL Plaza Main Gate,172.31.1.60,Online,14Day0.43h,Recording,10-02-26 17:07,484500c630614117bcd3cc2588c6ffcb
+HBL Plaza Main Gate FR2,root/HBL Plaza Main Gate,172.31.1.61,Online,14Day0.42h,Recording,10-02-26 17:07,f255dbba887441aa9bb76dadf52d7de3
+HBL Plaza Main Gate FR3,root/HBL Plaza Main Gate,172.31.1.56,Online,14Day0.42h,Unrecorded,10-02-26 17:07,f1c87a27684c4619bd9d5ab8fba2bff7
+Habib Metro Head Office II Chundrigarh Rd Location 1 ANPR1,root/Habib Metro Head Office II Chundrigarh Rd Location 1,172.31.3.230,Online,4Day14.93h,Undetected,10-02-26 17:07,3f1a45ed37494ee9993e854137854186
+Habib Metro Head Office II Chundrigarh Rd Location 1 ANPR2,root/Habib Metro Head Office II Chundrigarh Rd Location 1,172.31.3.232,Online,1Day21.72h,Undetected,10-02-26 17:07,c3d6738d88914797a612617f390ecfd3
+Habib Metro Head Office IIC FR1,root/Habib Metro Head Office II Chundrigarh Rd Location 1,172.31.3.228,Online,4Day20.50h,Recording,10-02-26 17:07,a907c2509ab545d98f16f5dcf1c09ae9
+Habib Metro Head Office IIC FR2,root/Habib Metro Head Office II Chundrigarh Rd Location 1,172.31.3.231,Online,3Day8.59h,Recording,10-02-26 17:07,882241cc3a7044cf8b0af7ed8d036950
+Haqqani Chowk (FR1),root/Infront of Shaheen Shinwari Rashid Minhas Rd,172.29.1.40,Online,2Day2.27h,Recording,10-02-26 17:07,aa4bdc0c3593490fa0eb938b7ed9c517
+Haqqani Chowk FR4,root/Haqqani Chowk,172.31.2.237,Online,2.23h,Recording,10-02-26 17:07,9899c8618c2a44a6b8e96af7d47d12f8
+Haqqani Chowk FR5,root/Haqqani Chowk,172.31.2.238,Online,2.72h,Recording,10-02-26 17:07,665577066fce4a528fcb37114e12a214
+Hatim Alvi Road DL Branch Cros,root/Hatim Alvi Road DL Branch Crossing,172.24.1.221,Online,11Day4.17h,Recording,10-02-26 17:07,2340bec29c134bbcbd4b29a630009633
+Hatim Alvi Road DL Branch Cros,root/Hatim Alvi Road DL Branch Crossing,172.24.1.220,Online,11Day4.17h,Recording,10-02-26 17:07,a8aa770e17b44e3b9d9ac8097920595b
+Hijrat Colony Mai Kolachi RD FR1,root/Hijrat Colony Mai Kolachi Road,172.24.5.6,Online,15.37h,Recording,10-02-26 17:07,5e33db47404d4b8f9ee71c867d054f79
+Hijrat Colony Mai Kolachi RD FR1,root/Hijrat Colony Mai Kolachi Road,172.24.5.7,Online,15.37h,Recording,10-02-26 17:07,996ebea0fed546b68998312eb9a39e92
+Himilton Court ANPR-1,root/Himilton Court,172.24.1.36,Online,16Day9.56h,Recording,10-02-26 17:07,0eada18dae6547ad8ba2b762f7722ccc
+Honda Show Room near pedistrian Bridge main Shahrah e Faisal  ANPR 2,root/Honda Show Room near pedistrian Bridge main Shahrah e Faisal,172.20.1.117,Online,2Day2.27h,Recording,10-02-26 17:07,5ce2d7bbce8040f18c4ea3cb9a03e504
+Honda Show Room near pedistrian Bridge main Shahrah e Faisal ANPR 1,root/Honda Show Room near pedistrian Bridge main Shahrah e Faisal,172.20.1.116,Online,2Day2.27h,Recording,10-02-26 17:07,9c77e76475444e39bc5f07a69005482e
+Honda Show Room near pedistrian Bridge main Shahrah e Faisal FR-1,root/Honda Show Room near pedistrian Bridge main Shahrah e Faisal,172.20.1.124,Online,2Day2.27h,Recording,10-02-26 17:07,fd2f00f1b5f14c9788505369e55f04aa
+Honda Show Room near pedistrian Bridge main Shahrah e Faisal FR-2,root/Honda Show Room near pedistrian Bridge main Shahrah e Faisal,172.20.1.125,Online,2Day2.27h,Recording,10-02-26 17:07,1eceea91efc942f5972ba642fea42373
+Hoshang Chowk ANPR 1,root/Hoshang Chowk,172.21.2.132,Online,24Day10.38h,Recording,10-02-26 17:07,b26e4ca78ca44f81b50a9313c8e61fe9
+Hoshang Chowk ANPR 2,root/Hoshang Chowk,172.21.2.133,Online,24Day10.38h,Recording,10-02-26 17:07,fa5526cd41964c23a61b0ace6db69497
+Hoshang Chowk ANPR 3,root/Hoshang Chowk,172.21.2.136,Online,24Day10.38h,Recording,10-02-26 17:07,073c977712b143ccb7b53def5f950b03
+Hoshang Chowk ANPR 4,root/Hoshang Chowk,172.21.2.137,Online,24Day10.38h,Recording,10-02-26 17:07,e99fc1e5143f48eb9544e75dc4c8c4bc
+Hoshang Chowk FR 1,root/Hoshang Chowk,172.21.2.140,Online,24Day10.37h,Recording,10-02-26 17:07,312b508a0f74492a9a2911dab4bfad3f
+Hoshang Chowk FR 2,root/Hoshang Chowk,172.21.2.141,Online,24Day10.37h,Recording,10-02-26 17:07,eda5bedc09104a278de5fcd268faf0be
+I.I.Chindrigar road Lakhani Chowk FR1,root/I.I.Chindrigar road Lakhani Chowk,172.31.3.173,Online,4Day20.50h,Recording,10-02-26 17:07,7a9c5f6de7fd44d0a946c6858b068aef
+I.I.Chindrigar road Lakhani Chowk FR2,root/I.I.Chindrigar road Lakhani Chowk,172.31.3.172,Online,23.96h,Recording,10-02-26 17:07,f5d63c5da8124040a86e6ca964842be1
+I.I.Chindrigar road Lakhani Chowk FR3,root/I.I.Chindrigar road Lakhani Chowk,172.31.3.165,Online,1Day21.71h,Recording,10-02-26 17:07,6ba2a87287614f609355998e9982e66d
+ICAP Teen Talwar,root/ICAP Teen Talwar,172.24.4.173,Online,15.37h,Recording,10-02-26 17:07,f53f69b70bd0489f9938dd730817c0a9
+ICAP Teen Talwar ANPR-2,root/ICAP Teen Talwar,172.24.4.165,Online,15.37h,Recording,10-02-26 17:07,12434a8a65554631abeb60c2f822fc12
+ICAP Teen Talwar FR,root/ICAP Teen Talwar,172.24.4.172,Online,15.37h,Recording,10-02-26 17:07,6b34cc2b9da046318fae8b1ac19a601b
+II CHN Road-Lakhani Chowk ANPR-1,root/I.I.Chindrigar road Lakhani Chowk,172.31.3.166,Online,4Day14.94h,Recording,10-02-26 17:07,96bfbf6b3f1a411b9adc9d38116632a8
+Ifrnt Shaheen Shnwri (AR01),root/Infront of Shaheen Shinwari Rashid Minhas Rd,172.29.1.36,Online,2Day2.27h,Recording,10-02-26 17:07,79ebfead26724b66af2ec63fad2b5258
+Ifrnt Shaheen Shnwri (AR02),root/Infront of Shaheen Shinwari Rashid Minhas Rd,172.29.1.37,Online,2Day2.27h,Unrecorded,10-02-26 17:07,9ffbe469678c4a098c42f8dd2daf0ab1
+Infront OF Secretariat Gate ANPR-2,root/Infront OF Secretariat Gate,172.31.3.103,Online,4.24h,Recording,10-02-26 17:07,b0fda65a5242418086d8aff5c0568952
+Infront OF Secretariat Gate FR1,root/Infront OF Secretariat Gate,172.31.3.108,Online,4.25h,Recording,10-02-26 17:07,556a76a7b7a4489fa7293e7eff847cfd
+Infront OF Secretariat Gate FR2,root/Infront OF Secretariat Gate,172.31.3.109,Online,3.73h,Recording,10-02-26 17:07,e60a2262bc7646c581d9e5d298716bf5
+Infront OF Secretariat Gate FR3,root/Infront OF Secretariat Gate,172.31.3.110,Online,3.23h,Recording,10-02-26 17:07,f633f4ccc40d4c81b47bd6b090aa2e93
+Infront of Shaheen Shinwari Rashid Minhas Rd FR-1,root/Infront of Shaheen Shinwari Rashid Minhas Rd,172.29.1.44,Online,2Day2.27h,Recording,10-02-26 17:07,14c2f091479846bf99ef47dc7de9dfa3
+Infront of Shaheen Shinwari Rashid Minhas Rd FR-2,root/Infront of Shaheen Shinwari Rashid Minhas Rd,172.29.1.45,Online,2Day2.27h,Recording,10-02-26 17:07,b23c9efa8e154bb099009984cdce6905
+Infront of high court ANPR-1,root/Infront of high court,172.31.4.36,Online,13Day23.42h,Recording,10-02-26 17:07,dc653fb7da82434182b7c2470cff81e5
+Infront of high court ANPR-2,root/Infront of high court,172.31.4.37,Online,13Day23.42h,Recording,10-02-26 17:07,32dbff03e5f84f9f8ffe84bdb68274de
+Infront of highy court FR-1,root/Infront of high court,172.31.4.45,Online,13Day23.41h,Recording,10-02-26 17:07,aac30e590f7847848b5f325203877a21
+Inner Signals Jinnah Terminal,root/Terminal 5,172.18.1.105/10.0.102.12,Online,2Day2.27h,Undetected,10-02-26 17:07,e98cd3b9b4794125bc66f033b6532de5
+Inner Signals Jinnah Terminal AR01,root/Inner Signals Jinnah Terminal,172.18.1.100,Online,2Day2.27h,Recording,10-02-26 17:07,36343d9e923545b1b4210adb2c809f2a
+Inner Signals Jinnah Terminal AR02,root/Inner Signals Jinnah Terminal,172.18.1.101,Online,2Day2.27h,Recording,10-02-26 17:07,249701eebee94bffb0b7c715a4a556ef
+Inside Baloch Colony Bridge ANPR-2,root/INSIDE BALOCH COLONY BRIDGE,172.28.2.197,Online,11.83h,Recording,10-02-26 17:07,182a7601b7444a3588730a6c15bf8c28
+Inside Baloch Colony Bridge FR1,root/INSIDE BALOCH COLONY BRIDGE,172.28.2.199,Online,11.83h,Recording,10-02-26 17:07,acc345d71dbf44058ce893245b8c0bb5
+Inside Baloch Colony Bridge FR2,root/INSIDE BALOCH COLONY BRIDGE,172.28.2.200,Online,11.83h,Recording,10-02-26 17:07,218f5e046a9b4ae18480a70dc4368401
+Iran Embassy FR-1,root/Iran Embassy,172.24.1.204,Online,20Day3.42h,Recording,10-02-26 17:07,441b1e71f012461687043d057afeac52
+Iran Embassy FR-2,root/Iran Embassy,172.24.1.205,Online,20Day3.42h,Recording,10-02-26 17:07,523ebee48d4a458c86baa828d90b6ea3
+Iran embassy ANPR-1,root/Iran Embassy,172.24.1.198,Online,20Day3.43h,Recording,10-02-26 17:07,5a92579b96af4b358c2148467170e3a6
+Iran embassy ANPR-2,root/Iran Embassy,172.24.1.199,Online,20Day3.43h,Recording,10-02-26 17:07,4157a28be3b64878ac397b4fc7e2af0f
+Islamic Chamber FR1,root/Islamic Chamber,172.24.4.220,Online,15.37h,Recording,10-02-26 17:07,bfaa11ea69ca4d11a991c899955e7d38
+JANG PRESS ANPR-1,root/Jang Press,172.31.3.4,Online,4Day20.50h,Recording,10-02-26 17:07,acf7e91c9f254cd9a372233653a5a311
+JANG PRESS ANPR-2,root/Jang Press,172.31.3.5,Online,4Day20.50h,Recording,10-02-26 17:07,fe46b173e79c4583ba51f41a7b6ff457
+JANG PRESS FR1,root/Jang Press,172.31.3.6,Online,4Day20.50h,Recording,10-02-26 17:07,ebf3e925ab3b42b09fa283ed72e761de
+JANG PRESS FR2,root/Jang Press,172.31.3.8,Online,5.26h,Recording,10-02-26 17:07,41ca33156f214e809b3d5643598eaa98
+JILANI CENTER  ANPR-01,root/Jilani Center,172.30.1.38,Online,3.73h,Recording,10-02-26 17:07,07a5dccf75594ae08d3073be1c79baf6
+JILANI CENTER  ANPR-02,root/Jilani Center,172.30.1.39,Online,4.24h,Recording,10-02-26 17:07,716920397f574cfea3d72c94f2720a6f
+JILANI CENTER  FR-01,root/Jilani Center,172.30.1.36,Online,3.73h,Recording,10-02-26 17:07,c0e703380543469ea89f97a6928ee660
+JILANI CENTER  FR-02,root/Jilani Center,172.30.1.37,Online,1.71h,Unrecorded,10-02-26 17:07,674f72727c27470995fbdb3905c34c63
+JILANI CENTER FR-03,root/Jilani Center,172.30.1.44,Online,4.24h,Undetected,10-02-26 17:07,6cd14bd1d1504ecebd1941f2b3add6fb
+JILANI CENTER FR-04,root/Jilani Center,172.30.1.45,Online,2.22h,Undetected,10-02-26 17:07,ab340722177f41538e0a7f7076fcb546
+JPMC AR1,root/JPMC,172.28.1.84,Online,11.83h,Undetected,10-02-26 17:07,7b083d3af30b49a9a01c29f93cf237b1
+JPMC FR1,root/JPMC,172.28.1.86,Online,11.83h,Recording,10-02-26 17:07,74b579c47096495d86a54dd98f6326da
+JPMC FR2,root/JPMC,172.28.1.87,Online,11.83h,Recording,10-02-26 17:07,ee1444f20a1143efb95b99f9e217d7ce
+JPMC FR3,root/JPMC,172.28.1.88,Online,11.83h,Recording,10-02-26 17:07,71e6b84444334592add98e7e977bb716
+JPMC FR4,root/JPMC,172.28.1.89,Online,11.83h,Recording,10-02-26 17:07,d947829d0f794c71a3e5a8d4d04e44f2
+JPMc opposite FR1,root/JPMC Opposite,172.28.1.102,Online,11.83h,Recording,10-02-26 17:07,2a4a68fe0fcc4510afb90540186aee29
+Jinnah Bridge Road Near PRC Tower FR1,root/Jinnah Bridge Road Near PRC Tower,172.31.2.54,Online,14Day0.42h,Recording,10-02-26 17:07,07fc77dc93aa4cea9a0fd17722a89a31
+Jinnah Bridge Road Near PRC Tower FR2,root/Jinnah Bridge Road Near PRC Tower,172.31.2.55,Online,14Day0.42h,Recording,10-02-26 17:07,698e48156448443b9ccef3b0969e896a
+Jinnah Bridge Round about near KPT Head Office FR1,root/Jinnah Bridge Round about near KPT Head Office,172.30.1.71,Online,4.24h,Undetected,10-02-26 17:07,2b918aaf3c4b41f197d5566455dac6be
+Jinnah Bridge Round about near KPT Head Office FR2,root/Jinnah Bridge Round about near KPT Head Office,172.30.1.72,Online,4.24h,Recording,10-02-26 17:07,db23627706ad4addbc251c7eefa1013b
+Jinnah Cardio Hospital FR1,root/Jinnah Cardio,172.28.1.70,Online,11.83h,Recording,10-02-26 17:07,8c440bf9fd1a4d449737dab0fe2207e4
+Jinnah Cardio Hospital FR2,root/Jinnah Cardio,172.28.1.71,Online,11.83h,Recording,10-02-26 17:07,87d9d072050c44eeb5c187dda6fa05e5
+KASHIF CENTRE SHAHRA E FAISAL ANPR-3,root/KASHIF CENTRE SHAHRA E FAISAL,172.21.2.246,Online,1Day21.22h,Recording,10-02-26 17:07,930dcdee951f45a098cb3ecb822211aa
+KFC CUT BLOCK-6 PECHS SHAHRA E FAISAL ANPR-1,root/KFC CUT BLOCK-6 PECHS SHAHRA E FAISAL,172.28.2.68,Online,11.83h,Recording,10-02-26 17:07,c404f38dee40433e92da1929fbaffbf9
+KFC CUT BLOCK-6 PECHS SHAHRA E FAISAL ANPR-2,root/KFC CUT BLOCK-6 PECHS SHAHRA E FAISAL,172.28.2.69,Online,11.83h,Recording,10-02-26 17:07,27d99c9f6fd64a81ba0d20f8f238c573
+Kabutar Chowrangi ANPR-1,root/Kabutar Chowrangi,172.31.4.52,Online,4Day20.50h,Recording,10-02-26 17:07,af49d3ca7dc34a418bde6df8c420474e
+Kabutar Chowrangi ANPR-2,root/Kabutar Chowrangi,172.31.4.53,Online,4Day20.50h,Recording,10-02-26 17:07,f47d7d3f8d8a4692bb459d30a14bb7af
+Kabutar Chowrangi FR1,root/Kabutar Chowrangi,172.31.4.61,Online,4Day20.50h,Recording,10-02-26 17:07,8f3ad5c7d7d24eee9ee060c6a100ab06
+Kala Board FR1,root/Kala Board,172.26.1.151,Online,2Day2.27h,Undetected,10-02-26 17:07,debb9f2485d043b4a2c68193b63d65e6
+Kala Board FR2,root/Kala Board,172.26.1.152,Online,2Day2.27h,Undetected,10-02-26 17:07,f4a8e38087144fbebeb77c789f5f464e
+Kala Board FR3,root/Kala Board,172.26.1.153,Online,2Day2.27h,Undetected,10-02-26 17:07,18bbb25ec3c443c2ad51dedc7367bb06
+Kalsoom Court FR1,root/Kalsoom Court,172.24.4.236,Online,15.37h,Recording,10-02-26 17:07,d4d078f2d3334a7cbd7bcdbb88a8147e
+Kalsoom Court FR2,root/Kalsoom Court,172.24.4.237,Online,15.37h,Recording,10-02-26 17:07,0d12e81e1f4145b0b2ecac67477e809b
+Karachi Police Office (KPO B) FR1,root/Karachi Police Office (KPO B),172.17.1.149,Online,13Day23.41h,Recording,10-02-26 17:07,32988fee0a7e4f53943eaa10ff2a7844
+Karachi Police Office (KPO) (A) FR,root/Karachi Police Office (KPO) (A),172.17.1.135,Online,3Day21.75h,Recording,10-02-26 17:07,90dc82dee93346288254f14ba8f4fdf4
+Karachi Press Club ANPR-1,root/Karachi Press Club,172.17.1.164,Online,13Day23.42h,Recording,10-02-26 17:07,81533ee1f1ad471896b45fc3585538b7
+Karachi Press Club ANPR-2,root/Karachi Press Club,172.17.1.166,Online,13Day23.42h,Recording,10-02-26 17:07,50a587ec5cdd4a3ebbfbd06cb282e097
+Karachi Press Club FR 1,root/Karachi Press Club,172.17.1.173,Online,13Day23.41h,Recording,10-02-26 17:07,5dad1bb31a544fa2806482ea9e3c7f43
+Karachi Press Club FR 2,root/Karachi Press Club,172.17.1.174,Online,13Day23.41h,Recording,10-02-26 17:07,4f451aaf50eb4fbba0f85184d209faea
+Karachi Press Club FR 3,root/Karachi Press Club,172.17.1.172,Online,13Day23.41h,Recording,10-02-26 17:07,bfadb78678bf4fd295bd4b451db31f3d
+Karsaz Bridge Main Shahra-e-Faisal AR2,root/Karsaz Bridge Main Shahra-e-Faisal,172.20.1.150,Online,2Day2.27h,Recording,10-02-26 17:07,756957cf36b64b478d06e39a11928755
+Karsaz Bridge Main Shahra-e-Faisal AR3,root/Karsaz Bridge Main Shahra-e-Faisal,172.20.1.153,Online,2Day2.27h,Recording,10-02-26 17:07,0268cf4c3a564c73a0c81c3b462bdda5
+Karsaz Bridge Main Shahra-e-Faisal FR1,root/Karsaz Bridge Main Shahra-e-Faisal,172.20.1.148,Online,2Day2.27h,Recording,10-02-26 17:07,8250105e86824060a124eeef384b99fd
+Karsaz Bridge Ramp from Sh Faisal Towards Karsaz road FR1,root/Karsaz Bridge Ramp from Sh Faisal Towards Karsaz road,172.20.1.172,Online,2Day2.27h,Recording,10-02-26 17:07,b16b99503ffe4c38976cee2f216e3c7f
+Karsaz Services Rd Saffire Consulting FR-1,root/Karsaz Services Rd Saffire Consulting,172.20.1.76,Online,2Day2.27h,Recording,10-02-26 17:07,8b8f81a6494b4806aca3ab2f5fa643b1
+Karsaz Turning towards stadium,root/Karsaz Turning towards stadium,172.19.1.44,Online,2Day2.27h,Recording,10-02-26 17:07,19d7a88d5a054eab92c9474bda7b8b04
+Karsaz Turning towards stadium ANPR1,root/Karsaz Turning towards stadium,172.19.1.37,Online,2Day2.27h,Recording,10-02-26 17:07,d5df42459cd44b1191bc5fee7050776e
+Karsaz Turning towards stadium ANPR2,root/Karsaz Turning towards stadium,172.19.1.36,Online,2Day2.27h,Recording,10-02-26 17:07,6eb175824d224a4b9d48350e37441587
+Kehkashan Market FR-1,root/Kehkashan Market,172.24.1.92,Online,24Day11.70h,Recording,10-02-26 17:07,fc6942aa5c4a472eb75595370e3414d0
+Kehkashan Market FR-2,root/Kehkashan Market,172.24.1.93,Online,24Day11.70h,Recording,10-02-26 17:07,52154f65bee846d1b4a22350860eefd1
+Khadija Towers ANPR-1,root/Khadija Towers,172.22.2.249,Online,11Day4.17h,Recording,10-02-26 17:07,86ea16581ee14727998914d7d69a0d7e
+Khadija Towers ANPR-2,root/Khadija Towers,172.22.2.248,Online,11Day4.17h,Recording,10-02-26 17:07,feeb0bc2eede4159b5151cd8f972ec7e
+Khadija Towers FR-1,root/Khadija Towers,172.22.2.252,Online,11Day4.17h,Recording,10-02-26 17:07,c693381589e04b1b8cb29877fbc6dc18
+Khadija Towers FR-2,root/Khadija Towers,172.22.2.253,Online,11Day4.17h,Recording,10-02-26 17:07,a33fc39c94ea430e89792eeea5fec329
+Khaija Store Anusha Residency ANPR-2,root/Khajia Store Anusha Residency,172.24.1.231,Online,22Day15.88h,Recording,10-02-26 17:07,141c368ec1c648848241a222e50a8c8b
+Khajia Store Anusha Residency FR1,root/Khajia Store Anusha Residency,172.24.1.230,Online,22Day15.88h,Recording,10-02-26 17:07,d0e47317f9134016a7021d0e298a4da3
+Khajia Store Anusha Residency FR2,root/Khajia Store Anusha Residency,172.24.1.237,Online,22Day15.88h,Recording,10-02-26 17:07,7069e223f14a4d8f9d7b57bc7be4614e
+Khajia Store Anusha Residency FR3,root/Khajia Store Anusha Residency,172.24.1.236,Online,22Day15.88h,Recording,10-02-26 17:07,a23ebf9db7444890b8264ac48b0e08c4
+Kharadar Chowk FR1,root/Kharadar Chowk,172.30.1.135,Online,3Day16.18h,Undetected,10-02-26 17:07,9151db517b374e1fbb8895e38e954686
+Laal Qila Main Shahra-e-Faisal ANPR 1,root/Laal Qila Main Shahra-e-Faisal,172.20.1.84,Online,2Day2.27h,Recording,10-02-26 17:07,0239351486304d01afa4cb523724bdd9
+Laal Qila Main Shahra-e-Faisal ANPR 2,root/Laal Qila Main Shahra-e-Faisal,172.20.1.85,Online,2Day2.27h,Unrecorded,10-02-26 17:07,9a98c520908f45629e96bf91cf2b01ab
+Laal Qila Main Shahra-e-Faisal FR-1,root/Laal Qila Main Shahra-e-Faisal,172.20.1.87,Online,2Day2.27h,Recording,10-02-26 17:07,a62f60740f9d4f77b4423dfb197031d0
+Laal Qila Main Shahra-e-Faisal FR-2,root/Laal Qila Main Shahra-e-Faisal,172.20.1.88,Online,2Day2.27h,Recording,10-02-26 17:07,4b5bc78d0f5a43fb9110290d11485119
+Lucky Star Location C FR1,root/Lucky Star Location C,172.17.1.109,Online,13Day12.29h,Undetected,10-02-26 17:07,c694e3ade1bd4e54a2d9b81da63240ee
+Lucky Star Location C FR2,root/Lucky Star Location C,172.17.1.108,Online,13Day12.29h,Undetected,10-02-26 17:07,6cff12c5fb7d4f6dbacb8d95903682bc
+METROPOLE TOWARDS GVR HOUSE ANPR,root/Metropole towards governor house,172.21.2.212,Online,15.37h,Recording,10-02-26 17:07,91c3156bfb6d475ab793e77a6ff89832
+METROPOLE TOWARDS PC HOTE ANPR 2,root/Metro pole towards PC hotel,172.21.2.53,Online,24Day7.89h,Recording,10-02-26 17:07,e6c5f22ba6d248d180f803b814cc0863
+METROPOLE TOWARDS PC HOTEL ANPR,root/Metro pole towards PC hotel,172.21.2.52,Online,24Day7.89h,Recording,10-02-26 17:07,5b5a67dfc164480aaa8486fa14af8b48
+MT Barrier Cut near Kala Chapra main Shahrah-e-Faisal Airport Road ANPR-1,root/MT Barrier Cut near Kala Chapra main Shahrah-e-Faisal Airport Road,172.18.1.148,Online,2Day2.27h,Recording,10-02-26 17:07,b9f168a79a5147a89c89209c541aa358
+MT Barrier Cut near Kala Chapra main Shahrah-e-Faisal Airport Road ANPR-2,root/MT Barrier Cut near Kala Chapra main Shahrah-e-Faisal Airport Road,172.18.1.149,Online,2Day2.27h,Recording,10-02-26 17:07,7cef023602874a0a92f9e920e878f553
+MT Barrier Cut， near Kala Chapra,root/MT Barrier Cut near Kala Chapra main Shahrah-e-Faisal Airport Road,172.18.1.156,Online,2Day2.27h,Recording,10-02-26 17:07,22424fa484f1431eb90cfae766c57293
+MT Barrier Cut， near Kala Chapra,root/MT Barrier Cut near Kala Chapra main Shahrah-e-Faisal Airport Road,172.18.1.157,Online,2Day2.27h,Recording,10-02-26 17:07,552c48303df34292ac8e4c02f7453410
+MT Khan Road Near Khokar Autos FR-1,root/MT Khan Road Near Khokhar Autos,172.31.1.188,Online,14Day0.42h,Recording,10-02-26 17:07,a2b1f2bf27e74adebe4d300201a5c278
+MT Khan Road Shalimar Hotel FR1,root/MT Khan Road Shalimar Hotel,172.31.1.204,Online,13Day23.41h,Recording,10-02-26 17:07,821c5ce42dcd45f5a8f1b8e4185f5a93
+MT Khan Road Shalimar Hotel FR2,root/MT Khan Road Shalimar Hotel,172.31.1.198,Online,13Day23.41h,Unrecorded,10-02-26 17:07,73adba492bd544c495c36bd3617537d8
+MT Khan Road U-Turn Near Bahria Complex-2 FR 1,root/MT Khan Road U Turn Near Behria Complex 2,172.31.1.173,Online,13Day23.41h,Recording,10-02-26 17:07,e26a28fb6fe547429d29222a5458e581
+MT Khan Road near Khokar Autos FR-2,root/MT Khan Road Near Khokhar Autos,172.31.1.182,Online,14Day0.42h,Unrecorded,10-02-26 17:07,09f87b7602464918848f6a86e65d374a
+MT khan Road Near PIDC Bridge FR-1,root/MT khan Road Near PIDC Bridge,172.31.1.236,Online,14Day0.40h,Recording,10-02-26 17:07,0d26933a210c4ddeb1fd42850a1ec3df
+MT khan Road Near PIDC Bridge FR-2,root/MT khan Road Near PIDC Bridge,172.31.1.237,Online,14Day0.42h,Recording,10-02-26 17:07,ffc5e8c1799144c9a43318d20adbea74
+Main gate of Beach View Park ANPR-1,root/Main gate of Beach View Park,172.22.1.214,Online,19.42h,Recording,10-02-26 17:07,f505c2b0ccb746858c695b7491166981
+Main gate of Beach View Park FR-1,root/Main gate of Beach View Park,172.22.1.220,Online,19.41h,Recording,10-02-26 17:07,b8027899b4a1437d8b2b0d2c3930f31f
+Main gate of Beach View Park FR-2,root/Main gate of Beach View Park,172.22.1.221,Online,19.41h,Recording,10-02-26 17:07,9a9fc642df9a4e1dafb47000664724bb
+Malir 15 Flyover end FR1,root/Malir 15 Flyover end,172.26.1.167,Online,2Day2.27h,Undetected,10-02-26 17:07,eb2f30f784444396b8c6f118df45dd31
+Malir Court FR1,root/Malir Court,172.26.1.183,Online,2Day2.27h,Undetected,10-02-26 17:07,011cca780abd4e1e971cb237c8287bdb
+Malir Court FR2,root/Malir Court,172.26.1.184,Online,2Day2.27h,Undetected,10-02-26 17:07,1787cc68415141cbb6bf439243f4caef
+Malir Halt Bus Stop FR1,root/Malir Halt Bus Stop,172.26.1.118,Online,2Day2.27h,Recording,10-02-26 17:07,f4bd13672aeb472b94216e4b786de145
+Malir halt FR1,root/Malir Halt,172.26.1.140,Online,2Day2.27h,Recording,10-02-26 17:07,b8ee7bde8b134b65b86c16968ff25e6d
+Malir halt FR2,root/Malir Halt,172.26.1.141,Online,2Day2.27h,Recording,10-02-26 17:07,af08ad44ba2b4bc3bc9e1f995a8fa31e
+Maretime Museum FR1,root/Maritime Museum,172.20.1.21,Online,2Day2.27h,Recording,10-02-26 17:07,76ef396f0ee44dd89330b6bbcae7c3e6
+Mariot Htl Op Jnh Gnd ANPR-1,root/Marriot Hotel opposite to Jinnah Ground,172.21.2.100,Online,12Day12.53h,Recording,10-02-26 17:07,bb69f331f57240fa82878ca95a6d761f
+Mariot Htl Op Jnh Gnd ANPR-2,root/Marriot Hotel opposite to Jinnah Ground,172.21.2.101,Online,12Day12.53h,Recording,10-02-26 17:07,b566f45a95a8457baa824f608563e8ce
+Marriot Hotel opposite to Jinnah Ground FR-1,root/Marriot Hotel opposite to Jinnah Ground,172.21.2.108,Online,12Day12.52h,Undetected,10-02-26 17:07,2fe3c029fd18402ca3c081822277fbb5
+Marriot Hotel opposite to Jinnah Ground FR-2,root/Marriot Hotel opposite to Jinnah Ground,172.21.2.109,Online,12Day12.52h,Recording,10-02-26 17:07,4553724970b441eb9258421afae09944
+Mashriq Center corner ANPR2,root/Mashriq Center corner,172.19.1.132,Online,2Day2.27h,Recording,10-02-26 17:07,3ea51d7d1a034a92aedaa7adcad5c637
+Mashriq Center corner ANRP1,root/Mashriq Center corner,172.19.1.133,Online,2Day2.27h,Recording,10-02-26 17:07,9aeb52d62d3d4a5eac4867c4525f8a0a
+Mashriq Center corner FR1,root/Mashriq Center corner,172.19.1.135,Online,2Day2.27h,Recording,10-02-26 17:07,1d819f4045944ed3aecbeb0221a278f3
+Mashriq Center corner FR2,root/Mashriq Center corner,172.19.1.136,Online,2Day2.27h,Recording,10-02-26 17:07,7aec20eb74b442d89ccd67db4fefd339
+Mehran Depo FR1,root/Mehran Depo,172.18.1.39,Online,2Day2.27h,Undetected,10-02-26 17:07,34d8177cfef74f9e8336e274c7ec182c
+Metro Libr SZABIST ANPR-2,root/Metro Library Park Szabist uni rd,172.24.3.69,Online,15.37h,Recording,10-02-26 17:07,5c9ade912c674f23ad2e7f213768e05f
+Metro Library Park Szabist uni rd FR 1,root/Metro Library Park Szabist uni rd,172.24.3.68,Online,15.37h,Recording,10-02-26 17:07,904789c1570a45f597abcc52c9f21a36
+Metro Library Park Szabist uni rd FR 2,root/Metro Library Park Szabist uni rd,172.24.3.71,Online,15.37h,Recording,10-02-26 17:07,1b76a238c9ec441793756564d8a0b692
+Metro pole before signal ANPR-1,root/Metro pole before signal,172.21.2.68,Online,24Day16.69h,Recording,10-02-26 17:07,da25f6c088cd4bd08264c206b6b6afb5
+Metro pole before signal ANPR-2,root/Metro pole before signal,172.21.2.69,Online,24Day16.69h,Recording,10-02-26 17:07,b08184153bee450787ecb19b931c476c
+Metro pole before signal FR1,root/Metro pole before signal,172.21.2.77,Online,24Day16.69h,Recording,10-02-26 17:07,f1fa715de01c40b687e7f5141fac356e
+Metro pole towards PC hotel FR-1,root/Metro pole towards PC hotel,172.21.2.60,Online,24Day7.89h,Recording,10-02-26 17:07,7db572d424454b749fbb6cc7aeca6378
+Metropole towards governor house FR-1,root/Metropole towards governor house,172.21.2.220,Online,15.37h,Recording,10-02-26 17:07,8e5e6fe535b34c398513a3a6bc12358f
+Mid city Hospital ANPR 1,root/Mid city Hospital,172.19.1.148,Online,2Day2.27h,Recording,10-02-26 17:07,4721028e8c444e259414de386810a905
+Mid city Hospital FR1,root/Mid city Hospital,172.19.1.149,Online,2Day2.27h,Recording,10-02-26 17:07,4e0de3d7c4a84816b686192c79a7414b
+Mid city Hospital FR2,root/Mid city Hospital,172.19.1.151,Online,2Day2.27h,Recording,10-02-26 17:07,8dfacf64678f4ebea4e293412284b8ce
+Mid city Hospital FR3,root/Mid city Hospital,172.19.1.153,Online,2Day2.27h,Recording,10-02-26 17:07,57533bbd67324e2f98655ff58959a025
+Military Gate Main Road Shahrah-e-Faisal 4 Side FR-1,root/Military Gate Main Road Shahrah-e-Faisal 4 Side,172.25.1.60,Online,2Day2.27h,Recording,10-02-26 17:07,8a66fe82b1234864a10acd82493b8b0c
+Millenium Mall ANPR-1,root/Millenium Mall,172.29.1.68,Online,2Day2.27h,Recording,10-02-26 17:07,cd991f601ca14c3d9879287c04b99cc8
+Millenium Mall FR1,root/Millenium Mall,172.29.1.70,Online,2Day2.27h,Recording,10-02-26 17:07,a84431deff4f4f50a0b80065a20fddbf
+Millenium Mall FR1,root/Millenium Mall,172.29.1.71,Online,2Day2.27h,Recording,10-02-26 17:07,eaa211e0609f45e2bcd37baed1ef1c4c
+Mirza Adam Khan Road Near St.Anthony Church ANPR1,root/Mirza Adam Khan Road Near St.Anthony Church,172.21.1.148,Online,39Day0.93h,Recording,10-02-26 17:07,6b19855fe90f4fc08dd5f4d5cfa97632
+Mirza Adam Khan Road Near St.Anthony Church FR1,root/Mirza Adam Khan Road Near St.Anthony Church,172.21.1.150,Online,39Day0.93h,Recording,10-02-26 17:07,ab137037a4f949888baf8e034df6fc8d
+Mirza Adam Khan Road Near St.Anthony Church FR2,root/Mirza Adam Khan Road Near St.Anthony Church,172.21.1.151,Online,39Day0.93h,Recording,10-02-26 17:07,f520fff3bf3f4f4d8e2c12f13c50742f
+Model Mor near Airport Graveyard ANPR 1,root/Model Mor near Airport Graveyard,172.18.1.53,Online,2Day2.27h,Unrecorded,10-02-26 17:07,bd3449d43ba949c0b1656e3752bd9bfd
+Model Mor near Airport Graveyard ANPR-2,root/Model Mor near Airport Graveyard,172.18.1.52,Online,2Day2.27h,Unrecorded,10-02-26 17:07,227f3ab6e85e4fa7b0f6badd2bcfdb9f
+Model Mor， near Airport Graveyar,root/Model Mor near Airport Graveyard,172.18.1.60,Online,2Day2.27h,Recording,10-02-26 17:07,9607360c2a8b446ea031615f4f881fd5
+Mohatta Place ANPR-1,root/Mohatta Place,172.24.1.244,Online,22Day15.17h,Recording,10-02-26 17:07,bcfef92b4d8246e2ae3099e465f67eeb
+Mohatta Place FR1,root/Mohatta Place,172.24.1.252,Online,22Day15.08h,Recording,10-02-26 17:07,129f78225a06496f9421b28d9d3d5411
+Mohatta Place FR2,root/Mohatta Place,172.24.1.253,Online,22Day15.17h,Recording,10-02-26 17:07,994f06688ef64f189c51b3fd7ccf7fea
+Mumtaz Hassan Road Textile Plaza FR1,root/Mumtaz Hassan Road Textile Plaza,172.30.1.23,Online,0.71h,Undetected,10-02-26 17:07,4c7a59c7e0e14100a0b8379064fd6c68
+Mumtaz Square Appartments Signal FR-1,root/Mumtaz Square Appartments Signal,172.24.4.60,Online,15.37h,Undetected,10-02-26 17:07,9041333288984290ba4b58ea7127091d
+Mumtaz Square Appartments signal ANPR-1,root/Mumtaz Square Appartments Signal,172.24.4.52,Online,15.37h,Recording,10-02-26 17:07,738fca37cdac44cbb335fb73a4fa829b
+Mumtaz Square Appartments signal ANPR-2,root/Mumtaz Square Appartments Signal,172.24.4.53,Online,15.37h,Recording,10-02-26 17:07,fa851899c73e40999868d83ab25600a3
+NEAR HYPERSTAR ROUND ABOUT,root/Terminal 8,172.22.1.136/10.0.101.12,Online,11Day4.16h,Recording,10-02-26 17:07,be2ca4b196e445128aef6dcf6d568f66
+NEAR HYPERSTAR ROUND ABOUT ITS 2,root/Terminal 8,172.22.1.137/10.0.101.12,Online,11Day4.16h,Recording,10-02-26 17:07,7ea80e59029d4c6491d1a077cd191e9a
+National Stadium Back side,root/National Stadium Back Side,172.19.1.172,Online,2Day2.27h,Recording,10-02-26 17:07,76695a89ae1444a5af0b46ff20fd3063
+National Stadium Back side,root/National Stadium Back Side,172.19.1.173,Online,2Day2.27h,Recording,10-02-26 17:07,fa0b178e707b4acca99f6d66943008c5
+National Stadium Flyover Arena E,root/Terminal 3,172.19.1.57/10.0.104.12,Online,2Day2.27h,Recording,10-02-26 17:07,0a5ed187e94d48c0899a7b16d8ad4e73
+National Stadium main Gate ANPR-1,root/National Stadium main Gate,172.19.1.100,Online,2Day2.27h,Recording,10-02-26 17:07,066ace0fa8df4a4c8fcec82cf355b215
+National Stadium main Gate ANPR-2,root/National Stadium main Gate,172.19.1.101,Online,2Day2.27h,Unrecorded,10-02-26 17:07,99a6b10bc0c04324a89cc4cc11d2ea8a
+National Stadium main Gate FR-1,root/National Stadium main Gate,172.19.1.108,Online,2Day2.27h,Recording,10-02-26 17:07,622f449d32b141ca9d001e1a4653d21d
+National Stadium main Gate FR-2,root/National Stadium main Gate,172.19.1.109,Online,2Day2.27h,Recording,10-02-26 17:07,efe91760eca7497a8d71017b3a13c29e
+National stadium flyover Arena End FR-1,root/National stadium flyover Arena End,172.19.1.60,Online,2Day2.27h,Recording,10-02-26 17:07,368708d6c22f408d9c0254f20a3fd9b7
+Near ATC Courts ANPR-1,root/Near ATC Courts,172.22.2.6,Online,11Day4.17h,Recording,10-02-26 17:07,b1ca71d98b104b769278410b29356aaf
+Near ATC Courts FR1,root/Near ATC Courts,172.22.2.12,Online,11Day4.17h,Recording,10-02-26 17:07,b09d28da040c47f797011dbd0f52bb67
+Near Afridi Inn infont of Dolmen Mall Clifton FR1,root/Near Afridi Inn infont of Dolmen Mall Clifton,172.22.1.156,Online,11Day4.17h,Recording,10-02-26 17:07,d8a3ac5ee9b1499a934003f9569ad14c
+Near Afridi Inn infont of Dolmen Mall Clifton FR2,root/Near Afridi Inn infont of Dolmen Mall Clifton,172.22.1.157,Online,11Day4.17h,Recording,10-02-26 17:07,7dc2fcb3576b40f79f5347fbb43c60f1
+Near Ali Baba Chowrangi Dua Chowrangi FR-1,root/Near Ali Baba Chowrangi Dua Chowrangi,172.22.1.244,Online,11Day4.17h,Recording,10-02-26 17:07,d8e2d8c667734aeabefcab64ea6206e3
+Near Ali Baba Chowrangi Dua Chowrangi FR-2,root/Near Ali Baba Chowrangi Dua Chowrangi,172.22.1.245,Online,11Day4.17h,Recording,10-02-26 17:07,1d49e4b954e34974a7a71e606fe84100
+Near Bridge View Appartment FR-1,root/Near Bridge View Appartment,172.21.1.172,Online,1Day21.21h,Undetected,10-02-26 17:07,9542c28b406046218b91846376e10816
+Near Bridge View Appartment FR-2,root/Near Bridge View Appartment,172.21.1.173,Online,1Day21.21h,Undetected,10-02-26 17:07,32abb3a40ad545aebec879f53d5d385b
+Near Cantt Bridge ANPR-01,root/Near Cant Bridge,172.21.1.68,Online,39Day0.93h,Recording,10-02-26 17:07,f9c9453b4fb84976bf133ba4c51180e7
+Near Cantt Bridge ANPR-02,root/Near Cant Bridge,172.21.1.69,Online,39Day0.93h,Recording,10-02-26 17:07,b7f21799c4ff4b0bad37c10f4535b66f
+Near Cantt Bridge FR-1,root/Near Cant Bridge,172.21.1.76,Online,39Day0.93h,Recording,10-02-26 17:07,ddb34366bdc846038fb029cbd36d3f1e
+Near Cantt Bridge FR-2,root/Near Cant Bridge,172.21.1.77,Online,39Day0.93h,Recording,10-02-26 17:07,512d32c3e04b4e58ae6bd2ef982453c6
+Near Chase Up Boat basin ANPR-1,root/Near Chase Up Boat basin,172.22.1.199,Online,19.42h,Recording,10-02-26 17:07,a67c80aa9f8a4156ad9de330aaafbad3
+Near Chase Up Boat basin FR1,root/Near Chase Up Boat basin,172.22.1.204,Online,19.41h,Recording,10-02-26 17:07,50f07a50419543d08247273254fdd0bb
+Near Chase Up Boat basin FR2,root/Near Chase Up Boat basin,172.22.1.205,Online,19.41h,Recording,10-02-26 17:07,2dd41fe21f2742d3ac2ac20d68dbe66d
+Near Chase Up Boat basin FR3,root/Near Chase Up Boat basin,172.22.1.206,Online,19.41h,Recording,10-02-26 17:07,466a39e77e144419a73149bbade17d1d
+Near China Town ANPR-1,root/Near China Town,172.22.2.199,Online,11Day4.17h,Recording,10-02-26 17:07,82f6bcc51fcb420ea87158a6a5e90c57
+Near China Town FR 1,root/Near China Town,172.22.2.196,Online,11Day4.17h,Recording,10-02-26 17:07,e71891aeb1c74a5584e3e9bca408907f
+Near China Town FR 2,root/Near China Town,172.22.2.197,Online,11Day4.17h,Recording,10-02-26 17:07,e6006c168a5a48618c0b2b57bad20902
+Near China Town FR 3,root/Near China Town,172.22.2.198,Online,11Day4.17h,Recording,10-02-26 17:07,fd725424a6e14a34a82957881abdcef5
+Near Duty Free Shop Block-7 8 Khi FR-2,root/Near Duty Free shop Block 7，8 karachi ,172.28.2.216,Online,11.83h,Recording,10-02-26 17:07,a530ac6fe7754957963d26c566a93a68
+Near Duty Free Shop Block-7 FR-1,root/Near Duty Free shop Block 7，8 karachi ,172.28.2.221,Online,11.83h,Undetected,10-02-26 17:07,263d54af96d4415bbb717295ce1b7d75
+Near Duty Free shop Block 7，8 karachi ANPR-1,root/Near Duty Free shop Block 7，8 karachi ,172.28.2.212,Online,11.83h,Undetected,10-02-26 17:07,33c42bbbecd84851b9de22a73efe2430
+Near Edhi Center Tower FR1,root/Near Edhi Centre Tower,172.31.1.102,Online,13Day23.89h,Recording,10-02-26 17:07,8460628176504ef5b3bd1f80aaee81e9
+Near Hyper Star Round About FR-1,root/Near Hyper Star Round About,172.22.1.140,Online,11Day4.17h,Recording,10-02-26 17:07,311e554bcf3c437da5a20b656745f9d8
+Near Hyper Star Round About FR-2,root/Near Hyper Star Round About,172.22.1.141,Online,11Day4.17h,Recording,10-02-26 17:07,f2e6d50025244efca65dcd2eb13e1d05
+Near Hyper Star Round about ANPR-1,root/Near Hyper Star Round About,172.22.1.133,Online,11Day4.17h,Recording,10-02-26 17:07,617de819409e4944be35c8034d8e53e0
+Near Hyper Star Round about ANPR-2,root/Near Hyper Star Round About,172.22.1.134,Online,11Day4.17h,Recording,10-02-26 17:07,391a5c847da8448c88b9fd699ad7df01
+Near Hyper star ANPR-1,root/Near Hyper star,172.22.1.165,Online,4Day11.90h,Recording,10-02-26 17:07,7fac670acc1849ff943be0e32dd435de
+Near Hyper star ANPR-2,root/Near Hyper star,172.22.1.166,Online,4Day11.90h,Recording,10-02-26 17:07,1e3a419c29744fc1b629bd24471b8757
+Near Hyper star FR1,root/Near Hyper star,172.22.1.172,Online,4Day11.90h,Recording,10-02-26 17:07,4133a879942f4c999d950e9cba899d70
+Near Hyper star FR2,root/Near Hyper star,172.22.1.173,Online,4Day11.90h,Recording,10-02-26 17:07,e60311de67384a8684f1860f5072d0a0
+Near Ideas before ocean mall FR1,root/Near Ideas Before Ocean Mall,172.24.3.86,Online,15.37h,Recording,10-02-26 17:07,a1f3b4039e3045529a1a10bd679b18af
+Near Ideas before ocean mall FR2,root/Near Ideas Before Ocean Mall,172.24.3.87,Online,15.37h,Recording,10-02-26 17:07,d788e04a4718447e9361aa741fb91cb1
+Near Italy Consulate ANPR-1,root/Near Italy Consulate,172.22.2.118,Online,7.79h,Recording,10-02-26 17:07,fbf9fc69dd7c4104a15d6008de2e8899
+Near Italy Consulate ANPR-2,root/Near Italy Consulate,172.22.2.119,Online,7.79h,Recording,10-02-26 17:07,23f84e25954247dc9a7797feabb57b8b
+Near Jamiet Hospital FR1,root/Near Jamiet Hospital,172.24.3.214,Online,15.37h,Recording,10-02-26 17:07,8207907ff78a443c84a6699686dec743
+Near Jamiet Hospital FR2,root/Near Jamiet Hospital,172.24.3.215,Online,15.37h,Recording,10-02-26 17:07,92c85fc721a2440e88ec5e8258e7c275
+Near Jamiet Hospital FR3,root/Near Jamiet Hospital,172.24.3.216,Online,15.37h,Unrecorded,10-02-26 17:07,4be4aed2cc6940598b3c85e319ed332c
+Near Jeddah Biryani Behind Clifton Center ANPR,root/Near Jeddah Biryani Behind Clifton Center,172.24.1.118,Online,39Day0.93h,Recording,10-02-26 17:07,198ad8531fbf4672b6932c536231a632
+Near Jeddah Biryani Behind Clifton Center FR 1,root/Near Jeddah Biryani Behind Clifton Center,172.24.1.116,Online,39Day0.93h,Unrecorded,10-02-26 17:07,16d9511c54374d69b45e0a0b2d6327f9
+Near Jeddah Biryani Behind Clifton Center FR 2,root/Near Jeddah Biryani Behind Clifton Center,172.24.1.117,Online,39Day0.93h,Recording,10-02-26 17:07,b931475a482e462c90042a3fd9bf6e41
+Near Karachi Broast Boat Basin ANPR-1,root/Near Karachi Broast Boat Basin,172.22.2.215,Online,11Day4.17h,Recording,10-02-26 17:07,3da0977258274618957a297071e77bfc
+Near Karachi Brost B Basin FR1,root/Near Karachi Broast Boat Basin,172.22.2.212,Online,11Day4.17h,Recording,10-02-26 17:07,fbfe64fba3a34ac08ecf1cd8f2cb1188
+Near Karachi Brost B Basin FR2,root/Near Karachi Broast Boat Basin,172.22.2.213,Online,11Day4.17h,Recording,10-02-26 17:07,ce17b561d5954817ae001d28536e6146
+Near Karachi Brost B Basin FR3,root/Near Karachi Broast Boat Basin,172.22.2.214,Online,11Day4.17h,Unrecorded,10-02-26 17:07,dda443aa6fa845da813c7f6b13aba1ba
+Near Khyber Hotel FR 1,root/Near Khyber Hotel,172.22.3.100,Online,11Day4.17h,Recording,10-02-26 17:07,7456f991c5ca4ef8a306bb6a223c07f9
+Near Khyber Hotel FR 2,root/Near Khyber Hotel,172.22.3.101,Online,11Day4.17h,Recording,10-02-26 17:07,aca693217bfb4d138c0b1b9173c4b35d
+Near Lawer Lawn Agha Khan Hospital ANPR-1,root/Near Lawer Lawn Agha Khan Hospital,172.22.2.229,Online,11Day4.17h,Recording,10-02-26 17:07,50d3de6c85d64b3ca44b7187434b9c64
+Near Lawer Lawn Agha Khan Hospital FR-1,root/Near Lawer Lawn Agha Khan Hospital,172.22.2.236,Online,11Day4.17h,Recording,10-02-26 17:07,ad63d72b92374f56bb2d91fa55d68a53
+Near Lawer Lawn Agha Khan Hospital FR-2,root/Near Lawer Lawn Agha Khan Hospital,172.22.2.237,Online,11Day4.17h,Recording,10-02-26 17:07,d46c65207e1e449c9d811cfd63b8d0df
+Near PSO Petrol pump opp.glass FR,root/Near PSO Petrol Pump Opp.Glass Tower,172.24.1.28,Online,39Day0.93h,Recording,10-02-26 17:07,a0e38fb8f1ec42b4b65f4d4653cc5ea1
+Near PSO Petrol pump opp.glass tower ANPR-1,root/Near PSO Petrol Pump Opp.Glass Tower,172.24.1.21,Online,39Day0.93h,Recording,10-02-26 17:07,8ce949c828604ac69c41fa29cc79171e
+Near Punjabi Sodagran Office FR1,root/Near Punjabi Sodagran Office,172.24.3.247,Online,15.37h,Recording,10-02-26 17:07,add18a191180486bbdc62002d6a4e6ff
+Near Sadiq Mosque ANPR-1,root/Near Sadiq Mosque,172.24.3.55,Online,15.37h,Recording,10-02-26 17:07,6d09e7534b5040919f2bd128115d44e0
+Near Sadiq Mosque FR1,root/Near Sadiq Mosque,172.24.3.52,Online,15.37h,Recording,10-02-26 17:07,33b47608b0014517b0571755f92e44c6
+Near Sadiq Mosque FR2,root/Near Sadiq Mosque,172.24.3.53,Online,15.37h,Recording,10-02-26 17:07,bab4d0175b0c46ecb4a1d36603247f18
+Near School Signal ANPR-1,root/Near School Signal,172.21.1.100,Online,13Day6.73h,Recording,10-02-26 17:07,f5457bd1f73e44f1ace17a433ba1435d
+Near School Signal ANPR-2,root/Near School Signal,172.21.1.101,Online,13Day6.73h,Recording,10-02-26 17:07,974b378fa2574ef781c4c6b36a276f0a
+Near School Signal FR-1,root/Near School Signal,172.21.1.108,Online,13Day6.73h,Recording,10-02-26 17:07,5030be085845478d815b917e046df4f8
+Near School Signal FR-2,root/Near School Signal,172.21.1.109,Online,13Day6.73h,Recording,10-02-26 17:07,ee84306909634a6e8c52982dd96fa6fa
+Near itlay Consulate FR-1,root/Near Italy Consulate,172.22.2.124,Online,7.79h,Recording,10-02-26 17:07,1e675575d96748f6bd120b70a14f6131
+Near itlay Consulate FR-2,root/Near Italy Consulate,172.22.2.125,Online,7.79h,Recording,10-02-26 17:07,5be3276b014a4564b665d10eb7b01835
+Ocean Tower ANPR-1,root/OCEAN tower,172.24.1.150,Online,39Day0.93h,Undetected,10-02-26 17:07,439000108a3a4039936c8248b23baa9a
+Ocean Tower FR1,root/OCEAN tower,172.24.1.148,Online,39Day0.93h,Recording,10-02-26 17:07,9534b24b0f284a7da3f182cb7681e660
+Ocean Tower FR2,root/OCEAN tower,172.24.1.149,Online,27Day15.19h,Recording,10-02-26 17:07,75b500f885c74f66a149cd4c7c2fce46
+Old Terminal ANPR-1,root/Old Terminal,172.18.1.213,Online,2Day2.27h,Recording,10-02-26 17:07,3cfdf1589d8c4def87ef203c05a1605f
+Old Terminal ANPR-2,root/Old Terminal,172.18.1.214,Online,2Day2.27h,Recording,10-02-26 17:07,f02b5b41b1594d3886454f309e286353
+Old Terminal FR-1,root/Old Terminal,172.18.1.220,Online,2Day2.27h,Recording,10-02-26 17:07,c5b0675509fc411890a8ba533979a1d3
+Old Terminal FR-2,root/Old Terminal,172.18.1.221,Online,2Day2.27h,Recording,10-02-26 17:07,eb7b6dca079d4965b9d20c4af40beeb3
+Opp.Chullu kabab House main chowk at Dawood Potta RD Crossing ANPR-1,root/Opp.Chullu kabab House main chowk at Dawood Potta RD Crossing,172.17.1.52,Online,13Day23.42h,Recording,10-02-26 17:07,bd35e57ff7224cb19fbe6d3b7370535b
+Opp.Chullu kabab House main chowk at Dawood Potta RD Crossing ANPR-2,root/Opp.Chullu kabab House main chowk at Dawood Potta RD Crossing,172.17.1.53,Online,13Day23.42h,Recording,10-02-26 17:07,92eb745a24694a03b4acc00c719df2e1
+Opp.Chullu kabab House main chowk at Dawood Potta RD Crossing FR,root/Opp.Chullu kabab House main chowk at Dawood Potta RD Crossing,172.17.1.60,Online,13Day23.41h,Recording,10-02-26 17:07,a3cf88ebd6994cf9b37f00fcbc6800e7
+Opposite Ghalib FR1,root/Opposite Ghalib ,172.28.3.8,Online,11.83h,Recording,10-02-26 17:07,bed25a55e4734306bfbf5dbd1e640781
+Opposite Ismail Allaha Wala School FR 1,root/Opposite Ismail Allaha Wala School,172.24.3.198,Online,15.37h,Recording,10-02-26 17:07,70914bb75f154a0a88be827845ec18a1
+Opposite Ismail Allaha Wala School FR 2,root/Opposite Ismail Allaha Wala School,172.24.3.199,Online,15.37h,Recording,10-02-26 17:07,93d754d6eee84900a43ca11d76e5ce4d
+Opposite Ismail Allaha Wala School FR 3,root/Opposite Ismail Allaha Wala School,172.24.3.200,Online,15.37h,Recording,10-02-26 17:07,7fa08f0c5694421ebae0f50e1b890076
+Opposite Kundan Market Jamat Khana FR-1,root/Opposite Kundan Market Jamat Khana,172.24.2.76,Online,39Day0.93h,Recording,10-02-26 17:07,e61b53f2a5e342f29f492d50c60ac0cc
+Opposite Kundan Market Jamat Khana FR-2,root/Opposite Kundan Market Jamat Khana,172.24.2.77,Online,39Day0.93h,Recording,10-02-26 17:07,84eae0a09a564dae8438604710a37819
+Oppsite Millenium Mall ANPR-1,root/Opposite Millenium Mall,172.29.1.52,Online,2Day2.27h,Recording,10-02-26 17:07,c016ecf13e4547c5adc997ecc21b4b32
+Oppsite Millenium Mall ANPR-2,root/Opposite Millenium Mall,172.29.1.57,Online,2Day2.27h,Recording,10-02-26 17:07,a918f611e6444198a9198266ec8d7dad
+Oppt.IGP House FR1,root/Opposite IGP House,172.24.2.204,Online,15.37h,Recording,10-02-26 17:07,e6cc0c9e710c4c52b84b7f8af2f69b18
+Oppt.IGP House FR2,root/Opposite IGP House,172.24.2.205,Online,15.37h,Recording,10-02-26 17:07,d3c7b6ed1f9a40b28ea799bacc20cc67
+Oppt.IGP House FR3,root/Opposite IGP House,172.24.2.206,Online,15.37h,Recording,10-02-26 17:07,82f7206632e044ae8880d44589a89b22
+Outer Signals Jinnah Terminal,root/Outer Signals Jinnah Terminal,172.18.1.76,Online,2Day2.27h,Recording,10-02-26 17:07,5a535311cd994a48914c405fa896ba14
+Outer Signals Jinnah Terminal,root/Outer Signals Jinnah Terminal,172.18.1.77,Online,2Day2.27h,Recording,10-02-26 17:07,e245b47844724e6f9a1bc271bd5e49e4
+Outer Signals Jinnah Terminal AR01,root/Outer Signals Jinnah Terminal,172.18.1.68,Online,2Day2.27h,Recording,10-02-26 17:07,b615dcbea2414cbeb94543fed3ac4c64
+Outer Signals Jinnah Terminal AR02,root/Outer Signals Jinnah Terminal,172.18.1.69,Online,2Day2.27h,Recording,10-02-26 17:07,8bf032c7a6184ae0862c08af9eea108e
+PIA Engineering Complex ANPR-1,root/PIA Engineering Complex,172.18.1.132,Online,2Day2.27h,Recording,10-02-26 17:07,e13cc083240a403ebb2f807806e6dd63
+PIA Engineering Complex ANPR-2,root/PIA Engineering Complex,172.18.1.133,Online,2Day2.27h,Recording,10-02-26 17:07,6cc6a6e7d5344b5aa497ab3466657772
+PIA Engineering Complex FR1,root/PIA Engineering Complex,172.18.1.140,Online,2Day2.27h,Recording,10-02-26 17:07,f02ffe4c216c4ac6ab1cad66fcaf8d27
+PIA Engineering Complex FR2,root/PIA Engineering Complex,172.18.1.141,Online,2Day2.27h,Recording,10-02-26 17:07,f3db663f707b4929a63805acf42a7d32
+PIDC Site A FR1,root/PIDC Site A,172.31.2.188,Online,14Day0.42h,Recording,10-02-26 17:07,826cde5711f64a5e8602813cc97883df
+PIDC Site A FR2,root/PIDC Site A,172.31.2.189,Online,14Day0.42h,Recording,10-02-26 17:07,5a57817e460c4f019130deeae9521736
+PS Arambagh FR1,root/PS Arambagh,172.31.2.214,Online,23.97h,Recording,10-02-26 17:07,7d261015f3cb42569718f42a83294c03
+PS Arambagh FR2,root/PS Arambagh,172.31.2.213,Online,4Day20.50h,Unrecorded,10-02-26 17:07,f0eecb54a3604f5eaa682c87ba393006
+PS Arambagh FR3,root/PS Arambagh,172.31.2.217,Online,4Day20.50h,Recording,10-02-26 17:07,09db98b0027d464a8a3585cd7a5101cd
+PS Artillary Median ANPR-1,root/PS Artillary Median,172.31.2.20,Online,3Day12.14h,Recording,10-02-26 17:07,d62e9abf046446608e5dec3866c63b15
+PS Artillary Median ANPR-2,root/PS Artillary Median,172.31.2.21,Online,3Day12.14h,Recording,10-02-26 17:07,fd7d4c0f70bc450984c78e4add6d9bcb
+PS Artillary Median FR 1,root/PS Artillary Median,172.31.2.29,Online,3Day12.14h,Recording,10-02-26 17:07,4718e242e2fd4ae48d2dad07b3dd3f24
+PS Artillary Median FR2,root/PS Artillary Median,172.31.2.28,Online,3Day12.14h,Recording,10-02-26 17:07,1c288ed6577b48118b74f89bc3adcc6a
+PS Clifton ANPR-1,root/PS Clifton,172.24.2.21,Online,39Day0.93h,Recording,10-02-26 17:07,7ff5a36739b54f47b9409e98c0bb568b
+PS Clifton ANPR-2,root/PS Clifton,172.24.2.22,Online,39Day0.93h,Recording,10-02-26 17:07,7c6c9be3891a4e6197dea7d376a964a5
+PS Clifton FR1,root/PS Clifton,172.24.2.28,Online,39Day0.93h,Recording,10-02-26 17:07,02f7d970b9f94fdab67d840f2be21283
+PS Frere ANPR-1,root/PS Frere,172.21.1.116,Online,39Day0.93h,Recording,10-02-26 17:07,b2dd034a6eaf49e689d164171eeef87e
+PS Frere ANPR-2,root/PS Frere,172.21.1.117,Online,39Day0.93h,Recording,10-02-26 17:07,b05aa481bcdb4f028994fadc08f441c0
+PS Frere FR1,root/PS Frere,172.21.1.119,Online,39Day0.93h,Recording,10-02-26 17:07,ffa6d632d68242a2922fc09e3d19c21d
+PS Frere FR2,root/PS Frere,172.21.1.120,Online,39Day0.93h,Recording,10-02-26 17:07,a75cb5bf5004487a9cd36158ce43a37b
+PS Saddar AR1,root/PS Saddar,172.28.1.20,Online,11.83h,Recording,10-02-26 17:07,d8813bf36cad404ea175c04cf0a998db
+PS Saddar FR2,root/PS Saddar,172.28.1.23,Online,11.83h,Recording,10-02-26 17:07,883d23d8e0e94d3182be2649de270e63
+PSO House Front Side Corner FR1,root/PSO House Front Side Corner,172.21.2.183,Online,15.37h,Recording,10-02-26 17:07,7b126bb3b718414eb6645b8c68977e68
+PSO House front side corner ANPR-1,root/PSO House Front Side Corner,172.21.2.180,Online,15.37h,Recording,10-02-26 17:07,80247456d1874f64a17ffe163bdb94a7
+PSO House front side corner ANPR-2,root/PSO House Front Side Corner,172.21.2.181,Online,15.37h,Recording,10-02-26 17:07,9dc298de50104334890f34890bbae6d3
+PSO Pump opposite CSD,root/PSO Pump Opposite CSD,172.28.2.189,Online,11.83h,Undetected,10-02-26 17:07,3d1b3ae96fd540b3abf71f94f7d94111
+PSO Pump opposite CSD,root/PSO Pump Opposite CSD,172.28.2.190,Online,11.83h,Undetected,10-02-26 17:07,64a715c42a734790a89d2c5f08c716d5
+PTCL Building ANPR-2,root/PTCL Building,172.24.2.7,Online,39Day0.93h,Recording,10-02-26 17:07,390fd65c1d5c4df996994c32ecfe927c
+PTCL Buliding FR1,root/PTCL Building,172.24.2.12,Online,39Day0.93h,Recording,10-02-26 17:07,1f13dd39e82345048876a476ccbb11c3
+PTCL Buliding FR2,root/PTCL Building,172.24.2.13,Online,39Day0.93h,Recording,10-02-26 17:07,beca00f1579a416d8745097e7a7f914d
+Pak Tower ANPR-1,root/Pak Tower,172.22.2.71,Online,8.80h,Undetected,10-02-26 17:07,923086a4571148668f9aca0588e83684
+Pak Tower ANPR-2,root/Pak Tower,172.22.2.72,Online,8.80h,Undetected,10-02-26 17:07,c36a9419592f43ecb753bee6cf3aa9e8
+Pak Tower FR1,root/Pak Tower,172.22.2.76,Online,8.79h,Recording,10-02-26 17:07,8e2a9dd03c95443e8be3236c38c746d5
+Pak Tower FR2,root/Pak Tower,172.22.2.77,Online,8.79h,Recording,10-02-26 17:07,189338080f2a4d7a90273dc99677aa75
+Pak Tower FR3,root/Pak Tower,172.22.2.78,Online,8.79h,Recording,10-02-26 17:07,83ba80edec534f2eb9fd5f2db3664c2a
+Pakistan Chowk C FR1,root/Pakistan Chowk C,172.31.4.24,Online,4Day20.50h,Undetected,10-02-26 17:07,971f4d38ce354745a4476e6f8132b0dd
+Pakistan Chowk C FR2,root/Pakistan Chowk C,172.31.4.20,Online,9.30h,Recording,10-02-26 17:07,11f24eeba355406185e6c47f0b22707b
+Pakistan Chowk Site A ANPR1,root/Pakistan Chowk Site A,172.31.3.244,Online,2.22h,Undetected,10-02-26 17:07,a57bdbe5b7e94c17828ab391ecbf31a9
+Pakistan Chowk Site A FR-1,root/Pakistan Chowk Site A,172.31.3.245,Online,2.73h,Unrecorded,10-02-26 17:08,253b266869cd44d8bf4c64738b3aa8a1
+Pakistan Chowk Site A FR-2,root/Pakistan Chowk Site A,172.31.3.253,Online,2.72h,Recording,10-02-26 17:07,cafe5ea8cc184b3db3f85ff9927f4789
+Pakistan Chowk Site A FR-3,root/Pakistan Chowk Site A,172.31.3.254,Online,2.72h,Recording,10-02-26 17:07,0fd4263614a2443cb7e98afa13d24be4
+Pakistan Chowk Site A FR-4,root/Pakistan Chowk Site A,172.31.3.246,Online,0.20h,Recording,10-02-26 17:07,6330f1becb86472f8fd27b3d6cbd0560
+Pakistan Chowk Site B FR1,root/Pakistan Chowk Site B,172.31.4.12,Online,6Day22.55h,Recording,10-02-26 17:07,9c0f6d058c1247c2ab55adaecf65fbf2
+Pakistan Chowk Site B FR2,root/Pakistan Chowk Site B,172.31.4.13,Online,6Day5.87h,Recording,10-02-26 17:07,5ec59328780d4b038b4d14cce2e0baec
+Paradise Tower， Lilly bridge end towards glass tower ANPR-1,root/Paradise Tower， Lilly Bridge End Towards Glass Tower,172.24.4.132,Online,15.37h,Recording,10-02-26 17:07,5320b2386406402c99b2a441f2b34d76
+Pir Bukhari Mazar ANPR-1,root/Pir Bukhari Mazar,172.28.1.164,Online,11.83h,Recording,10-02-26 17:07,83f218288ae24589aac7f865abf3e171
+Pir Bukhari Mazar ANPR-2,root/Pir Bukhari Mazar,172.28.1.165,Online,11.83h,Recording,10-02-26 17:07,f34f0b4cd78740a586e98dd595404b15
+Pir Bukhari Mazar FR1,root/Pir Bukhari Mazar,172.28.1.167,Online,11.83h,Recording,10-02-26 17:07,45127ba14e8e4ade8c0a20835dfd217d
+Punjab Chowrangi ITS,root/Terminal 4,172.24.3.168/10.0.112.12,Online,12.33h,Recording,10-02-26 17:07,f06c1edaac7c4a81bc31941f679fd4bb
+Punjab Chowrangi ITS-01,root/Terminal 4,172.24.3.169/10.0.112.12,Online,12.33h,Recording,10-02-26 17:07,2d1db636cbe24a08a5433053054914e7
+Punjab Chowrangi U turn towards Forum Mall ANPR,root/Punjab Chowrangi U turn towards Forum Mall,172.24.3.148,Online,15.37h,Recording,10-02-26 17:07,776e9433647a426db36bc423436fbd10
+Quaid-e-Azam House Museum ANPR-1,root/Quaid-e-Azam House Museum,172.21.2.36,Online,12Day13.54h,Recording,10-02-26 17:07,a1559f22bc614ef4bea0005939068448
+Quaid-e-Azam House Museum ANPR-2,root/Quaid-e-Azam House Museum,172.21.2.37,Online,12Day13.54h,Recording,10-02-26 17:07,4f27bd7193a94feca0017f6ff546593b
+Quaid-e-Azam House Museum FR-1,root/Quaid-e-Azam House Museum,172.21.2.44,Online,12Day13.54h,Recording,10-02-26 17:07,78acca881df54bc7935afc966b04a150
+Quaid-e-Azam House Museum FR-2,root/Quaid-e-Azam House Museum,172.21.2.45,Online,12Day13.54h,Recording,10-02-26 17:07,eeb5c0494fcd4cf1addb2948e5e4f68a
+Raam Swami Narine Mandir FR1,root/Raam Swami Narine Mandir,172.31.2.70,Online,1Day8.57h,Recording,10-02-26 17:07,14f3de7bd02748f4a5f0f5f4f78f0b40
+Railway Ground II CHN Rd ANPR-1,root/Railway ground II Chundirgarh Rd,172.31.2.244,Online,4Day20.50h,Recording,10-02-26 17:07,6adbdbbd3e9048069b8aae8ce3b62901
+Railway Ground II CHN Rd ANPR-2,root/Railway ground II Chundirgarh Rd,172.31.2.245,Online,3Day15.17h,Recording,10-02-26 17:07,fa98baec77ef4b70a8a5c5bb80a64ad6
+Railway ground II Chundirgarh Rd FR1,root/Railway ground II Chundirgarh Rd,172.31.2.246,Online,4Day20.50h,Recording,10-02-26 17:07,489bcbeae9c64ffeb92d6b7287035e37
+Railway ground II Chundirgarh Rd FR2,root/Railway ground II Chundirgarh Rd,172.31.2.253,Online,4Day20.50h,Recording,10-02-26 17:07,94f179e7e3c04b6a9209a5f13aabf240
+Railway ground II Chundirgarh Rd FR3,root/Railway ground II Chundirgarh Rd,172.31.2.254,Online,4Day20.50h,Undetected,10-02-26 17:07,9ff3231869484ef09ab06532e00f2384
+Railway ground II Chundirgarh Rd FR4,root/Railway ground II Chundirgarh Rd,172.31.2.247,Online,4Day20.50h,Recording,10-02-26 17:07,44a3a0c54d66493d8f74f1adc8979833
+Rashid minhas road ANPR-1,root/Rashid minhas road,172.29.1.22,Online,2Day2.27h,Recording,10-02-26 17:07,702dd21be7b9488fb520cf76cefec58b
+Rashid minhas road ANPR-2,root/Rashid minhas road,172.29.1.21,Online,2Day2.27h,Recording,10-02-26 17:07,fe08f76b36194c52a306e4c4e50456ab
+Russian Embassy ANPR-1,root/Russian Embassy,172.22.3.69,Online,11Day4.17h,Recording,10-02-26 17:07,3d00a0bcbf2143cf9b6d78ac778f8721
+Russian Embassy FR-1,root/Russian Embassy,172.22.3.76,Online,11Day4.17h,Recording,10-02-26 17:07,130aba164b2246b38f36b01957f912c9
+Russian Embassy FR-2,root/Russian Embassy,172.22.3.77,Online,11Day4.17h,Recording,10-02-26 17:07,680e2c84445749adb26bf440b629fec4
+S(204) Jinnah Bridge Natty AR2,root/Jinnah Bridge Round about near netty jetty bridge,172.31.2.85,Online,14Day0.42h,Recording,10-02-26 17:07,45a2337be5114865b48d346148aacaac
+S(68) Karsaz Sv Rd Ar1,root/Karsaz Services Rd Saffire Consulting,172.20.1.68,Online,2Day2.27h,Recording,10-02-26 17:07,8f8cea4493a6402fa5858b85c73fccee
+S(91) Near Ali Baba AR,root/Near Ali Baba Chowrangi Dua Chowrangi,172.22.1.247,Online,11Day4.17h,Recording,10-02-26 17:07,0e7a619abe3e45c2a5759d4b63888771
+SM Law College ANPR-1,root/SM Law College,172.31.3.53,Online,0.71h,Recording,10-02-26 17:07,ce547b0a3bd84dd49e4fcdf867a2c90f
+SM Law College ANPR-2,root/SM Law College,172.31.3.54,Online,1.21h,Recording,10-02-26 17:07,66224e81150447f79cca79c5d53d5771
+SM Law College FR-1,root/SM Law College,172.31.3.61,Online,1.21h,Recording,10-02-26 17:08,17185677759b40c8b2420d239951a9c5
+Saba Avenue Near Kh-e-Shamsheer FR1,root/Saba Avenue Near Kh-e-Shamsheer,172.22.1.108,Online,11Day4.17h,Unrecorded,10-02-26 17:07,100efe3f90574bcfa332b03011193b1c
+Sea Rock Appartment ANPR-1,root/Sea Rock Appartment,172.22.3.5,Online,11Day4.17h,Recording,10-02-26 17:07,69555de6a3164000ba17120e3a2f0bb3
+Sea Rock Appartment ANPR-2,root/Sea Rock Appartment,172.22.3.6,Online,11Day4.17h,Recording,10-02-26 17:07,1f116bd29d664791aa474d529990735e
+Sea Rock Appartment FR-1,root/Sea Rock Appartment,172.22.3.12,Online,11Day4.17h,Recording,10-02-26 17:07,bc0dc67cd09047a6ace2314e1ce4557d
+Sea Rock Appartment FR-2,root/Sea Rock Appartment,172.22.3.13,Online,11Day4.17h,Recording,10-02-26 17:07,ee5872502a3a49388e36611385cd3693
+Secretariat inside rd ANPR-1,root/Secretariat INSIDE rd,172.31.4.69,Online,0.71h,Undetected,10-02-26 17:08,3ba076457b6447c8a08e9ff01c152a5e
+Secretariat inside rd ANPR-2,root/Secretariat INSIDE rd,172.31.4.70,Online,0.20h,Recording,10-02-26 17:07,72c699392c90476f8b2d9c74140fd97c
+Secretariat inside rd FR2,root/Secretariat INSIDE rd,172.31.4.73,Online,0.71h,Recording,10-02-26 17:07,9769b7c2c73c425d8bfda648e892ba5b
+Shah faisal bridge near Metro FR,root/Shah Faisal Bridge Near Metro,172.26.1.28,Online,10.82h,Recording,10-02-26 17:07,c9ce6e0cca014c288a9d122cfe7f73bd
+Shaheen Complex ANPR-2,root/Shaheen Complex,172.31.3.197,Online,3Day13.15h,Recording,10-02-26 17:07,47a63e5b4f7b4ce39e38f730b2752952
+Shaheen Complex FR1,root/Shaheen Complex,172.31.3.204,Online,4Day20.50h,Recording,10-02-26 17:07,464e95a9896d4e6b89ad5b45ec91b430
+Shaheen Complex back side ANPR-1,root/Shaheen Complex back side,172.31.2.4,Online,14Day0.42h,Recording,10-02-26 17:07,dcc4fec08819408e90b2b7235074b8aa
+Shaheen Complex back side ANPR-2,root/Shaheen Complex back side,172.31.2.5,Online,14Day0.43h,Recording,10-02-26 17:07,78805bb3a1084086bf8ead77a9c4e64c
+Shaheen Complex back side FR 1,root/Shaheen Complex back side,172.31.2.13,Online,13Day23.41h,Recording,10-02-26 17:07,33c74ef0d66146a992367c3230ec214b
+Shaheen Complex back side FR 2,root/Shaheen Complex back side,172.31.2.12,Online,13Day23.41h,Recording,10-02-26 17:07,2b575c5f838242e0a37e68f70723fdad
+Shaheen Market Bilal Stationary Corner FR-1,root/Shaheen Market Bilal Stationary Corner,172.24.1.108,Online,15.37h,Recording,10-02-26 17:07,55c91497af7d4bd698fe1106b51cf1f9
+Shaheen Market Bilal Stationary Corner FR-2,root/Shaheen Market Bilal Stationary Corner,172.24.1.109,Online,15.37h,Recording,10-02-26 17:07,395d8dde9bd4451e933a7a3ecf95ddf1
+Shaheen Market Schon Circle FR1,root/Shaheen Market Schon Circle,172.24.2.39,Online,39Day0.93h,Recording,10-02-26 17:07,805a3109cf4d4d64a91e9a27d214a9d1
+Shaheen Market Schon Circle FR2,root/Shaheen Market Schon Circle,172.24.2.40,Online,39Day0.93h,Recording,10-02-26 17:07,a7bf0d9e6e4b41528019811cd062e78d
+Sheerin Jinnah Rd ANPR-1,root/Sheerin Jinnah Rd,172.22.2.165,Online,11Day4.17h,Recording,10-02-26 17:07,c73f1d4e5e764a24a18b12649fb8d053
+Sheerin Jinnah Rd FR-1,root/Sheerin Jinnah Rd,172.22.2.172,Online,11Day4.17h,Recording,10-02-26 17:07,6598327b43064a47a6685813f2c7f791
+Side Rd opposite Tipu Sultan FR2,root/Opposite Ghalib ,172.28.3.9,Online,11.83h,Recording,10-02-26 17:07,7a2f8f7318a34e9da0261a1a16104695
+Side road opposite Tipu Sultan,root/Side road opposite Tipu Sultan Fly over,172.28.2.228,Online,11.83h,Recording,10-02-26 17:07,23acb750d2934de9bbfff397b2b83b03
+Sindh Assem Building Gate ANPR-1,root/Sindh Assembly building gate,172.31.3.134,Online,4Day20.50h,Recording,10-02-26 17:07,3f47d6ddfa4a4a968284a92ded3dbc16
+Sindh Assem Building Gate ANPR-2,root/Sindh Assembly building gate,172.31.3.135,Online,4Day20.50h,Recording,10-02-26 17:07,370fc97384874a27b5c141bf6bbf77a2
+Site Data Corner Location 2 FR-1,root/Site Data Corner Location 2,172.31.4.84,Online,4Day20.50h,Recording,10-02-26 17:07,861a9af30cf348c3aa0d7580a81840e9
+Site Data Corner Location 2 FR-2,root/Site Data Corner Location 2,172.31.4.85,Online,4Day20.50h,Recording,10-02-26 17:07,73d9001ac0e44086bde504586a83ee2a
+Site Data Corner Location 2 FR-3,root/Site Data Corner Location 2,172.31.4.93,Online,3Day16.69h,Unrecorded,10-02-26 17:07,19f7047424904a739b980af9a76497d8
+Site Dt Corner Location 2 ANPR-1,root/Site Data Corner Location 2,172.31.4.86,Online,4Day20.50h,Recording,10-02-26 17:07,d7100e8585094c469f5aab3ecf8b682d
+Site Dt Corner Location 2 ANPR-2,root/Site Data Corner Location 2,172.31.4.87,Online,4Day20.50h,Recording,10-02-26 17:07,ef13979de5aa46cdb96106148967a3ff
+Site Dua Chowrangi ANPR-1,root/Site Dua Chowrangi,172.22.1.229,Online,11Day4.17h,Undetected,10-02-26 17:07,a9eb38704ad24f649cf0e0519c4b5cb7
+Site Dua Chowrangi FR-1,root/Site Dua Chowrangi,172.22.1.236,Online,11Day4.17h,Recording,10-02-26 17:07,9eea4898f8d84da794edecb2f0fcbdfb
+Site Dua Chowrangi FR-2,root/Site Dua Chowrangi,172.22.1.237,Online,11Day4.17h,Recording,10-02-26 17:07,b60b77939dcb4f28a3373a2bafb97d55
+Sobraaj Hospital Rd ANPR-1,root/Sobraaj Hospital Rd,172.31.3.84,Online,13Day23.42h,Recording,10-02-26 17:07,9090c0b0895642fbbf50458daac51252
+Sobraaj Hospital Rd FR1,root/Sobraaj Hospital Rd,172.31.3.93,Online,13Day23.41h,Recording,10-02-26 17:07,8fb7c93fcee247c3886b1ec7ce37e733
+Sobraaj Hospital Rd FR2,root/Sobraaj Hospital Rd,172.31.3.94,Online,13Day23.41h,Recording,10-02-26 17:07,34997464855e4a8fa9e828bc5e0f15c3
+South City hospital FR-1,root/South City hospital,172.22.2.44,Online,11Day4.17h,Recording,10-02-26 17:07,30e9b1c84f2549f2936ae50a10e4b63e
+South City hospital FR-2,root/South City hospital,172.22.2.45,Online,11Day4.17h,Recording,10-02-26 17:07,5c60c728995347adb11a23cdf52b6e67
+South city hosp ANPR-1,root/South City hospital,172.22.2.37,Online,11Day4.17h,Recording,10-02-26 17:07,3711d70cab0344ccb668e47935582b3a
+South city hosp ANPR-2,root/South City hospital,172.22.2.38,Online,11Day4.17h,Recording,10-02-26 17:07,abd8a84796e64faa9e51cb2533d6c0db
+Sports Complex towards civic center ANPR-1,root/Sports Complex towards civic center,172.19.1.22,Online,2Day2.27h,Recording,10-02-26 17:07,817f63eecf3847c2a227a4d898c04d3c
+Sports Complex towards civic center ANPR-2,root/Sports Complex towards civic center,172.19.1.23,Online,2Day2.27h,Recording,10-02-26 17:07,6c1b51180b21498b9fa2d328b6d471e3
+Sports Complex towards civic center FR-1,root/Sports Complex towards civic center,172.19.1.20,Online,2Day2.27h,Recording,10-02-26 17:07,02e668cb602a46d3820fe2e398f823d7
+Sports Complex towards civic center FR-2,root/Sports Complex towards civic center,172.19.1.21,Online,2Day2.27h,Recording,10-02-26 17:07,b0bff022a54645b1b244a04156f6295d
+Sports Complex towards civic center FR-3,root/Sports Complex towards civic center,172.19.1.28,Online,2Day2.27h,Recording,10-02-26 17:07,45ee9521252541fcb111f54f4fc31641
+Sports Complex towards civic center FR-4,root/Sports Complex towards civic center,172.19.1.29,Online,2Day2.27h,Recording,10-02-26 17:07,d8463686343c4ef285209a3ddf17d240
+St. Michael School Blk-7 FR1,root/St. Michael School Blk-7,172.24.3.7,Online,15.37h,Recording,10-02-26 17:07,c1a6bb35b3494e9fba460b7f6b36e972
+St. Michael School Blk-7 FR2,root/St. Michael School Blk-7,172.24.3.8,Online,15.37h,Recording,10-02-26 17:07,50164a616cef48329d12e3d3d8506f80
+Star Gate Traffic Signal Shahra,root/Star gate trafic signal Location A,172.26.1.44,Online,2Day2.27h,Recording,10-02-26 17:07,8a0bb3b1510947e4a61d8e41e039f64c
+Star Gate Traffic Signal Shahra,root/Star gate trafic signal Location A,172.26.1.45,Online,2Day2.27h,Recording,10-02-26 17:07,af18bcc55d884e39ac493da49578a059
+Star Gate Traffic Signal Shahrah,root/Star Gate location B,172.26.1.60,Online,2Day2.27h,Recording,10-02-26 17:07,2eaf4e7bcabb4c229d373b8ded0458cf
+Start Lily Bridge ANPR-1,root/Start Lily Bridge,172.24.4.116,Online,15.37h,Recording,10-02-26 17:07,611f32e477144a78b52ded2ccccda1db
+Start Over Head Bridge Szabist University Clifton FR-1,root/Start Over Head Bridge Szabist University Clifton,172.24.4.76,Online,15.37h,Undetected,10-02-26 17:07,025e1dfc7fe2488f9ecd5fcc26f9543b
+Start of PSO house towards Ferer,root/Start of PSO house towards Ferer PS,172.21.2.151,Online,39Day0.93h,Recording,10-02-26 17:07,ba8c4e37315c41c2a2466554aefbba38
+Start of PSO house towards Ferer PS ANPR-1,root/Start of PSO house towards Ferer PS,172.21.2.148,Online,39Day0.93h,Recording,10-02-26 17:07,bc83395971f6401097ec8ea119098a2b
+Start of PSO house towards Ferer PS ANPR-2,root/Start of PSO house towards Ferer PS,172.21.2.149,Online,21Day10.90h,Recording,10-02-26 17:07,fdc05291cbf7451fbc9c9b0509dfdf86
+Stock Exchange ANPR 2,root/Stock Exchange,172.31.1.87,Online,14Day0.42h,Recording,10-02-26 17:07,8c34f7a94fba4ff791cb048a9cd22433
+Stock Exchange ANPR 3,root/Stock Exchange,172.31.1.86,Online,14Day0.42h,Recording,10-02-26 17:07,ab15939014a847729077d9f373d48562
+Stock Exchange FR 1,root/Stock Exchange,172.31.1.85,Online,14Day0.42h,Recording,10-02-26 17:07,a218fb582be449b18e1291c31f22a946
+Stock Exchange FR 2,root/Stock Exchange,172.31.1.84,Online,14Day0.42h,Recording,10-02-26 17:07,43d0917c38e94d2cb56ed3979e228b98
+Street-28 E-Street Phase-V Ext.,root/Street-28 E-Street Phase-V Ext.,172.22.1.76,Online,11Day4.17h,Recording,10-02-26 17:07,76a62170ffb24fa2a63d6690b1f3fbbd
+Street-28 E-Street Phase-V Ext.,root/Street-28 E-Street Phase-V Ext.,172.22.1.77,Online,11Day4.17h,Recording,10-02-26 17:07,85c2803039ef437ab9172210df3a9e51
+Street-31 E-Street Phase-V Ext.,root/Street-31 E-Street Phase-V Ext.,172.22.1.92,Online,8.29h,Recording,10-02-26 17:07,7175ddf3cc8540a3b0c44d756da731e9
+Street-33 E-Street Phase-V Ext. ANPR-01,root/Street-33 E-Street Phase-V Ext.,172.22.1.118,Online,11Day4.17h,Recording,10-02-26 17:07,15d4834978224ef2a66029337dfa3840
+Street-33 E-Street Phase-V Ext. FR-1,root/Street-33 E-Street Phase-V Ext.,172.22.1.124,Online,11Day4.17h,Recording,10-02-26 17:07,e042795139a740d1a22287ff4898a7f8
+Street-33 E-Street Phase-V Ext. FR-2,root/Street-33 E-Street Phase-V Ext.,172.22.1.125,Online,11Day4.17h,Recording,10-02-26 17:07,4345e76f564d46f597d24dcd4e12d658
+Sultanabad FR-1,root/Sultanabad,172.31.1.220,Online,14Day0.42h,Recording,10-02-26 17:07,bd4aa13dcf0a4fc595c456498bb4fe28
+Sultanabad FR-2,root/Sultanabad,172.31.1.221,Online,14Day0.42h,Recording,10-02-26 17:07,32120b45bde94bec9a0a4554673a8721
+Supreme Court Registry ANPR-1,root/Supreme Court Registry,172.31.3.180,Online,0.18h,Recording,10-02-26 17:08,57f6a9121387447295ce8347d09b606c
+Supreme Court Registry ANPR-2,root/Supreme Court Registry,172.31.3.181,Online,0.71h,Recording,10-02-26 17:07,aef475a692b44a1cb8b9ec6c69739dab
+Supreme Court Registry FR-2,root/Supreme Court Registry,172.31.3.189,Online,0.20h,Recording,10-02-26 17:07,2d26f94964e74b5aac01c721c07da2aa
+TELECOM FOUNDATION,root/Telecom Foundation,172.26.1.109,Online,2Day2.27h,Recording,10-02-26 17:07,463ae5a13916482b8c5a1dc4532b17ef
+TELECOM FOUNDATION,root/Telecom Foundation,172.26.1.108,Online,2Day2.27h,Recording,10-02-26 17:07,adbd365b2e9845b4981bb88dcb197558
+TELECOM FOUNDATION ANPR 3,root/Telecom Foundation,172.26.1.101,Online,2Day2.27h,Unrecorded,10-02-26 17:07,4ee29de5b8404f968f5a39fa0e0a9864
+TPS Cut ANPR 1,root/TPS cut,172.20.1.100,Online,2Day2.27h,Recording,10-02-26 17:07,2ecf150d819445f0af00e94ab16281dc
+TPS Cut ANPR 2,root/TPS cut,172.20.1.101,Online,2Day2.27h,Recording,10-02-26 17:07,befc936ef4374b54bcd5fbac3c4768a9
+TPS Cut FR1,root/TPS cut,172.20.1.108,Online,2Day2.27h,Recording,10-02-26 17:07,5cc7f8d9bb3d4d2e8b1d17735b7819f5
+TPS Cut FR2,root/TPS cut,172.20.1.109,Online,2Day2.27h,Recording,10-02-26 17:07,87e1fc5e76084fcea65252099f4efdc7
+Techno city plaza chowk ANPR-1,root/Techno city plaza chowk nearst locati,172.31.1.21,Online,14Day0.42h,Recording,10-02-26 17:07,ca9b717602f04abc84a05ecd0bb95759
+Techno city plaza chowk ANPR-2,root/Techno city plaza chowk nearst locati,172.31.1.22,Online,14Day0.42h,Recording,10-02-26 17:07,48e19f0b918745b8a9bf4269bfa7f44b
+Techno city plaza chowk FR-1,root/Techno city plaza chowk nearst locati,172.31.1.24,Online,14Day0.42h,Recording,10-02-26 17:07,35cf44d6af18467e965ba5bf1f7c1a26
+Techno city plaza chowk FR-2,root/Techno city plaza chowk nearst locati,172.31.1.25,Online,14Day0.42h,Recording,10-02-26 17:07,76345f83a68c453f9ce0fa7f398b750b
+Techno city plaza chowk FR-3,root/Techno city plaza chowk nearst locati,172.31.1.20,Online,14Day0.43h,Undetected,10-02-26 17:07,22b38f06e6944708b3e1417122102d2c
+Teen Talwar Gulf Market FR 1,root/Teen Talwar Gulf Market,172.24.1.70,Online,24Day10.82h,Recording,10-02-26 17:07,3462251f1d7e49bf9d54bf62379da062
+Teen Talwar Gulf Market FR 2,root/Teen Talwar Gulf Market,172.24.1.71,Online,24Day10.82h,Recording,10-02-26 17:07,96e3b63f49934d068e3749c5e88a38de
+Teen Talwar Round About ANPR-1,root/Teen Talwar Round About,172.24.4.180,Online,15.37h,Undetected,10-02-26 17:07,92a22cbe14e44d20af361294457b8afc
+Teen Talwar Round About ANPR-2,root/Teen Talwar Round About,172.24.4.181,Online,15.37h,Undetected,10-02-26 17:07,b33d73ed73c24a9ebee2a39cd932dde0
+Teen Talwar Round About FR-1,root/Teen Talwar Round About,172.24.4.188,Online,15.37h,Recording,10-02-26 17:07,82c7b6e796c94b2482a7d861a9f29bee
+Teen Talwar Round About FR-2,root/Teen Talwar Round About,172.24.4.189,Online,15.37h,Recording,10-02-26 17:07,d28094c03a22442098baf989bb48987c
+Textile Plaza Corner I I Chundri,root/Terminal 1,172.31.1.89/10.0.111.12,Online,0.20h,Recording,10-02-26 17:07,df21fa87fb4e4d919603ac2330739c33
+Textile Plaza Corner II Chundrigar Road FR1,root/Textile Plaza Corner II Chundrigar Road,172.31.1.68,Online,13Day23.41h,Recording,10-02-26 17:07,74b8811c1b754bafa2b3e4294ee53596
+Textile Plaza Corner II Chundrigar Road FR2,root/Textile Plaza Corner II Chundrigar Road,172.31.1.72,Online,13Day23.91h,Recording,10-02-26 17:07,d18826b3cd764f9baeb4627d36f26fa8
+Textile Plaza Corner IIC (AR1),root/Textile Plaza Corner II Chundrigar Road,172.31.1.69,Online,13Day23.91h,Recording,10-02-26 17:07,3be69b6841414ca48d1ab82494774233
+Textile Plaza Corner IIC (AR2),root/Textile Plaza Corner II Chundrigar Road,172.31.1.70,Online,13Day23.41h,Recording,10-02-26 17:07,2d88df8bb1e040f9bad348792c70ad97
+Tipu Sultan Flyover ANPR 1,root/Opposite Ghalib ,172.28.3.4,Online,11.83h,Recording,10-02-26 17:07,586c84dd57b24e249be138b12c3e1135
+Tipu Sultan Flyover ANPR 2,root/Opposite Ghalib ,172.28.3.5,Online,11.83h,Recording,10-02-26 17:07,7161d4fc55094e6a97916d06f2feceea
+Toward SM Law Collage ANPR-1,root/Toward SM Law Collage,172.31.3.36,Online,4Day1.79h,Undetected,10-02-26 17:07,a3ed1ebaf4f4487db11efa0543fcfa93
+Toward SM Law Collage ANPR-2,root/Toward SM Law Collage,172.31.3.37,Online,3Day14.67h,Undetected,10-02-26 17:07,5db44da764cf4cc98ce81e7c71b7d249
+Toward SM Law Collage FR1,root/Toward SM Law Collage,172.31.3.41,Online,14.85h,Recording,10-02-26 17:07,c4c0853ace64446f82b306c980c442c5
+Toward SM Law Collage FR2,root/Toward SM Law Collage,172.31.3.38,Online,3Day23.25h,Recording,10-02-26 17:07,1e96b6f6f2b94be195e3a4cf6954246a
+Towards K electric office II Chundrigarh Rd ANPR-1,root/Towards K electric office II Chundrigarh Rd,172.31.3.214,Online,1.72h,Recording,10-02-26 17:07,a0ce0cb5a923447ebc1b4e7c3fab9094
+Towards K electric office II Chundrigarh Rd ANPR-2,root/Towards K electric office II Chundrigarh Rd,172.31.3.213,Online,0.70h,Recording,10-02-26 17:07,b7bb9e115cf94166aa130344cc91e307
+Towards K electric office II Chundrigarh Rd FR2,root/Towards K electric office II Chundrigarh Rd,172.31.3.215,Online,7.78h,Recording,10-02-26 17:07,c869ed6e35194c8a8798c6e2f0626675
+Towards YMC FR1,root/Towards YMC,172.21.1.215,Online,16Day4.50h,Recording,10-02-26 17:07,414f79e4eb834ef392074acd6322bd06
+Towards clifton ANPR-1,root/Towards clifton,172.21.1.52,Online,13Day15.83h,Recording,10-02-26 17:07,d440de7008c8489f9ef5db5d1a40a845
+Towards clifton FR1,root/Towards clifton,172.21.1.60,Online,13Day15.83h,Recording,10-02-26 17:07,ea1a539352764daba49e71cc698cc981
+Towards rangers headquarters ANPR-1,root/Towards rangers headquarters,172.31.1.246,Online,14Day0.43h,Recording,10-02-26 17:07,bff93f2e88684388bcb3b895e0f84977
+Towards rangers headquarters ANPR-2,root/Towards rangers headquarters,172.31.1.247,Online,14Day0.43h,Recording,10-02-26 17:07,df9fc1163b9f4763ab09ded6ec1fd947
+Traffic Chowki Two Swords FR-1,root/Traffic Chowki Two Swords,172.24.1.172,Online,15.37h,Recording,10-02-26 17:07,05fedb48e672415daea865cbc5bc2227
+Traffic Chowki Two Swords FR-2,root/Traffic Chowki Two Swords,172.24.1.173,Online,15.86h,Recording,10-02-26 17:07,312521112e9e4f56b0c4ebfd475964c5
+Turning from Civic center towards milinium ANPR 1,root/Turning from Civic center towards milinium,172.19.1.85,Online,2Day2.27h,Recording,10-02-26 17:07,98898611a97149839740851de97bdacb
+Turning from Civic center towards milinium ANPR 2,root/Turning from Civic center towards milinium,172.19.1.86,Online,2Day2.27h,Recording,10-02-26 17:07,b8874f665cb14dd199645108901ed8c5
+Turning from Civic center towards milinium FR1,root/Turning from Civic center towards milinium,172.19.1.84,Online,2Day2.27h,Recording,10-02-26 17:07,d09ce5de800445ec8cf7c17738e61747
+Two Talwar ANPR-1,root/TWO TALWAR,172.24.1.184,Online,20Day3.78h,Recording,10-02-26 17:07,2e8a755a24a84c759b8ed27bbcf78523
+Two Talwar FR1,root/TWO TALWAR,172.24.1.180,Online,20Day3.78h,Recording,10-02-26 17:07,56c97f905a3b479a95e3d8129261c587
+UNI TOWER ANPR-02,root/Uni Tower,172.31.1.38,Online,6Day14.97h,Recording,10-02-26 17:07,b2257909cc8f471e81c5dc46df91ea85
+USA EMBASSY FR 1,root/USA EMBASSY,172.21.1.29,Online,39Day0.93h,Undetected,10-02-26 17:07,b9a992bb258f42429ce9aed62e69cbc0
+USA EMBASSY FR 2,root/USA EMBASSY,172.21.1.28,Online,39Day0.93h,Undetected,10-02-26 17:07,fb370595512a40248212f1b42cd269d5
+USA Residence Fatima Jinnah road FR1,root/USA Residence Fatima Jinnah road,172.21.1.45,Online,39Day0.93h,Undetected,10-02-26 17:07,33950b7bad8340c0a11cd307854084be
+USA Rsdnce Ftma Rd ANPR-1,root/USA Residence Fatima Jinnah road,172.21.1.36,Online,39Day0.93h,Recording,10-02-26 17:07,98c8a7949e68411caae0f8d88f340734
+USA Rsdnce Ftma Rd ANPR-2,root/USA Residence Fatima Jinnah road,172.21.1.37,Online,39Day0.93h,Recording,10-02-26 17:07,c924a282831849b895fabc5f03d27b3a
+Under Lily Bridge FR-1,root/Under Lily Bridge,172.21.1.92,Online,16Day23.71h,Recording,10-02-26 17:07,66ee7313d5c2457488671b4f8677b88c
+Under over Head Bridge FR1,root/Under Overhead Bridge,172.21.2.197,Online,15.87h,Recording,10-02-26 17:07,d13a9b0be2fc4ac296be30222addfee0
+Uni Tower ANPR 01,root/Uni Tower,172.31.1.37,Online,6Day14.97h,Recording,10-02-26 17:07,fe18c66ab5b54513989ca784bffcff3b
+Uni Tower FR1,root/Uni Tower,172.31.1.40,Online,6Day14.97h,Recording,10-02-26 17:07,da47c0717f584bf3a2af3e508a0b8f03
+Uni Tower FR2,root/Uni Tower,172.31.1.36,Online,6Day14.97h,Unrecorded,10-02-26 17:07,4509600b2714455e9304715ba375cfce
+Uzma Market near schon circle FR,root/Uzma Market near schon circle,172.24.2.54,Online,23Day14.64h,Undetected,10-02-26 17:07,439ba6376c744e4fb4a77a39235fcd51
+Wireless Gate Near Railway Phatak Shamsi Society FR1,root/Wireless Gate Near Railway Phatak Shamsi Society Mor,172.25.1.23,Online,2Day2.27h,Undetected,10-02-26 17:07,b335425ad7eb4a4fbe831340adba2fa9
+Wireless Gate Near Railway Phatak Shamsi Society FR2,root/Wireless Gate Near Railway Phatak Shamsi Society Mor,172.25.1.24,Online,2Day2.27h,Undetected,10-02-26 17:07,ffe118bd455744b38050ed221e9f5271
+Zainab Market ANPR-1,root/Zainab Market,172.17.1.36,Online,13Day23.42h,Recording,10-02-26 17:07,298617c5381944868818c15b6a5e1f85
+Zainab Market ANPR-2,root/Zainab Market,172.17.1.37,Online,13Day23.42h,Recording,10-02-26 17:07,098bf00b8521485ab5fb2571f15bae2c
+Zainab Market FR 1,root/Zainab Market,172.17.1.44,Online,12Day17.08h,Recording,10-02-26 17:07,66540d9abee241468a39c3c130d0b722
+Zainab Market FR 2,root/Zainab Market,172.17.1.45,Online,13Day23.41h,Recording,10-02-26 17:07,e37360bc75c74a55b953a02d6e27e74d
+Zamzama Lane-10 Back side,root/Zamzama Lane 10 Back Side,172.24.2.141,Online,38Day5.90h,Recording,10-02-26 17:07,b31c4acd714e4139ab79d63ef3668017
+Zamzama Lane-10 Back side,root/Zamzama Lane 10 Back Side,172.24.2.140,Online,38Day5.90h,Recording,10-02-26 17:07,fdd8824bf70a4c97b03f555c9fba9afe
+Ziauddin Hospital Clifton FR1,root/Ziauddin Hospital Clifton,172.22.3.20,Online,11Day4.17h,Recording,10-02-26 17:07,94d3b01d61284a2493a64166feb96c21
+Ziauddin Hospital chowrangi ANPR-1,root/Ziauddin Hospital chowrangi,172.22.3.36,Online,9Day8.69h,Recording,10-02-26 17:07,d22efa7761254a8488c1225bedaf8f76
+Ziauddin Hospital chowrangi ANPR-2,root/Ziauddin Hospital chowrangi,172.22.3.37,Online,9Day8.69h,Recording,10-02-26 17:07,8f68b44ca8d64512a2addca884865e9b
+Ziauddin Hospital chowrangi FR-1,root/Ziauddin Hospital chowrangi,172.22.3.44,Online,9Day8.68h,Unrecorded,10-02-26 17:07,4309dde4af444c71a5e97a9d581f3753
+bagh e jinnah corner,root/Bagh e jinnah corner,172.22.2.61,Online,11Day4.17h,Recording,10-02-26 17:07,500b67a649e94c74b66b372fbd208f38
+bagh e jinnah corner,root/Bagh e jinnah corner,172.22.2.60,Online,11Day4.17h,Recording,10-02-26 17:07,a4f3ca1587dc4c5294f1fc9d556cfe93
+oppsite Millenium Mall FR-1,root/Opposite Millenium Mall,172.29.1.60,Online,2Day2.27h,Recording,10-02-26 17:07,2f3da487108d4ff89afd71ebc3a3f7a8
+oppsite Millenium Mall FR-2,root/Opposite Millenium Mall,172.29.1.55,Online,2Day2.27h,Unrecorded,10-02-26 17:07,edd0d38ea9d84b43be094e611efcbceb
+sabaz mosque FR1,root/sabaz mosque,172.31.3.125,Online,0.20h,Recording,10-02-26 17:08,929c288df1be4996b26ba9591af7051a

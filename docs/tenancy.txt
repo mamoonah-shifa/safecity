@@ -1,0 +1,14 @@
+php artisan tinker
+>>> $tenant1 = App\Models\Tenant::create(['id' => 'zoo']);
+>>> $tenant1->domains()->create(['domain' => 'zoo.localhost']);
+>>>
+>>> $tenant2 = App\Models\Tenant::create(['id' => 'bar']);
+>>> $tenant2->domains()->create(['domain' => 'bar.localhost']);
+
+App\Models\Tenant::all()->runForEach(function () {
+    App\Models\User::factory()->create();
+});
+
+
+
+http://default.alpha.localhost/muliti_tenant/public/api/tenant/user/list

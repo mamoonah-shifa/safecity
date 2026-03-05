@@ -1,0 +1,25 @@
+Todo:
+. replace *NgIf and *NgFor with @IF and @For
+. Refactor Event parser to support multiple vendors e.g HIK, Dahua
+. Dashboard redesign
+. Vehicle traveling history by date. 
+. Excise and AVLC middleware move to Nodejs
+
+
+Backlog
+. Improve DB sturcture for reporting purpose.
+. Excise and AVLC DB Caching Server
+. Dashboard development
+. Reporting Structure logs required to be improved to evaluate per operator/user performance.
+. Import camera and locations from VMS (Hik, Dauha)
+. Object Loitering alerts, Incident reporting alert, missing person dataset generation in CAD dashboard.
+
+
+
+. Handle the logic for user roles management.
+. dashboard auto load reset to all violation issue.
+. update the functionality for admin based counts related to assigned location ids to the admin user.
+. Auto sync user logout user through notify socket (Refreshing for auto logout logic)
+. Live camera feed URL integration through SDK provided by HIKVISION Team.
+. live PO location. latitude and longitude update while sign in event and by matching the condition reagrding within the radius.
+. There should be the component to add vehicles and FR in CAD arming system. so that the count should be created for CAD arming.

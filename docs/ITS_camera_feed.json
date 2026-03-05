@@ -1,0 +1,130 @@
+{
+  "portNo": "8000",
+  "ipAddress": "172.28.1.53",
+  "vehicleRcogResult": [
+    {
+      "target": [
+        {
+          "rect": {
+            "height": 0.15,
+            "width": 0.115,
+            "x": 0.46,
+            "y": 0.287
+          },
+          "vehicle": {
+            "country": {
+              "value": 227
+            },
+            "dangmark": {
+              "value": "no"
+            },
+            "envprosign": {
+              "value": "unknown"
+            },
+            "isMainVehicle": "true",
+            "pendant": {
+              "value": "unknown"
+            },
+            "pilotSafebelt": {
+              "value": "unknown"
+            },
+            "pilotSunvisor": {
+              "value": "unknown"
+            },
+            "plateArea": {
+              "value": 0
+            },
+            "plateColor": {
+              "value": "other"
+            },
+            "plateNo": {
+              "confidence": 96.0,
+              "value": "CY3313"
+            },
+            "plateRect": {
+              "height": 0.014,
+              "width": 0.021,
+              "x": 0.5,
+              "y": 0.39
+            },
+            "plateType": {
+              "value": "unknown"
+            },
+            "uphone": {
+              "value": "unknown"
+            },
+            "vehicleColor": {
+              "value": "gray"
+            },
+            "vehicleHead": {
+              "value": "forward"
+            },
+            "vehicleLogo": {
+              "value": "1857"
+            },
+            "vehicleModel": {
+              "value": "0"
+            },
+            "vehicleSubLogo": {
+              "value": "0"
+            },
+            "vehicleType": {
+              "value": "SUVMPV"
+            },
+            "vicePilotSafebelt": {
+              "value": "unknown"
+            },
+            "vicePilotSunvisor": {
+              "value": "unknown"
+            }
+          },
+          "vehicleInfo": {
+            "color": "gray",
+            "colorDepth": "2",
+            "index": 4623,
+            "length": 0,
+            "tollRoadVehicleSeries": 1,
+            "tollRoadVehicleType": 1,
+            "vehicleLogoRecog": 1857
+          }
+        }
+      ],
+      "targetAttrs": {
+        "areaCode": "6db5711d3f6c4cf6a0567f19926504bf",
+        "cameraAddress": "Additional Regen Plaza AR2",
+        "cameraIndexCode": "538c829efc294daa92df27029fb2ea9b",
+        "cameraName": "Additional Regen Plaza AR2",
+        "cameraType": "CZ",
+        "cascade": "0",
+        "crossingExternalCode": "3a1cdb7dcee64ffaa0f3042e75b4e4d9",
+        "crossingId": 170,
+        "crossingIndexCode": "423504a69c444f368bab22b71aa30c27",
+        "crossingName": "Additional Regen Plaza",
+        "dataAnalysis": 0,
+        "deviceIndexCode": "4af41be87f2c46e4a071e28ab249e7b2",
+        "deviceLatitude": "",
+        "deviceLongitude": "",
+        "deviceName": "Additional Regent Plaza ANP-2",
+        "deviceType": "103002",
+        "directionIndex": "unknown",
+        "imageServerCode": "",
+        "laneNo": 1,
+        "passID": "AE641EE5-7BBA-784C-B728-7374434FC12A",
+        "passTime": "2025-09-27T14:42:25.721+05:00",
+        "picServerIndexCode": "7233e9c7-a308-4531-87a5-63d3ae614278",
+        "platePicUrl": "http://10.0.3.65:6120/pic?FE04E0A10EB0300616A7*hcs6bbc0dcd763c40ce82025/234/19694;1758966002459583106550?pic*533051957*3699*1476*FE04E0A10EB0300616A7-2*1758966146",
+        "recognitionSign": 1,
+        "regionIndexCode": "6db5711d3f6c4cf6a0567f19926504bf",
+        "uuid": "2025092714422636100tMhGYXcNnHfAIatqNOgEO9uNVWHb7wSuBGQehqudtIIv",
+        "vehicleBackgroundImageResolution": null,
+        "vehicleColorDepth": "2",
+        "vehicleLen": 0,
+        "vehicleSpeed": 0
+      },
+      "targetPicUrl": "http://10.0.3.65:6120/pic?FE04E0A10EB0300616A7*hcs6bbc0dcd763c40ce82025/234/19694;1758966002459583106550?pic*533703538*1002176*1478*FE04E0A10EB0300616A7-2*1758966146",
+      "taskID": "1",
+      "vehiclePositionControl": 0
+    }
+  ],
+  "exciseInfo": "Exception: response body is null,error info:Read timed out"
+}

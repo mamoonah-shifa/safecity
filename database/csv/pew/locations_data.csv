@@ -1,0 +1,507 @@
+camera_name,camera_reference_id,location_name,latitude,longitude,area_name,district_name,city_name,state_name,state_abbreviation,country_name,country_code_alpha2,country_code_num
+1001-Pishtakhara Chowk A-GS1,1001-Pishtakhara Chowk A-GS1,Pishtakhara Chowk A,33.961725,71.505531,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1001-Pishtakhara Chowk A-PTZ,1001-Pishtakhara Chowk A-PTZ,Pishtakhara Chowk A,33.961725,71.505531,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1001-Pishtakhara Chowk A-FR1,1001-Pishtakhara Chowk A-FR1,Pishtakhara Chowk A,33.961725,71.505531,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1001-Pishtakhara Chowk A-ANPR,1001-Pishtakhara Chowk A-ANPR,Pishtakhara Chowk A,33.961725,71.505531,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1002-Pishtakhara Chowk B-GS1,1002-Pishtakhara Chowk B-GS1,Pishtakhara Chowk B,33.961386,71.505425,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1002-Pishtakhara Chowk B-FR1,1002-Pishtakhara Chowk B-FR1,Pishtakhara Chowk B,33.961386,71.505425,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1002-Pishtakhara Chowk B-ANPR,1002-Pishtakhara Chowk B-ANPR,Pishtakhara Chowk B,33.961386,71.505425,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1003-Bara Qadeem Chowk-GS1,1003-Bara Qadeem Chowk-GS1,Bara Qadeem Chowk,33.923783,71.475303,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1003-Bara Qadeem Chowk-GS2,1003-Bara Qadeem Chowk-GS2,Bara Qadeem Chowk,33.923783,71.475303,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1003-Bara Qadeem Chowk-PTZ,1003-Bara Qadeem Chowk-PTZ,Bara Qadeem Chowk,33.923783,71.475303,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1003-Bara Qadeem Chowk-ANPR1,1003-Bara Qadeem Chowk-ANPR1,Bara Qadeem Chowk,33.923783,71.475303,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1003-Bara Qadeem Chowk-ANPR2,1003-Bara Qadeem Chowk-ANPR2,Bara Qadeem Chowk,33.923783,71.475303,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1004-Hayatabad Toll Plaza A-GS1,1004-Hayatabad Toll Plaza A-GS1,Hayatabad Toll Plaza A,33.973711,71.458667,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1004-Hayatabad Toll Plaza A-GS2,1004-Hayatabad Toll Plaza A-GS2,Hayatabad Toll Plaza A,33.973711,71.458667,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1004-Hayatabad Toll Plaza A-GS3,1004-Hayatabad Toll Plaza A-GS3,Hayatabad Toll Plaza A,33.973711,71.458667,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1004-Hayatabad Toll Plaza A-GS4,1004-Hayatabad Toll Plaza A-GS4,Hayatabad Toll Plaza A,33.973711,71.458667,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1004-Hayatabad Toll Plaza A-PTZ,1004-Hayatabad Toll Plaza A-PTZ,Hayatabad Toll Plaza A,33.973711,71.458667,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1004-Hayatabad Toll Plaza A-ANPR1,1004-Hayatabad Toll Plaza A-ANPR1,Hayatabad Toll Plaza A,33.973711,71.458667,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1004-Hayatabad Toll Plaza A-ANPR2,1004-Hayatabad Toll Plaza A-ANPR2,Hayatabad Toll Plaza A,33.973711,71.458667,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1005-Hayatabad Toll Plaza B-GS1,1005-Hayatabad Toll Plaza B-GS1,Hayatabad Toll Plaza B,33.973714,71.458631,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1005-Hayatabad Toll Plaza B-GS2,1005-Hayatabad Toll Plaza B-GS2,Hayatabad Toll Plaza B,33.973714,71.458631,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1005-Hayatabad Toll Plaza B-GS3,1005-Hayatabad Toll Plaza B-GS3,Hayatabad Toll Plaza B,33.973714,71.458631,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1005-Hayatabad Toll Plaza B-GS4,1005-Hayatabad Toll Plaza B-GS4,Hayatabad Toll Plaza B,33.973714,71.458631,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1005-Hayatabad Toll Plaza B-ANPR1,1005-Hayatabad Toll Plaza B-ANPR1,Hayatabad Toll Plaza B,33.973714,71.458631,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1005-Hayatabad Toll Plaza B-ANPR2,1005-Hayatabad Toll Plaza B-ANPR2,Hayatabad Toll Plaza B,33.973714,71.458631,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1006-Jamrod Road-GS1,1006-Jamrod Road-GS1,Jamrod Road,33.998361,71.421461,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1006-Jamrod Road-GS2,1006-Jamrod Road-GS2,Jamrod Road,33.998361,71.421461,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1006-Jamrod Road-PTZ,1006-Jamrod Road-PTZ,Jamrod Road,33.998361,71.421461,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1006-Jamrod Road-ANPR1,1006-Jamrod Road-ANPR1,Jamrod Road,33.998361,71.421461,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1007-Khyber Double Road A-GS1,1007-Khyber Double Road A-GS1,Khyber Double Road A,33.959272,71.447135,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1007-Khyber Double Road A-GS2,1007-Khyber Double Road A-GS2,Khyber Double Road A,33.959272,71.447135,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1007-Khyber Double Road A-PTZ,1007-Khyber Double Road A-PTZ,Khyber Double Road A,33.959272,71.447135,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1007-Khyber Double Road A-ANPR,1007-Khyber Double Road A-ANPR,Khyber Double Road A,33.959272,71.447135,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1008-Khyber Double Road B-GS1,1008-Khyber Double Road B-GS1,Khyber Double Road B,33.959272,71.447135,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1008-Khyber Double Road B-GS2,1008-Khyber Double Road B-GS2,Khyber Double Road B,33.959272,71.447135,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1008-Khyber Double Road B-ANPR,1008-Khyber Double Road B-ANPR,Khyber Double Road B,33.959272,71.447135,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1009-Nasir Bagh A-GS1,1009-Nasir Bagh A-GS1,Nasir Bagh A,34.033444,71.439993,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1009-Nasir Bagh A-GS2,1009-Nasir Bagh A-GS2,Nasir Bagh A,34.033444,71.439993,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1009-Nasir Bagh A-PTZ,1009-Nasir Bagh A-PTZ,Nasir Bagh A,34.033444,71.439993,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1009-Nasir Bagh A-ANPR1,1009-Nasir Bagh A-ANPR1,Nasir Bagh A,34.033444,71.439993,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1010-Nasir Bagh B-GS1,1010-Nasir Bagh B-GS1,Nasir Bagh B,34.033444,71.439993,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1010-Nasir Bagh B-GS2,1010-Nasir Bagh B-GS2,Nasir Bagh B,34.033444,71.439993,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1010-Nasir Bagh B-ANPR1,1010-Nasir Bagh B-ANPR1,Nasir Bagh B,34.033444,71.439993,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1011-RMI Road Chowk-GS1,1011-RMI Road Chowk-GS1,RMI Road Chowk,33.996669,71.435444,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1011-RMI Road Chowk-GS2,1011-RMI Road Chowk-GS2,RMI Road Chowk,33.996669,71.435444,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1011-RMI Road Chowk-PTZ,1011-RMI Road Chowk-PTZ,RMI Road Chowk,33.996669,71.435444,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1011-RMI Road Chowk-ANPR1,1011-RMI Road Chowk-ANPR1,RMI Road Chowk,33.996669,71.435444,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1011-RMI Road Chowk-ANPR2,1011-RMI Road Chowk-ANPR2,RMI Road Chowk,33.996669,71.435444,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1012-Phase 5 Turn E/E A-GS1,1012-Phase 5 Turn E/E A-GS1,Phase 5 Turn E/E A,33.996606,71.443972,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1012-Phase 5 Turn E/E A-GS2,1012-Phase 5 Turn E/E A-GS2,Phase 5 Turn E/E A,33.996606,71.443972,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1012-Phase 5 Turn E/E A-PTZ,1012-Phase 5 Turn E/E A-PTZ,Phase 5 Turn E/E A,33.996606,71.443972,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1012-Phase 5 Turn E-E A-ANPR,1012-Phase 5 Turn E-E A-ANPR,Phase 5 Turn E-E A,33.996606,71.443972,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1013-Phase 5 Turn E/E B-GS1,1013-Phase 5 Turn E/E B-GS1,Phase 5 Turn E/E B,33.996622,71.443483,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1013-Phase 5 Turn E/E B-GS2,1013-Phase 5 Turn E/E B-GS2,Phase 5 Turn E/E B,33.996622,71.443483,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1013-Phase 5 Turn EE B-ANPR,1013-Phase 5 Turn EE B-ANPR,Phase 5 Turn E-E B,33.996622,71.443483,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1014-Hayatabad Phase III Chowk A-GS1,1014-Hayatabad Phase III Chowk A-GS1,Hayatabad Phase III Chowk A,33.99315,71.457058,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1014-Hayatabad Phase III Chowk A-GS2,1014-Hayatabad Phase III Chowk A-GS2,Hayatabad Phase III Chowk A,33.99315,71.457058,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1014-Hayatabad Phase III Chowk A-PTZ,1014-Hayatabad Phase III Chowk A-PTZ,Hayatabad Phase III Chowk A,33.99315,71.457058,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1014-Hayatabad Phase III Chowk A-ANPR,1014-Hayatabad Phase III Chowk A-ANPR,Hayatabad Phase III Chowk A,33.99315,71.457058,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1015-Hayatabad Phase III Chowk B-GS1,1015-Hayatabad Phase III Chowk B-GS1,Hayatabad Phase III Chowk B,33.993008,71.457472,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1015-Hayatabad Phase III Chowk B-GS2,1015-Hayatabad Phase III Chowk B-GS2,Hayatabad Phase III Chowk B,33.993008,71.457472,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1015-Hayatabad Phase III Chowk B-ANPR,1015-Hayatabad Phase III Chowk B-ANPR,Hayatabad Phase III Chowk B,33.993008,71.457472,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1016-Masjid Anas Bin Maalik Chowk-GS1,1016-Masjid Anas Bin Maalik Chowk-GS1,Masjid Anas Bin Maalik Chowk,33.967836,71.413833,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1016-Masjid Anas Bin Maalik Chowk-GS2,1016-Masjid Anas Bin Maalik Chowk-GS2,Masjid Anas Bin Maalik Chowk,33.967836,71.413833,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1016-Masjid Anas Bin Maalik Chowk-GS3,1016-Masjid Anas Bin Maalik Chowk-GS3,Masjid Anas Bin Maalik Chowk,33.967836,71.413833,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1016-Masjid Anas Bin Maalik Chowk-GS4,1016-Masjid Anas Bin Maalik Chowk-GS4,Masjid Anas Bin Maalik Chowk,33.967836,71.413833,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1016-Masjid Anas Bin Maalik Chowk-PTZ,1016-Masjid Anas Bin Maalik Chowk-PTZ,Masjid Anas Bin Maalik Chowk,33.967836,71.413833,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1017-Karkhano Phatak Chowk-GS1,1017-Karkhano Phatak Chowk-GS1,Karkhano Phatak Chowk,33.997983,71.423172,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1017-Karkhano Phatak Chowk-GS2,1017-Karkhano Phatak Chowk-GS2,Karkhano Phatak Chowk,33.997983,71.423172,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1017-Karkhano Phatak Chowk-PTZ,1017-Karkhano Phatak Chowk-PTZ,Karkhano Phatak Chowk,33.997983,71.423172,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1018-PDA NAB Office Road-GS1,1018-PDA NAB Office Road-GS1,PDA NAB Office Road,33.987518,71.442833,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1018-PDA NAB Office Road-GS2,1018-PDA NAB Office Road-GS2,PDA NAB Office Road,33.987518,71.442833,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1019-Jahaz Chowk A-GS1,1019-Jahaz Chowk A-GS1,Jahaz Chowk A,33.977433,71.446244,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1019-Jahaz Chowk A-GS2,1019-Jahaz Chowk A-GS2,Jahaz Chowk A,33.977433,71.446244,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1019-Jahaz Chowk A-GS3,1019-Jahaz Chowk A-GS3,Jahaz Chowk A,33.977433,71.446244,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1019-Jahaz Chowk A-GS4,1019-Jahaz Chowk A-GS4,Jahaz Chowk A,33.977433,71.446244,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1019-Jahaz Chowk A-PTZ,1019-Jahaz Chowk A-PTZ,Jahaz Chowk A,33.977433,71.446244,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1020-PP Industrial State-GS1,1020-PP Industrial State-GS1,PP Industrial State,33.974997,71.431108,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1020-PP Industrial State-GS2,1020-PP Industrial State-GS2,PP Industrial State,33.974997,71.431108,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1020-PP Industrial State-GS3,1020-PP Industrial State-GS3,PP Industrial State,33.974997,71.431108,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1020-PP Industrial State-GS4,1020-PP Industrial State-GS4,PP Industrial State,33.974997,71.431108,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1020-PP Industrial State-PTZ,1020-PP Industrial State-PTZ,PP Industrial State,33.974997,71.431108,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1021-Shalman Park Chowk-GS1,1021-Shalman Park Chowk-GS1,Shalman Park Chowk,33.964267,71.432311,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1021-Shalman Park Chowk-GS2,1021-Shalman Park Chowk-GS2,Shalman Park Chowk,33.964267,71.432311,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1021-Shalman Park Chowk-GS3,1021-Shalman Park Chowk-GS3,Shalman Park Chowk,33.964267,71.432311,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1021-Shalman Park Chowk-GS4,1021-Shalman Park Chowk-GS4,Shalman Park Chowk,33.964267,71.432311,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1021-Shalman Park Chowk-PTZ,1021-Shalman Park Chowk-PTZ,Shalman Park Chowk,33.964267,71.432311,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1022-Mall of Hayatabad-GS1,1022-Mall of Hayatabad-GS1,Mall of Hayatabad,33.990486,71.460458,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1022-Mall of Hayatabad-GS2,1022-Mall of Hayatabad-GS2,Mall of Hayatabad,33.990486,71.460458,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1022-Mall of Hayatabad-GS3,1022-Mall of Hayatabad-GS3,Mall of Hayatabad,33.990486,71.460458,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1022-Mall of Hayatabad-GS4,1022-Mall of Hayatabad-GS4,Mall of Hayatabad,33.990486,71.460458,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1023-PS Tatara A-GS2,1023-PS Tatara A-GS2,PS Tatara A,33.982199,71.442504,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1023-PS Tatara A-GS1,1023-PS Tatara A-GS1,PS Tatara A,33.982199,71.442504,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1023-PS Tatara A-GS3,1023-PS Tatara A-GS3,PS Tatara A,33.982199,71.442504,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1023-PS Tatara A-GS4,1023-PS Tatara A-GS4,PS Tatara A,33.982199,71.442504,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1023-PS Tatara A-PTZ,1023-PS Tatara A-PTZ,PS Tatara A,33.982199,71.442504,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1024-Tirah House Chowk-GS1,1024-Tirah House Chowk-GS1,Tirah House Chowk,33.959986,71.443575,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1024-Tirah House Chowk-GS2,1024-Tirah House Chowk-GS2,Tirah House Chowk,33.959986,71.443575,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1024-Tirah House Chowk-GS3,1024-Tirah House Chowk-GS3,Tirah House Chowk,33.959986,71.443575,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1024-Tirah House Chowk-PTZ,1024-Tirah House Chowk-PTZ,Tirah House Chowk,33.959986,71.443575,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1025-HMC Chowk-GS3,1025-HMC Chowk-GS3,HMC Chowk,33.993931,71.452303,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1025-HMC Chowk-GS2,1025-HMC Chowk-GS2,HMC Chowk,33.993931,71.452303,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1025-HMC Chowk-GS1,1025-HMC Chowk-GS1,HMC Chowk,33.993931,71.452303,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1026-Michani Chongi Chowk-GS1,1026-Michani Chongi Chowk-GS1,Michani Chongi Chowk,34.013828,71.542056,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1026-Michani Chongi Chowk-GS2,1026-Michani Chongi Chowk-GS2,Michani Chongi Chowk,34.013828,71.542056,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1026-Michani Chongi Chowk-GS3,1026-Michani Chongi Chowk-GS3,Michani Chongi Chowk,34.013828,71.542056,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1026-Michani Chongi Chowk-GS4,1026-Michani Chongi Chowk-GS4,Michani Chongi Chowk,34.013828,71.542056,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1026-Michani Chongi Chowk-GS5,1026-Michani Chongi Chowk-GS5,Michani Chongi Chowk,34.013828,71.542056,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1026-Michani Chongi Chowk-GS6,1026-Michani Chongi Chowk-GS6,Michani Chongi Chowk,34.013828,71.542056,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1026-Michani Chongi Chowk-PTZ,1026-Michani Chongi Chowk-PTZ,Michani Chongi Chowk,34.013828,71.542056,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1027-Board Bazaar Chowk-GS1,1027-Board Bazaar Chowk-GS1,Board Bazaar Chowk,33.997631,71.469656,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1027-Board Bazaar Chowk-GS2,1027-Board Bazaar Chowk-GS2,Board Bazaar Chowk,33.997631,71.469656,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1027-Board Bazaar Chowk-GS3,1027-Board Bazaar Chowk-GS3,Board Bazaar Chowk,33.997631,71.469656,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1027-Board Bazaar Chowk-Thermal PTZ,1027-Board Bazaar Chowk-Thermal PTZ,Board Bazaar Chowk,33.997631,71.469656,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1027-Board Bazaar Chowk-FR-1,1027-Board Bazaar Chowk-FR-1,Board Bazaar Chowk,33.997631,71.469656,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1027-Board Bazaar Chowk-PTZ,1027-Board Bazaar Chowk-PTZ,Board Bazaar Chowk,33.997631,71.469656,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1028-Nasir Bagh Road-GS3,1028-Nasir Bagh Road-GS3,Nasir Bagh Road,33.998503,71.469256,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1028-Nasir Bagh Road-GS4,1028-Nasir Bagh Road-GS4,Nasir Bagh Road,33.998503,71.469256,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1028-Nasir Bagh Road-GS2,1028-Nasir Bagh Road-GS2,Nasir Bagh Road,33.998503,71.469256,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1028-Nasir Bagh Road-PTZ,1028-Nasir Bagh Road-PTZ,Nasir Bagh Road,33.998503,71.469256,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1028-Nasir Bagh Road-GS1,1028-Nasir Bagh Road-GS1,Nasir Bagh Road,33.998503,71.469256,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1030-Iqra Chowk Service Road-GS1,1030-Iqra Chowk Service Road-GS1,Iqra Chowk Service Road,33.997489,71.491834,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1030-Iqra Chowk Service Road-GS2,1030-Iqra Chowk Service Road-GS2,Iqra Chowk Service Road,33.997489,71.491834,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1030-Iqra Chowk Service Road-GS3,1030-Iqra Chowk Service Road-GS3,Iqra Chowk Service Road,33.997489,71.491834,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1030-Iqra Chowk Service Road-GS4,1030-Iqra Chowk Service Road-GS4,Iqra Chowk Service Road,33.997489,71.491834,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1030-Iqra Chowk Service Road-GS5,1030-Iqra Chowk Service Road-GS5,Iqra Chowk Service Road,33.997489,71.491834,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1030-Iqra Chowk Service Road-PTZ,1030-Iqra Chowk Service Road-PTZ,Iqra Chowk Service Road,33.997489,71.491834,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1031-Naeem Shah Chowk-GS1,1031-Naeem Shah Chowk-GS1,Naeem Shah Chowk,34.000542,71.542669,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1031-Naeem Shah Chowk-GS2,1031-Naeem Shah Chowk-GS2,Naeem Shah Chowk,34.000542,71.542669,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1031-Naeem Shah Chowk-GS3,1031-Naeem Shah Chowk-GS3,Naeem Shah Chowk,34.000542,71.542669,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1031-Naeem Shah Chowk-GS4,1031-Naeem Shah Chowk-GS4,Naeem Shah Chowk,34.000542,71.542669,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1031-Naeem Shah Chowk-PTZ,1031-Naeem Shah Chowk-PTZ,Naeem Shah Chowk,34.000542,71.542669,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1032-Iqra Chowk-GS1,1032-Iqra Chowk-GS1,Iqra Chowk,33.997879,71.491362,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1032-Iqra Chowk-GS2,1032-Iqra Chowk-GS2,Iqra Chowk,33.997879,71.491362,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1033-Aman Chowk A-GS1,1033-Aman Chowk A-GS1,Aman Chowk A,34.006011,71.533483,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1033-Aman Chowk A-GS2,1033-Aman Chowk A-GS2,Aman Chowk A,34.006011,71.533483,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1033-Aman Chowk A-GS3,1033-Aman Chowk A-GS3,Aman Chowk A,34.006011,71.533483,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1033-Aman Chowk A-GS4,1033-Aman Chowk A-GS4,Aman Chowk A,34.006011,71.533483,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1033-Aman Chowk A-PTZ,1033-Aman Chowk A-PTZ,Aman Chowk A,34.006011,71.533483,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1033-Aman Chowk A-ANPR1,1033-Aman Chowk A-ANPR1,Aman Chowk A,34.006011,71.533483,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1034-Stadium Chowk-GS1,1034-Stadium Chowk-GS1,Stadium Chowk,33.995806,71.535586,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1034-Stadium Chowk-GS2,1034-Stadium Chowk-GS2,Stadium Chowk,33.995806,71.535586,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1034-Stadium Chowk-GS3,1034-Stadium Chowk-GS3,Stadium Chowk,33.995806,71.535586,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1034-Stadium Chowk-GS4,1034-Stadium Chowk-GS4,Stadium Chowk,33.995806,71.535586,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1034-Stadium Chowk-GS5,1034-Stadium Chowk-GS5,Stadium Chowk,33.995806,71.535586,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1034-Stadium Chowk-GS6,1034-Stadium Chowk-GS6,Stadium Chowk,33.995806,71.535586,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1034-Stadium Chowk-PTZ,1034-Stadium Chowk-PTZ,Stadium Chowk,33.995806,71.535586,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1035-Custom Chowk-GS1,1035-Custom Chowk-GS1,Custom Chowk,33.973098,71.515932,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1035-Custom Chowk-GS2,1035-Custom Chowk-GS2,Custom Chowk,33.973098,71.515932,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1035-Custom Chowk-GS3,1035-Custom Chowk-GS3,Custom Chowk,33.973098,71.515932,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1036-Suri Pull-GS1,1036-Suri Pull-GS1,Suri Pull,34.014342,71.567378,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1036-Suri Pull-GS2,1036-Suri Pull-GS2,Suri Pull,34.014342,71.567378,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1036-Suri Pull-GS3,1036-Suri Pull-GS3,Suri Pull,34.014342,71.567378,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1036-Suri Pull-GS4,1036-Suri Pull-GS4,Suri Pull,34.014342,71.567378,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1036-Suri Pull-GS5,1036-Suri Pull-GS5,Suri Pull,34.014342,71.567378,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1036-Suri Pull-PTZ,1036-Suri Pull-PTZ,Suri Pull,34.014342,71.567378,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1037-Jail Pull-GS1,1037-Jail Pull-GS1,Jail Pull,34.009744,71.561033,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1037-Jail Pull-GS2,1037-Jail Pull-GS2,Jail Pull,34.009744,71.561033,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1037-Jail Pull-GS3,1037-Jail Pull-GS3,Jail Pull,34.009744,71.561033,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1037-Jail Pull-GS4,1037-Jail Pull-GS4,Jail Pull,34.009744,71.561033,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1037-Jail Pull-PTZ,1037-Jail Pull-PTZ,Jail Pull,34.009744,71.561033,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1038-Shami Road-GS5,1038-Shami Road-GS5,Shami Road,34.014469,71.552011,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1038-Shami Road-GS1,1038-Shami Road-GS1,Shami Road,34.014469,71.552011,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1038-Shami Road-GS2,1038-Shami Road-GS2,Shami Road,34.014469,71.552011,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1038-Shami Road-PTZ,1038-Shami Road-PTZ,Shami Road,34.014469,71.552011,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1038-Shami Road-GS3,1038-Shami Road-GS3,Shami Road,34.014469,71.552011,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1038-Shami Road-GS4,1038-Shami Road-GS4,Shami Road,34.014469,71.552011,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1039-Press Club Chowk-GS1,1039-Press Club Chowk-GS1,Press Club Chowk,34.003022,71.550197,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1039-Press Club Chowk-GS2,1039-Press Club Chowk-GS2,Press Club Chowk,34.003022,71.550197,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1039-Press Club Chowk-GS3,1039-Press Club Chowk-GS3,Press Club Chowk,34.003022,71.550197,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1039-Press Club Chowk-PTZ,1039-Press Club Chowk-PTZ,Press Club Chowk,34.003022,71.550197,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1040-Governor House Chowk-GS1,1040-Governor House Chowk-GS1,Governor House Chowk,34.00623,71.555089,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1040-Governor House Chowk-GS2,1040-Governor House Chowk-GS2,Governor House Chowk,34.00623,71.555089,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1040-Governor House Chowk-GS3,1040-Governor House Chowk-GS3,Governor House Chowk,34.00623,71.555089,Cantt,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1041-Jahaz Chowk B-GS1,1041-Jahaz Chowk B-GS1,Jahaz Chowk B,33.978072,71.446339,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1041-Jahaz Chowk B-GS2,1041-Jahaz Chowk B-GS2,Jahaz Chowk B,33.978072,71.446339,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1041-Jahaz Chowk B-GS3,1041-Jahaz Chowk B-GS3,Jahaz Chowk B,33.978072,71.446339,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1041-Jahaz Chowk B-GS4,1041-Jahaz Chowk B-GS4,Jahaz Chowk B,33.978072,71.446339,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1041-Jahaz Chowk B-PTZ,1041-Jahaz Chowk B-PTZ,Jahaz Chowk B,33.978072,71.446339,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1043-PS Tatara B-GS1,1043-PS Tatara B-GS1,PS Tatara B,33.982233,71.442792,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1043-PS Tatara B-GS2,1043-PS Tatara B-GS2,PS Tatara B,33.982233,71.442792,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1043-PS Tatara B-GS3,1043-PS Tatara B-GS3,PS Tatara B,33.982233,71.442792,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1043-PS Tatara B-PTZ,1043-PS Tatara B-PTZ,PS Tatara B,33.982233,71.442792,Hayatabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1044-Aman Chowk B-GS1,1044-Aman Chowk B-GS1,Aman Chowk B,34.006133,71.535275,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1044-Aman Chowk B-GS2,1044-Aman Chowk B-GS2,Aman Chowk B,34.006133,71.535275,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1044-Aman Chowk B-GS3,1044-Aman Chowk B-GS3,Aman Chowk B,34.006133,71.535275,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1044-Aman Chowk B-GS4,1044-Aman Chowk B-GS4,Aman Chowk B,34.006133,71.535275,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1044-Aman Chowk B-ANPR1,1044-Aman Chowk B-ANPR1,Aman Chowk B,34.006133,71.535275,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1044-Aman Chowk B-ANPR2,1044-Aman Chowk B-ANPR2,Aman Chowk B,34.006133,71.535275,Town,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1045-Bara Road Pishtakhara Chowk-GS1,1045-Bara Road Pishtakhara Chowk-GS1,Bara Road Pishtakhara Chowk,33.960472,71.504556,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1045-Bara Road Pishtakhara Chowk-GS2,1045-Bara Road Pishtakhara Chowk-GS2,Bara Road Pishtakhara Chowk,33.960472,71.504556,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1045-Bara Road Pishtakhara Chowk-GS3,1045-Bara Road Pishtakhara Chowk-GS3,Bara Road Pishtakhara Chowk,33.960472,71.504556,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1045-Bara Road Pishtakhara Chowk-GS4,1045-Bara Road Pishtakhara Chowk-GS4,Bara Road Pishtakhara Chowk,33.960472,71.504556,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1046-Jamrod Road-GS1,1046-Jamrod Road-GS1,Bara Road Pishtakhara Chowk,33.960472,71.504556,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1046-Jamrod Road-GS2,1046-Jamrod Road-GS2,Bara Road Pishtakhara Chowk,33.960472,71.504556,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+1046-Jamrod Road-ANPR1,1046-Jamrod Road-ANPR1,Bara Road Pishtakhara Chowk,33.960472,71.504556,Pistakhara,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2001-Dabgari Garden Chowk-GS1,2001-Dabgari Garden Chowk-GS1,Dabgari Garden Chowk,34.00330867,71.56002802,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2001-Dabgari Garden Chowk-GS2,2001-Dabgari Garden Chowk-GS2,Dabgari Garden Chowk,34.00330867,71.56002802,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2002-Shoba Chowk-GS1,2002-Shoba Chowk-GS1,Shoba Chowk,34.008578,71.563719,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2002-Shoba Chowk-GS2,2002-Shoba Chowk-GS2,Shoba Chowk,34.008578,71.563719,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2002-Shoba Chowk-GS3,2002-Shoba Chowk-GS3,Shoba Chowk,34.008578,71.563719,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2002-Shoba Chowk-GS4,2002-Shoba Chowk-GS4,Shoba Chowk,34.008578,71.563719,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2002-Shoba Chowk-PTZ,2002-Shoba Chowk-PTZ,Shoba Chowk,34.008578,71.563719,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2003-Sui Karno Chowk-GS1,2003-Sui Karno Chowk-GS1,Sui Karno Chowk,34.009383,71.565575,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2003-Sui Karno Chowk-GS2,2003-Sui Karno Chowk-GS2,Sui Karno Chowk,34.009383,71.565575,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2003-Sui Karno Chowk-GS3,2003-Sui Karno Chowk-GS3,Sui Karno Chowk,34.009383,71.565575,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2003-Sui Karno Chowk-PTZ,2003-Sui Karno Chowk-PTZ,Sui Karno Chowk,34.009383,71.565575,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2004-Women Frontier College-GS1,2004-Women Frontier College-GS1,Women Frontier College,34.012644,71.571628,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2004-Women Frontier College-GS2,2004-Women Frontier College-GS2,Women Frontier College,34.012644,71.571628,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2005-Meena Bazar Entry-GS1,2005-Meena Bazar Entry-GS1,Meena Bazar Entry,34.008025,71.574958,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2005-Meena Bazar Entry-GS2,2005-Meena Bazar Entry-GS2,Meena Bazar Entry,34.008025,71.574958,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2005-Meena Bazar Entry-GS3,2005-Meena Bazar Entry-GS3,Meena Bazar Entry,34.008025,71.574958,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2006-Missgaran Chowk-GS1,2006-Missgaran Chowk-GS1,Missgaran Chowk,34.007281,71.571747,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2006-Missgaran Chowk-GS2,2006-Missgaran Chowk-GS2,Missgaran Chowk,34.007281,71.571747,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2006-Missgaran Chowk-GS3,2006-Missgaran Chowk-GS3,Missgaran Chowk,34.007281,71.571747,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2007-Asia Gate-GS1,2007-Asia Gate-GS1,Asia Gate,33.9993,71.563989,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2007-Asia Gate-GS2,2007-Asia Gate-GS2,Asia Gate,33.9993,71.563989,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2007-Asia Gate-GS3,2007-Asia Gate-GS3,Asia Gate,33.9993,71.563989,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2007-Asia Gate-GS4,2007-Asia Gate-GS4,Asia Gate,33.9993,71.563989,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2008-Toward Janda Bazar-GS1,2008-Toward Janda Bazar-GS1,Toward Janda Bazar,34.01222,71.580385,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2008-Toward Janda Bazar-GS2,2008-Toward Janda Bazar-GS2,Toward Janda Bazar,34.01222,71.580385,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2008-Toward Janda Bazar-FR1,2008-Toward Janda Bazar-FR1,Toward Janda Bazar,34.01222,71.580385,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2009-Milad Chowk-GS1,2009-Milad Chowk-GS1,Milad Chowk,34.011861,71.576861,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2009-Milad Chowk-FR1,2009-Milad Chowk-FR1,Milad Chowk,34.011861,71.576861,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2010-Bala Hisar Chowk-GS1,2010-Bala Hisar Chowk-GS1,Bala Hisar Chowk,34.014258,71.571372,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2010-Bala Hisar Chowk-GS2,2010-Bala Hisar Chowk-GS2,Bala Hisar Chowk,34.014258,71.571372,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2010-Bala Hisar Chowk-GS3,2010-Bala Hisar Chowk-GS3,Bala Hisar Chowk,34.014258,71.571372,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2010-Bala Hisar Chowk-PTZ,2010-Bala Hisar Chowk-PTZ,Bala Hisar Chowk,34.014258,71.571372,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2011-Namak Mandi Chowk-FR1,2011-Namak Mandi Chowk-FR1,Namak Mandi Chowk,34.004325,71.566622,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2011-Namak Mandi Chowk-FR2,2011-Namak Mandi Chowk-FR2,Namak Mandi Chowk,34.004325,71.566622,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2011-Namak Mandi Chowk-FR3,2011-Namak Mandi Chowk-FR3,Namak Mandi Chowk,34.004325,71.566622,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2011-Namak Mandi Chowk-PTZ,2011-Namak Mandi Chowk-PTZ,Namak Mandi Chowk,34.004325,71.566622,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2012-LRH Hospital-GS1,2012-LRH Hospital-GS1,LRH Hospital,34.009608,71.569614,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2012-LRH Hospital-GS2,2012-LRH Hospital-GS2,LRH Hospital,34.009608,71.569614,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2012-LRH Hospital-GS3,2012-LRH Hospital-GS3,LRH Hospital,34.009608,71.569614,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2013-Chowk Yadgar-GS1,2013-Chowk Yadgar-GS1,Chowk Yadgar,34.0101,71.574431,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2013-Chowk Yadgar-GS2,2013-Chowk Yadgar-GS2,Chowk Yadgar,34.0101,71.574431,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2013-Chowk Yadgar-PTZ,2013-Chowk Yadgar-PTZ,Chowk Yadgar,34.0101,71.574431,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2013-Chowk Yadgar-FR1,2013-Chowk Yadgar-FR1,Chowk Yadgar,34.0101,71.574431,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2015-Haidari Pump-GS1,2015-Haidari Pump-GS1,Haidari Pump,34.005222,71.584319,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2015-Haidari Pump-GS2,2015-Haidari Pump-GS2,Haidari Pump,34.005222,71.584319,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2015-Haidari Pump-GS3,2015-Haidari Pump-GS3,Haidari Pump,34.005222,71.584319,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2016-Yakatoot Gate-GS1,2016-Yakatoot Gate-GS1,Yakatoot Gate,34.004772,71.577739,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2016-Yakatoot Gate-GS2,2016-Yakatoot Gate-GS2,Yakatoot Gate,34.004772,71.577739,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2016-Yakatoot Gate-GS3,2016-Yakatoot Gate-GS3,Yakatoot Gate,34.004772,71.577739,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2016-Yakatoot Gate-PTZ,2016-Yakatoot Gate-PTZ,Yakatoot Gate,34.004772,71.577739,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2017-Kohati Gate-GS1,2017-Kohati Gate-GS1,Kohati Gate,34.00445,71.570039,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2017-Kohati Gate-GS2,2017-Kohati Gate-GS2,Kohati Gate,34.00445,71.570039,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2017-Kohati Gate-GS3,2017-Kohati Gate-GS3,Kohati Gate,34.00445,71.570039,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2017-Kohati Gate-PTZ,2017-Kohati Gate-PTZ,Kohati Gate,34.00445,71.570039,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2018-Sarki Gate-GS1,2018-Sarki Gate-GS1,Sarki Gate,34.002367,71.568233,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2018-Sarki Gate-GS2,2018-Sarki Gate-GS2,Sarki Gate,34.002367,71.568233,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2018-Sarki Gate-GS3,2018-Sarki Gate-GS3,Sarki Gate,34.002367,71.568233,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2018-Sarki Gate-GS4,2018-Sarki Gate-GS4,Sarki Gate,34.002367,71.568233,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2019-Chungi Chowk Kohat Road-GS1,2019-Chungi Chowk Kohat Road-GS1,Chungi Chowk Kohat Road,33.994903,71.559131,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2019-Chungi Chowk Kohat Road-GS2,2019-Chungi Chowk Kohat Road-GS2,Chungi Chowk Kohat Road,33.994903,71.559131,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2019-Chungi Chowk Kohat Road-GS3,2019-Chungi Chowk Kohat Road-GS3,Chungi Chowk Kohat Road,33.994903,71.559131,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2019-Chungi Chowk Kohat Road-PTZ,2019-Chungi Chowk Kohat Road-PTZ,Chungi Chowk Kohat Road,33.994903,71.559131,Yakatoot,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2020-Chowk Shahbaz-GS1,2020-Chowk Shahbaz-GS1,Chowk Shahbaz,34.005861,71.572519,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2020-Chowk Shahbaz-GS2,2020-Chowk Shahbaz-GS2,Chowk Shahbaz,34.005861,71.572519,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2021-LRH Entry Gate-GS1,2021-LRH Entry Gate-GS1,LRH Entry Gate,34.010933,71.571586,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2021-LRH Entry Gate-GS2,2021-LRH Entry Gate-GS2,LRH Entry Gate,34.010933,71.571586,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2021-LRH Entry Gate-GS3,2021-LRH Entry Gate-GS3,LRH Entry Gate,34.010933,71.571586,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2022-Gunj Bazar-FR1,2022-Gunj Bazar-FR1,Gunj Bazar,34.006262,71.579253,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2022-Gunj Bazar-FR2,2022-Gunj Bazar-FR2,Gunj Bazar,34.006262,71.579253,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2022-Gunj Bazar-GS1,2022-Gunj Bazar-GS1,Gunj Bazar,34.006262,71.579253,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2023-Tehsil & Bazar Kalan-GS1,2023-Tehsil & Bazar Kalan-GS1,Tehsil & Bazar Kalan,34.008597,71.579933,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2023-Tehsil & Bazar Kalan-GS2,2023-Tehsil & Bazar Kalan-GS2,Tehsil & Bazar Kalan,34.008597,71.579933,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2023-Tehsil & Bazar Kalan-GS3,2023-Tehsil & Bazar Kalan-GS3,Tehsil & Bazar Kalan,34.008597,71.579933,Hashtnagri,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2024-Abraisham Garan-GS1,2024-Abraisham Garan-GS1,Abraisham Garan,34.008689,71.573806,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2024-Abraisham Garan-GS2,2024-Abraisham Garan-GS2,Abraisham Garan,34.008689,71.573806,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2024-Abraisham Garan-PTZ,2024-Abraisham Garan-PTZ,Abraisham Garan,34.008689,71.573806,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+2024-Abraisham Garan-GS3,2024-Abraisham Garan-GS3,Abraisham Garan,34.008689,71.573806,City,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3001-Seephan Chowk A-GS1,3001-Seephan Chowk A-GS1,Seephan Chowk A,33.938806,71.555319,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3001-Seephan Chowk A-GS2,3001-Seephan Chowk A-GS2,Seephan Chowk A,33.938806,71.555319,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3001-Seephan Chowk A-PTZ,3001-Seephan Chowk A-PTZ,Seephan Chowk A,33.938806,71.555319,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3001-Seephan Chowk A-ANPR1,3001-Seephan Chowk A-ANPR1,Seephan Chowk A,33.938806,71.555319,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3002-Seephan Chowk B-GS1,3002-Seephan Chowk B-GS1,Seephan Chowk B,33.938808,71.555506,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3002-Seephan Chowk B-GS2,3002-Seephan Chowk B-GS2,Seephan Chowk B,33.938808,71.555506,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3002-Seephan Chowk B-ANPR1,3002-Seephan Chowk B-ANPR1,Seephan Chowk B,33.938808,71.555506,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3003-Ghuss Chowk A-GS1,3003-Ghuss Chowk A-GS1,Ghuss Chowk A,33.980603,71.641564,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3003-Ghuss Chowk A-GS2,3003-Ghuss Chowk A-GS2,Ghuss Chowk A,33.980603,71.641564,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3003-Ghuss Chowk A-ANPR1,3003-Ghuss Chowk A-ANPR1,Ghuss Chowk A,33.980603,71.641564,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3003-Ghuss Chowk A-ANPR2,3003-Ghuss Chowk A-ANPR2,Ghuss Chowk A,33.980603,71.641564,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3005-Badaber Kohat Road A-GS1,3005-Badaber Kohat Road A-GS1,Badaber Kohat Road A,33.907478,71.558322,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3005-Badaber Kohat Road A-GS2,3005-Badaber Kohat Road A-GS2,Badaber Kohat Road A,33.907478,71.558322,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3005-Badaber Kohat Road A-ANPR,3005-Badaber Kohat Road A-ANPR,Badaber Kohat Road A,33.907478,71.558322,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3005-Badaber Kohat Road A-PTZ,3005-Badaber Kohat Road A-PTZ,Badaber Kohat Road A,33.907478,71.558322,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3006-Badaber Kohat Road B-GS1,3006-Badaber Kohat Road B-GS1,Badaber Kohat Road B,33.908583,71.557972,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3006-Badaber Kohat Road B-GS2,3006-Badaber Kohat Road B-GS2,Badaber Kohat Road B,33.908583,71.557972,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3006-Badaber Kohat Road B-ANPR1,3006-Badaber Kohat Road B-ANPR1,Badaber Kohat Road B,33.908583,71.557972,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3007-Scheme Chowk A-GS1,3007-Scheme Chowk A-GS1,Scheme Chowk A,33.959939,71.56,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3007-Scheme Chowk A-GS2,3007-Scheme Chowk A-GS2,Scheme Chowk A,33.959939,71.56,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3007-Scheme Chowk A-PTZ,3007-Scheme Chowk A-PTZ,Scheme Chowk A,33.959939,71.56,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3007-Scheme Chowk A-ANPR,3007-Scheme Chowk A-ANPR,Scheme Chowk A,33.959939,71.56,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3008-Scheme Chowk B-GS1,3008-Scheme Chowk B-GS1,Scheme Chowk B,33.959969,71.559806,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3008-Scheme Chowk B-GS2,3008-Scheme Chowk B-GS2,Scheme Chowk B,33.959969,71.559806,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3008-Scheme Chowk B-ANPR,3008-Scheme Chowk B-ANPR,Scheme Chowk B,33.959969,71.559806,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3009-Inqalaab Road-GS1,3009-Inqalaab Road-GS1,Inqalaab Road,33.957606,71.621419,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3009-Inqalaab Road-GS2,3009-Inqalaab Road-GS2,Inqalaab Road,33.957606,71.621419,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3009-Inqalaab Road-ANPR1,3009-Inqalaab Road-ANPR1,Inqalaab Road,33.957606,71.621419,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3010-Arbab Tapu A-GS1,3010-Arbab Tapu A-GS1,Arbab Tapu A,33.743954,71.518705,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3010-Arbab Tapu A-GS2,3010-Arbab Tapu A-GS2,Arbab Tapu A,33.743954,71.518705,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3010-Arbab Tapu A-PTZ,3010-Arbab Tapu A-PTZ,Arbab Tapu A,33.743954,71.518705,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3010-Arbab Tapu A-ANPR1,3010-Arbab Tapu A-ANPR1,Arbab Tapu A,33.743954,71.518705,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3011-Arbab Tapu B-GS1,3011-Arbab Tapu B-GS1,Arbab Tapu B,33.743954,71.518705,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3011-Arbab Tapu B-GS2,3011-Arbab Tapu B-GS2,Arbab Tapu B,33.743954,71.518705,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3011-Arbab Tapu B-ANPR1,3011-Arbab Tapu B-ANPR1,Arbab Tapu B,33.743954,71.518705,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3012-Aziz Market-GS1,3012-Aziz Market-GS1,Aziz Market,33.883624,71.497129,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3012-Aziz Market-GS2,3012-Aziz Market-GS2,Aziz Market,33.883624,71.497129,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3012-Aziz Market-PTZ,3012-Aziz Market-PTZ,Aziz Market,33.883624,71.497129,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3012-Aziz Market-ANPR1,3012-Aziz Market-ANPR1,Aziz Market,33.883624,71.497129,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3012-Aziz Market-ANPR2,3012-Aziz Market-ANPR2,Aziz Market,33.883624,71.497129,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3013-Frontier 1-GS1,3013-Frontier 1-GS1,Frontier 1,33.815759,71.551883,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3013-Frontier 1-GS2,3013-Frontier 1-GS2,Aziz Market,33.883624,71.497129,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3013-Frontier 1-ANPR1,3013-Frontier 1-ANPR1,Aziz Market,33.883624,71.497129,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3013-Frontier 1-ANPR2,3013-Frontier 1-ANPR2,Aziz Market,33.883624,71.497129,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3014-Hameedi Machine-GS1,3014-Hameedi Machine-GS1,Hameedi Machine,33.769542,71.621728,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3014-Hameedi Machine-GS2,3014-Hameedi Machine-GS2,Hameedi Machine,33.769542,71.621728,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3014-Hameedi Machine-ANPR1,3014-Hameedi Machine-ANPR1,Hameedi Machine,33.769542,71.621728,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3014-Hameedi Machine-ANPR2,3014-Hameedi Machine-ANPR2,Hameedi Machine,33.769542,71.621728,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3015-Mashogagar Chowk A-GS1,3015-Mashogagar Chowk A-GS1,Mashogagar Chowk A,33.872622,71.535108,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3015-Mashogagar Chowk A-GS2,3015-Mashogagar Chowk A-GS2,Mashogagar Chowk A,33.872622,71.535108,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3015-Mashogagar Chowk A-ANPR1,3015-Mashogagar Chowk A-ANPR1,Mashogagar Chowk A,33.872622,71.535108,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3016-Mashogagar Chowk B-GS1,3016-Mashogagar Chowk B-GS1,Mashogagar Chowk B,33.872378,71.534878,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3016-Mashogagar Chowk B-GS2,3016-Mashogagar Chowk B-GS2,Mashogagar Chowk B,33.872378,71.534878,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3016-Mashogagar Chowk B-ANPR1,3016-Mashogagar Chowk B-ANPR1,Mashogagar Chowk B,33.872378,71.534878,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3017-Shamshatto Chowk-GS1,3017-Shamshatto Chowk-GS1,Shamshatto Chowk,33.884117,71.709061,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3017-Shamshatto Chowk-GS2,3017-Shamshatto Chowk-GS2,Shamshatto Chowk,33.884117,71.709061,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3017-Shamshatto Chowk-ANPR1,3017-Shamshatto Chowk-ANPR1,Shamshatto Chowk,33.884117,71.709061,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3017-Shamshatto Chowk-ANPR2,3017-Shamshatto Chowk-ANPR2,Shamshatto Chowk,33.884117,71.709061,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3018-Sihal Khan Khwarr-GS1,3018-Sihal Khan Khwarr-GS1,Sihal Khan Khwarr,33.857372,71.517206,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3018-Sihal Khan Khwarr-GS2,3018-Sihal Khan Khwarr-GS2,Sihal Khan Khwarr,33.857372,71.517206,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3018-Sihal Khan Khwarr-ANPR1,3018-Sihal Khan Khwarr-ANPR1,Sihal Khan Khwarr,33.857372,71.517206,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3018-Sihal Khan Khwarr-ANPR2,3018-Sihal Khan Khwarr-ANPR2,Sihal Khan Khwarr,33.857372,71.517206,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3019-Urmar Road-GS1,3019-Urmar Road-GS1,Urmar Road,33.960111,71.720986,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3019-Urmar Road-GS2,3019-Urmar Road-GS2,Urmar Road,33.960111,71.720986,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3019-Urmar Road-ANPR1,3019-Urmar Road-ANPR1,Urmar Road,33.960111,71.720986,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3019-Urmar Road-ANPR2,3019-Urmar Road-ANPR2,Urmar Road,33.960111,71.720986,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3020-Zangali Chowk A-GS1,3020-Zangali Chowk A-GS1,Zangali Chowk A,33.860611,71.564667,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3020-Zangali Chowk A-GS2,3020-Zangali Chowk A-GS2,Zangali Chowk A,33.860611,71.564667,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3020-Zangali Chowk A-ANPR1,3020-Zangali Chowk A-ANPR1,Zangali Chowk A,33.860611,71.564667,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3021-Zangali Chowk B-GS1,3021-Zangali Chowk B-GS1,Zangali Chowk B,33.860439,71.564411,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3021-Zangali Chowk B-GS2,3021-Zangali Chowk B-GS2,Zangali Chowk B,33.860439,71.564411,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3021-Zangali Chowk B-ANPR1,3021-Zangali Chowk B-ANPR1,Zangali Chowk B,33.860439,71.564411,Badaber,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3022-Qamar Din Garhi Pull Ring Road A-GS1,3022-Qamar Din Garhi Pull Ring Road A-GS1,Qamar Din Garhi Pull Ring Road A,33.979319,71.563317,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3022-Qamar Din Garhi Pull Ring Road A-GS2,3022-Qamar Din Garhi Pull Ring Road A-GS2,Qamar Din Garhi Pull Ring Road A,33.979319,71.563317,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3022-Qamar Din Garhi Pull Ring Road A-GS3,3022-Qamar Din Garhi Pull Ring Road A-GS3,Qamar Din Garhi Pull Ring Road A,33.979319,71.563317,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3022-Qamar Din Garhi Pull Ring Road A-GS4,3022-Qamar Din Garhi Pull Ring Road A-GS4,Qamar Din Garhi Pull Ring Road A,33.979319,71.563317,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3022-Qamar Din Garhi Pull Ring Road A-GS5,3022-Qamar Din Garhi Pull Ring Road A-GS5,Qamar Din Garhi Pull Ring Road A,33.979319,71.563317,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3022-Qamar Din Garhi Pull Ring Road A-GS6,3022-Qamar Din Garhi Pull Ring Road A-GS6,Qamar Din Garhi Pull Ring Road A,33.979319,71.563317,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3022-Qamar Din Garhi Pull Ring Road A-PTZ,3022-Qamar Din Garhi Pull Ring Road A-PTZ,Qamar Din Garhi Pull Ring Road A,33.979319,71.563317,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3023-Qamar Din Garhi Pull Ring Road B-GS1,3023-Qamar Din Garhi Pull Ring Road B-GS1,Qamar Din Garhi Pull Ring Road B,33.97965,71.563128,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3023-Qamar Din Garhi Pull Ring Road B-GS2,3023-Qamar Din Garhi Pull Ring Road B-GS2,Qamar Din Garhi Pull Ring Road B,33.97965,71.563128,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3023-Qamar Din Garhi Pull Ring Road B-GS3,3023-Qamar Din Garhi Pull Ring Road B-GS3,Qamar Din Garhi Pull Ring Road B,33.97965,71.563128,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3023-Qamar Din Garhi Pull Ring Road B-GS4,3023-Qamar Din Garhi Pull Ring Road B-GS4,Qamar Din Garhi Pull Ring Road B,33.97965,71.563128,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3023-Qamar Din Garhi Pull Ring Road B-GS5,3023-Qamar Din Garhi Pull Ring Road B-GS5,Qamar Din Garhi Pull Ring Road B,33.97965,71.563128,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3023-Qamar Din Garhi Pull Ring Road B-GS6,3023-Qamar Din Garhi Pull Ring Road B-GS6,Qamar Din Garhi Pull Ring Road B,33.97965,71.563128,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+3023-Qamar Din Garhi Pull Ring Road B-PTZ,3023-Qamar Din Garhi Pull Ring Road B-PTZ,Qamar Din Garhi Pull Ring Road B,33.97965,71.563128,Rehman Baba,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4001-Gulbahar Chowk Entry & Exit-GS1,4001-Gulbahar Chowk Entry & Exit-GS1,Gulbahar Chowk Entry & Exit,34.015167,71.591894,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4001-Gulbahar Chowk Entry & Exit-GS2,4001-Gulbahar Chowk Entry & Exit-GS2,Gulbahar Chowk Entry & Exit,34.015167,71.591894,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4001-Gulbahar Chowk Entry & Exit-GS3,4001-Gulbahar Chowk Entry & Exit-GS3,Gulbahar Chowk Entry & Exit,34.015167,71.591894,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4001-Gulbahar Chowk Entry & Exit-PTZ,4001-Gulbahar Chowk Entry & Exit-PTZ,Gulbahar Chowk Entry & Exit,34.015167,71.591894,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4002-Tablighi Markaz Chowk-GS1,4002-Tablighi Markaz Chowk-GS1,Tablighi Markaz Chowk,34.022992,71.564431,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4002-Tablighi Markaz Chowk-GS2,4002-Tablighi Markaz Chowk-GS2,Tablighi Markaz Chowk,34.022992,71.564431,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4002-Tablighi Markaz Chowk-PTZ,4002-Tablighi Markaz Chowk-PTZ,Tablighi Markaz Chowk,34.022992,71.564431,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4002-Tablighi Markaz Chowk-FR1,4002-Tablighi Markaz Chowk-FR1,Tablighi Markaz Chowk,34.022992,71.564431,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4003-Haji Camp Adda Exit-GS1,4003-Haji Camp Adda Exit-GS1,Haji Camp Adda Exit,34.01593,71.60006,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4003-Haji Camp Adda Exit-GS2,4003-Haji Camp Adda Exit-GS2,Haji Camp Adda Exit,34.01593,71.60006,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4003-Haji Camp Adda Exit-GS3,4003-Haji Camp Adda Exit-GS3,Haji Camp Adda Exit,34.01593,71.60006,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4003-Haji Camp Adda Exit-GS4,4003-Haji Camp Adda Exit-GS4,Haji Camp Adda Exit,34.01593,71.60006,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4003-Haji Camp Adda Exit-PTZ,4003-Haji Camp Adda Exit-PTZ,Haji Camp Adda Exit,34.01593,71.60006,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4005-Faqirabad Chowk-GS1,4005-Faqirabad Chowk-GS1,Faqirabad Chowk,34.028436,71.575364,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4005-Faqirabad Chowk-GS2,4005-Faqirabad Chowk-GS2,Faqirabad Chowk,34.028436,71.575364,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4005-Faqirabad Chowk-GS3,4005-Faqirabad Chowk-GS3,Faqirabad Chowk,34.028436,71.575364,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4005-Faqirabad Chowk-GS4,4005-Faqirabad Chowk-GS4,Faqirabad Chowk,34.028436,71.575364,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4005-Faqirabad Chowk-GS5,4005-Faqirabad Chowk-GS5,Faqirabad Chowk,34.028436,71.575364,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4006-Bacha Khan Chowk-FR1,4006-Bacha Khan Chowk-FR1,Bacha Khan Chowk,34.017278,71.571003,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4006-Bacha Khan Chowk-FR2,4006-Bacha Khan Chowk-FR2,Bacha Khan Chowk,34.017278,71.571003,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4006-Bacha Khan Chowk-FR3,4006-Bacha Khan Chowk-FR3,Bacha Khan Chowk,34.017278,71.571003,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4006-Bacha Khan Chowk-FR4,4006-Bacha Khan Chowk-FR4,Bacha Khan Chowk,34.017278,71.571003,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4007-City Railway Station-GS1,4007-City Railway Station-GS1,City Railway Station,34.019231,71.586765,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4007-City Railway Station-GS2,4007-City Railway Station-GS2,City Railway Station,34.019231,71.586765,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4007-City Railway Station-GS3,4007-City Railway Station-GS3,City Railway Station,34.019231,71.586765,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4007-City Railway Station-GS4,4007-City Railway Station-GS4,City Railway Station,34.019231,71.586765,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4008-Govt College Chowk-FR1,4008-Govt College Chowk-FR1,Govt College Chowk,34.019556,71.579583,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4008-Govt College Chowk-FR2,4008-Govt College Chowk-FR2,Govt College Chowk,34.019556,71.579583,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4008-Govt College Chowk-PTZ,4008-Govt College Chowk-PTZ,Govt College Chowk,34.019556,71.579583,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4010-Anam Sanam Chowk-FR1,4010-Anam Sanam Chowk-FR1,Anam Sanam Chowk,34.009744,71.59205,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4010-Anam Sanam Chowk-FR2,4010-Anam Sanam Chowk-FR2,Anam Sanam Chowk,34.009744,71.59205,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4010-Anam Sanam Chowk-FR3,4010-Anam Sanam Chowk-FR3,Anam Sanam Chowk,34.009744,71.59205,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4010-Anam Sanam Chowk-FR4,4010-Anam Sanam Chowk-FR4,Anam Sanam Chowk,34.009744,71.59205,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4011-Lahori Gate Chowk-GS1,4011-Lahori Gate Chowk-GS1,Lahori Gate Chowk,34.010239,71.585486,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4011-Lahori Gate Chowk-GS2,4011-Lahori Gate Chowk-GS2,Lahori Gate Chowk,34.010239,71.585486,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4011-Lahori Gate Chowk-GS3,4011-Lahori Gate Chowk-GS3,Lahori Gate Chowk,34.010239,71.585486,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4011-Lahori Gate Chowk-GS4,4011-Lahori Gate Chowk-GS4,Lahori Gate Chowk,34.010239,71.585486,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4012-Ganj Gate-GS1,4012-Ganj Gate-GS1,Ganj Gate,34.006267,71.584625,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4012-Ganj Gate-GS2,4012-Ganj Gate-GS2,Ganj Gate,34.006267,71.584625,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4012-Ganj Gate-GS3,4012-Ganj Gate-GS3,Ganj Gate,34.006267,71.584625,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4012-Ganj Gate-GS4,4012-Ganj Gate-GS4,Ganj Gate,34.006267,71.584625,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4013-Nishtar Abad Chowk-GS1,4013-Nishtar Abad Chowk-GS1,Nishtar Abad Chowk,34.013517,71.585969,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4013-Nishtar Abad Chowk-GS2,4013-Nishtar Abad Chowk-GS2,Nishtar Abad Chowk,34.013517,71.585969,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4013-Nishtar Abad Chowk-GS3,4013-Nishtar Abad Chowk-GS3,Nishtar Abad Chowk,34.013517,71.585969,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4013-Nishtar Abad Chowk-GS4,4013-Nishtar Abad Chowk-GS4,Nishtar Abad Chowk,34.013517,71.585969,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4013-Nishtar Abad Chowk-PTZ,4013-Nishtar Abad Chowk-PTZ,Nishtar Abad Chowk,34.013517,71.585969,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4014-Jameel Chowk Ring Road-GS1,4014-Jameel Chowk Ring Road-GS1,Jameel Chowk Ring Road,33.996806,71.605728,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4014-Jameel Chowk Ring Road-GS2,4014-Jameel Chowk Ring Road-GS2,Jameel Chowk Ring Road,33.996806,71.605728,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4014-Jameel Chowk Ring Road-GS3,4014-Jameel Chowk Ring Road-GS3,Jameel Chowk Ring Road,33.996806,71.605728,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4014-Jameel Chowk Ring Road-GS4,4014-Jameel Chowk Ring Road-GS4,Jameel Chowk Ring Road,33.996806,71.605728,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4014-Jameel Chowk Ring Road-GS5,4014-Jameel Chowk Ring Road-GS5,Jameel Chowk Ring Road,33.996806,71.605728,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4014-Jameel Chowk Ring Road-GS6,4014-Jameel Chowk Ring Road-GS6,Jameel Chowk Ring Road,33.996806,71.605728,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4014-Jameel Chowk Ring Road-PTZ,4014-Jameel Chowk Ring Road-PTZ,Jameel Chowk Ring Road,33.996806,71.605728,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4015-Hazar Khwani Chowk Ring Road-GS1,4015-Hazar Khwani Chowk Ring Road-GS1,Hazar Khwani Chowk Ring Road,33.992497,71.599017,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4015-Hazar Khwani Chowk Ring Road-GS2,4015-Hazar Khwani Chowk Ring Road-GS2,Hazar Khwani Chowk Ring Road,33.992497,71.599017,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4015-Hazar Khwani Chowk Ring Road-GS3,4015-Hazar Khwani Chowk Ring Road-GS3,Hazar Khwani Chowk Ring Road,33.992497,71.599017,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4015-Hazar Khwani Chowk Ring Road-GS4,4015-Hazar Khwani Chowk Ring Road-GS4,Hazar Khwani Chowk Ring Road,33.992497,71.599017,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4015-Hazar Khwani Chowk Ring Road-GS5,4015-Hazar Khwani Chowk Ring Road-GS5,Hazar Khwani Chowk Ring Road,33.992497,71.599017,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4015-Hazar Khwani Chowk Ring Road-GS6,4015-Hazar Khwani Chowk Ring Road-GS6,Hazar Khwani Chowk Ring Road,33.992497,71.599017,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4015-Hazar Khwani Chowk Ring Road-PTZ,4015-Hazar Khwani Chowk Ring Road-PTZ,Hazar Khwani Chowk Ring Road,33.992497,71.599017,Gulbahar,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4016-PP Bashirabad Chowk-GS1,4016-PP Bashirabad Chowk-GS1,PP Bashirabad Chowk,34.029403,71.558336,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4016-PP Bashirabad Chowk-GS2,4016-PP Bashirabad Chowk-GS2,PP Bashirabad Chowk,34.029403,71.558336,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+4016-PP Bashirabad Chowk-GS3,4016-PP Bashirabad Chowk-GS3,PP Bashirabad Chowk,34.029403,71.558336,Faqirabad,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5001-Northern Bypass Chowk A-GS1,5001-Northern Bypass Chowk A-GS1,Northern Bypass Chowk A,34.068372,71.592175,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5001-Northern Bypass Chowk A-GS2,5001-Northern Bypass Chowk A-GS2,Northern Bypass Chowk A,34.068372,71.592175,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5001-Northern Bypass Chowk A-ANPR1,5001-Northern Bypass Chowk A-ANPR1,Northern Bypass Chowk A,34.068372,71.592175,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5002-Northern Bypass Chowk B-GS1,5002-Northern Bypass Chowk B-GS1,Northern Bypass Chowk B,34.066944,71.591889,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5002-Northern Bypass Chowk B-GS2,5002-Northern Bypass Chowk B-GS2,Northern Bypass Chowk B,34.066944,71.591889,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5002-Northern Bypass Chowk B-ANPR1,5002-Northern Bypass Chowk B-ANPR1,Northern Bypass Chowk B,34.066944,71.591889,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5003-Dilazak Road A-GS1,5003-Dilazak Road A-GS1,Dilazak Road A,34.042508,71.627711,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5003-Dilazak Road A-GS2,5003-Dilazak Road A-GS2,Dilazak Road A,34.042508,71.627711,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5003-Dilazak Road A-PTZ,5003-Dilazak Road A-PTZ,Dilazak Road A,34.042508,71.627711,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5003-Dilazak Road A-ANPR,5003-Dilazak Road A-ANPR,Dilazak Road A,34.042508,71.627711,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5004-Dilazak Road B-GS1,5004-Dilazak Road B-GS1,Dilazak Road B,34.042506,71.627703,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5004-Dilazak Road B-ANPR2,5004-Dilazak Road B-ANPR2,Dilazak Road B,34.042506,71.627703,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5004-Dilazak Road B-ANPR1,5004-Dilazak Road B-ANPR1,Dilazak Road B,34.042506,71.627703,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5006-Pir Zakori Bridge 2 A-GS1,5006-Pir Zakori Bridge 2 A-GS1,Pir Zakori Bridge 2 A,34.017008,71.617586,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5006-Pir Zakori Bridge 2 A-GS2,5006-Pir Zakori Bridge 2 A-GS2,Pir Zakori Bridge 2 A,34.017008,71.617586,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5006-Pir Zakori Bridge 2 A-PTZ,5006-Pir Zakori Bridge 2 A-PTZ,Pir Zakori Bridge 2 A,34.017008,71.617586,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5006-Pir Zakori Bridge 2 A-ANPR,5006-Pir Zakori Bridge 2 A-ANPR,Pir Zakori Bridge 2 A,34.017008,71.617586,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5007-Pir Zakori Bridge 2 B-GS1,5007-Pir Zakori Bridge 2 B-GS1,Pir Zakori Bridge 2 B,34.016664,71.617594,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5007-Pir Zakori Bridge 2 B-GS2,5007-Pir Zakori Bridge 2 B-GS2,Pir Zakori Bridge 2 B,34.016664,71.617594,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5007-Pir Zakori Bridge 2 B-ANPR1,5007-Pir Zakori Bridge 2 B-ANPR1,Pir Zakori Bridge 2 B,34.016664,71.617594,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5008-M1 Entry Exit A-GS1,5008-M1 Entry Exit A-GS1,M1 Entry Exit A,34.027176,71.650596,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5008-M1 Entry Exit A-GS2,5008-M1 Entry Exit A-GS2,M1 Entry Exit A,34.027176,71.650596,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5008-M1 Entry Exit A-PTZ,5008-M1 Entry Exit A-PTZ,M1 Entry Exit A,34.027176,71.650596,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5008-M1 Entry Exit A-ANPR1,5008-M1 Entry Exit A-ANPR1,M1 Entry Exit A,34.027176,71.650596,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5009-M1 Entry Exit B-GS1,5009-M1 Entry Exit B-GS1,M1 Entry Exit B,34.027176,71.650596,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5009-M1 Entry Exit B-GS2,5009-M1 Entry Exit B-GS2,M1 Entry Exit B,34.027176,71.650596,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5009-M1 Entry Exit B-PTZ,5009-M1 Entry Exit B-PTZ,M1 Entry Exit B,34.027176,71.650596,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5009-M1 Entry Exit B-ANPR1,5009-M1 Entry Exit B-ANPR1,M1 Entry Exit B,34.027176,71.650596,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5010-Shah Alam Bridge A-GS1,5010-Shah Alam Bridge A-GS1,Shah Alam Bridge A,34.12255,71.608454,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5010-Shah Alam Bridge A-GS2,5010-Shah Alam Bridge A-GS2,Shah Alam Bridge A,34.12255,71.608454,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5010-Shah Alam Bridge A-PTZ,5010-Shah Alam Bridge A-PTZ,Shah Alam Bridge A,34.12255,71.608454,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5010-Shah Alam Bridge A-ANPR1,5010-Shah Alam Bridge A-ANPR1,Shah Alam Bridge A,34.12255,71.608454,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5011-Shah Alam Bridge B-GS1,5011-Shah Alam Bridge B-GS1,Shah Alam Bridge B,34.12255,71.608454,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5011-Shah Alam Bridge B-GS2,5011-Shah Alam Bridge B-GS2,Shah Alam Bridge B,34.12255,71.608454,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5011-Shah Alam Bridge B-ANPR1,5011-Shah Alam Bridge B-ANPR1,Shah Alam Bridge B,34.12255,71.608454,Khazana,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5012-Tarnaab Road A-GS1,5012-Tarnaab Road A-GS1,Tarnaab Road A,34.016592,71.704003,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5012-Tarnaab Road A-GS2,5012-Tarnaab Road A-GS2,Tarnaab Road A,34.016592,71.704003,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5012-Tarnaab Road A-PTZ,5012-Tarnaab Road A-PTZ,Tarnaab Road A,34.016592,71.704003,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5012-Tarnaab Road A-ANPR1,5012-Tarnaab Road A-ANPR1,Tarnaab Road A,34.016592,71.704003,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5013-Tarnaab Road B-GS1,5013-Tarnaab Road B-GS1,Tarnaab Road B,34.016592,71.704017,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5013-Tarnaab Road B-GS2,5013-Tarnaab Road B-GS2,Tarnaab Road B,34.016592,71.704017,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5013-Tarnaab Road B-ANPR1,5013-Tarnaab Road B-ANPR1,Tarnaab Road B,34.016592,71.704017,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5014-Kabootar Chowk Ring Road-GS1,5014-Kabootar Chowk Ring Road-GS1,Kabootar Chowk Ring Road,34.032117,71.606583,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5014-Kabootar Chowk Ring Road-GS2,5014-Kabootar Chowk Ring Road-GS2,Kabootar Chowk Ring Road,34.032117,71.606583,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5014-Kabootar Chowk Ring Road-GS3,5014-Kabootar Chowk Ring Road-GS3,Kabootar Chowk Ring Road,34.032117,71.606583,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5014-Kabootar Chowk Ring Road-FR1,5014-Kabootar Chowk Ring Road-FR1,Kabootar Chowk Ring Road,34.032117,71.606583,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5014-Kabootar Chowk Ring Road-FR2,5014-Kabootar Chowk Ring Road-FR2,Kabootar Chowk Ring Road,34.032117,71.606583,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+5014-Kabootar Chowk Ring Road-PTZ,5014-Kabootar Chowk Ring Road-PTZ,Kabootar Chowk Ring Road,34.032117,71.606583,Chamkani,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6001-PP Pajagi Road-GS1,6001-PP Pajagi Road-GS1,PP Pajagi Road,34.038356,71.547289,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6001-PP Pajagi Road-GS2,6001-PP Pajagi Road-GS2,PP Pajagi Road,34.038356,71.547289,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6001-PP Pajagi Road-ANPR1,6001-PP Pajagi Road-ANPR1,PP Pajagi Road,34.038356,71.547289,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6001-PP Pajagi Road-ANPR2,6001-PP Pajagi Road-ANPR2,PP Pajagi Road,34.038356,71.547289,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6002-Warsak Road Ring Road Chowk A-GS1,6002-Warsak Road Ring Road Chowk A-GS1,Warsak Road Ring Road Chowk A,34.036308,71.5306,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6002-Warsak Road Ring Road Chowk A-GS2,6002-Warsak Road Ring Road Chowk A-GS2,Warsak Road Ring Road Chowk A,34.036308,71.5306,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6002-Warsak Road Ring Road Chowk A-,6002-Warsak Road Ring Road Chowk A-,Warsak Road Ring Road Chowk A,34.036308,71.5306,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6002-Warsak Road Ring Road Chowk A-,6002-Warsak Road Ring Road Chowk A-,Warsak Road Ring Road Chowk A,34.036308,71.5306,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6002-Warsak Road Ring Road Chowk A-ANPR2,6002-Warsak Road Ring Road Chowk A-ANPR2,Warsak Road Ring Road Chowk A,34.036308,71.5306,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6003-Warsak Road Ring Road Chowk B-GS1,6003-Warsak Road Ring Road Chowk B-GS1,Warsak Road Ring Road Chowk B,34.034822,71.530022,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6003-Warsak Road Ring Road Chowk B-GS2,6003-Warsak Road Ring Road Chowk B-GS2,Warsak Road Ring Road Chowk B,34.034822,71.530022,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6003-Warsak Road Ring Road Chowk B-ANPR1,6003-Warsak Road Ring Road Chowk B-ANPR1,Warsak Road Ring Road Chowk B,34.034822,71.530022,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6004-Bara Pull A-GS1,6004-Bara Pull A-GS1,Bara Pull A,34.161956,71.44345,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6004-Bara Pull A-GS2,6004-Bara Pull A-GS2,Bara Pull A,34.161956,71.44345,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6004-Bara Pull A-ANPR1,6004-Bara Pull A-ANPR1,Bara Pull A,34.161956,71.44345,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6004-Bara Pull A-ANPR2,6004-Bara Pull A-ANPR2,Bara Pull A,34.161956,71.44345,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6005-Bara Pull B-GS1,6005-Bara Pull B-GS1,Bara Pull B,34.162203,71.443322,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6005-Bara Pull B-GS2,6005-Bara Pull B-GS2,Bara Pull B,34.162203,71.443322,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6005-Bara Pull B-ANPR1,6005-Bara Pull B-ANPR1,Bara Pull B,34.162203,71.443322,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6005-Bara Pull B-ANPR2,6005-Bara Pull B-ANPR2,Bara Pull B,34.162203,71.443322,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6006-Sakhi Pull-GS1,6006-Sakhi Pull-GS1,Sakhi Pull,34.068436,71.400778,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6006-Sakhi Pull-GS2,6006-Sakhi Pull-GS2,Sakhi Pull,34.068436,71.400778,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6006-Sakhi Pull-ANPR1,6006-Sakhi Pull-ANPR1,Sakhi Pull,34.068436,71.400778,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6006-Sakhi Pull-ANPR2,6006-Sakhi Pull-ANPR2,Sakhi Pull,34.068436,71.400778,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6007-Shahgai Bazaar-GS1,6007-Shahgai Bazaar-GS1,Shahgai Bazaar,34.107215,71.41264,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6007-Shahgai Bazaar-GS2,6007-Shahgai Bazaar-GS2,Shahgai Bazaar,34.107215,71.41264,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6007-Shahgai Bazaar-ANPR1,6007-Shahgai Bazaar-ANPR1,Shahgai Bazaar,34.107215,71.41264,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6007-Shahgai Bazaar-ANPR2,6007-Shahgai Bazaar-ANPR2,Shahgai Bazaar,34.107215,71.41264,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6007-Shahgai Bazaar-GS3,6007-Shahgai Bazaar-GS3,Shahgai Bazaar,34.107215,71.41264,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6008-Sufaid Sung-GS1,6008-Sufaid Sung-GS1,Sufaid Sung,34.093731,71.408178,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6008-Sufaid Sung-GS2,6008-Sufaid Sung-GS2,Sufaid Sung,34.093731,71.408178,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6008-Sufaid Sung-ANPR1,6008-Sufaid Sung-ANPR1,Sufaid Sung,34.093731,71.408178,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6008-Sufaid Sung-ANPR2,6008-Sufaid Sung-ANPR2,Sufaid Sung,34.093731,71.408178,Regi,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6009-ECP Chowk-GS1,6009-ECP Chowk-GS1,ECP Chowk,34.02231,71.559698,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6009-ECP Chowk-GS2,6009-ECP Chowk-GS2,ECP Chowk,34.02231,71.559698,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92
+6009-ECP Chowk-GS3,6009-ECP Chowk-GS3,ECP Chowk,34.02231,71.559698,Warsak,Peshawar,Peshawar,Khyber Pakhtunkhwa,KPK,Pakistan,PK,92

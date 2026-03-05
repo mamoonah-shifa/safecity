@@ -1,0 +1,55 @@
+{
+  "method": "OnEventNotify",
+  "params": {
+    "ability": "6",
+    "events": [
+      {
+        "alarmtriggerStrore": null,
+        "attribute": "{\"passId\":\"69DF575A-54F2-BE40-B171-8A87A9BBBD05\",\"sequenceId\":\"69DF575A-54F2-BE40-B171-8A87A9BBBD05\",\"reason\":\"002\",\"hkAndTh\":\"HK:Vehicle(plateNo=ValueInfo(value=HC0171), vehicleType=ValueInfo(value=van), vehicleColor=ValueInfo(value=white), vehicleLogo=ValueInfo(value=Toyota)),THIRD:Deatail(registrationNumber=HC-0171, manufacturerName=TOYOTA, color=NOT DEFINED, vehicleType=SALOON)\",\"diffDetail\":\"{\\\"type\\\":\\\"\\\",\\\"color\\\":{\\\"hik\\\":\\\"white\\\",\\\"third\\\":\\\"NOT DEFINED\\\"},\\\"logo\\\":\\\"\\\",\\\"avlc\\\":false,\\\"cplc\\\":false}\",\"vehicleInfo\":\"{\\\"excise\\\":[{\\\"numberofTyres\\\":4,\\\"loginId\\\":726760,\\\"vehicleModelId\\\":2438,\\\"ownerFathersName\\\":\\\"\\\",\\\"ownerId\\\":1016408,\\\"enginePowerKW\\\":null,\\\"ladenWeight\\\":1530,\\\"cplcDistrict\\\":null,\\\"mdlInvoiceDate\\\":\\\"May 31, 2010\\\",\\\"currentOwner\\\":1,\\\"vehicleType\\\":\\\"SALOON\\\",\\\"mdlInvoiceNo\\\":\\\"90904632\\\",\\\"mdlName\\\":null,\\\"ownerPhone\\\":null,\\\"cplcStatus\\\":\\\"Vehicle is Clear\\\",\\\"impCashDate\\\":null,\\\"modelYear\\\":2010,\\\"isLoading\\\":0,\\\"ownerMobileNumber\\\":null,\\\"impIndexNumber\\\":null,\\\"provinceName\\\":\\\"SINDH\\\",\\\"isCC\\\":1,\\\"ownerAddress\\\":\\\"HIGH COURT SINDH KARACHI    WHITE\\\",\\\"vehicleStatus\\\":null,\\\"vehicleTypeId\\\":5,\\\"nocRemarks\\\":null,\\\"isArchived\\\":1,\\\"lastTaxPaid\\\":\\\"Dec 31, 2025\\\",\\\"colorId\\\":100,\\\"userDetailId\\\":128,\\\"lclInvoiceDate\\\":\\\"May 31, 2010\\\",\\\"impCashNumber\\\":null,\\\"terminalId\\\":212,\\\"bookNumberId\\\":0,\\\"regNoDst\\\":null,\\\"mdlInvoicePrice\\\":0,\\\"cplcFIRNumber\\\":null,\\\"canRemarks\\\":null,\\\"hpaBankName\\\":null,\\\"districtName\\\":\\\"East\\\",\\\"manufacturingYear\\\":2010,\\\"engineNumber\\\":\\\"B019892\\\",\\\"manufacturerId\\\":255,\\\"tempRegistrationNumber\\\":\\\"0\\\",\\\"mvrBranchId\\\":1,\\\"isActiveVehicleRegistration\\\":1,\\\"engineCapacity\\\":\\\"1794\\\",\\\"ownerEmail\\\":null,\\\"modelName\\\":\\\"COROLLA\\\",\\\"fuelType\\\":\\\"Petrol\\\",\\\"registrationNumber\\\":\\\"HC-0171\\\",\\\"chargeId\\\":260,\\\"vehicleCategoryIsChoice\\\":1,\\\"cplcRecordId\\\":0,\\\"nocNumber\\\":null,\\\"ownerType\\\":null,\\\"manufacturerName\\\":\\\"TOYOTA\\\",\\\"divisionName\\\":\\\"Karachi\\\",\\\"modelDetailId\\\":1016408,\\\"choiceRegistrationId\\\":0,\\\"impIndexDate\\\":null,\\\"ownerNTN\\\":null,\\\"nocIssuedDate\\\":null,\\\"registrationDate\\\":\\\"Jun 7, 2010\\\",\\\"sizeOfTyre\\\":13,\\\"ownerPassport\\\":null,\\\"divisionId\\\":1,\\\"vehicleRegistrationUpdatedDate\\\":\\\"Mar 13, 2025\\\",\\\"lclInvoiceNumber\\\":\\\"90904632\\\",\\\"tempRegistrationDate\\\":\\\"Jun 7, 2010\\\",\\\"mdlNumber\\\":null,\\\"impMachineNumber\\\":null,\\\"provinceId\\\":1,\\\"chassisNumber\\\":\\\"ZZE142-7405316\\\",\\\"companyId\\\":0,\\\"safeCustodyRemarks\\\":null,\\\"vehicleDBSelected\\\":\\\"MVRDB4W\\\",\\\"pnPremiumNumber\\\":null,\\\"isWeight\\\":0,\\\"numberOfCylinders\\\":4,\\\"vehicleCategoryExempt\\\":0,\\\"impPrice\\\":0,\\\"color\\\":\\\"NOT DEFINED\\\",\\\"impBOEDate\\\":null,\\\"safeCustodyDate\\\":null,\\\"approvalTimeStamp\\\":null,\\\"vehicleCategoryName\\\":\\\"GR\\\",\\\"sequenceIssuanceDetailId\\\":1,\\\"cplcPoliceStationName\\\":null,\\\"recommendedChargeId\\\":260,\\\"ownerName\\\":\\\"REGISTRAR HIGH COURT SINDH KARACHI\\\",\\\"cplcPoliceStationId\\\":0,\\\"etoApproved\\\":0,\\\"vehicleId\\\":1184793,\\\"vehicleRegistionId\\\":1565462,\\\"vehicleCategoryId\\\":4,\\\"isSeat\\\":1,\\\"branchName\\\":\\\"Civic Center - Karachi\\\",\\\"unladenWeight\\\":1530,\\\"numberOfSeats\\\":4,\\\"impMachineDate\\\":null,\\\"districtId\\\":1,\\\"bookNumber\\\":\\\"\\\",\\\"cplcInstructions\\\":null,\\\"lclInvoicePrice\\\":0,\\\"fuelTypeId\\\":3,\\\"ownerCNIC\\\":null,\\\"impBOENumber\\\":null}],\\\"avlc\\\":[],\\\"cplc\\\":[]}\"}",
+        "componentId": "ivehicle",
+        "data": { "deployLevel": "m", "extends": null },
+        "deploySubType": "5",
+        "deploymentId": "ivehicle_8114653fc66849e58dafc33df411a6a4",
+        "deploymentName": "Trilateral Clone Car-0314",
+        "eventConfirmStatus": null,
+        "eventId": "cf8024cdb3a143999982fa332db7960a",
+        "eventLvl": null,
+        "eventObjectiveIndexCode": "HC0171",
+        "eventOjectiveName": "HC0171",
+        "eventType": 3271565313,
+        "happenTime": "2025-09-17T16:22:25.701+05:00",
+        "hexEventType": "0x00000000c3002001",
+        "refrencePicUrl": null,
+        "remark": null,
+        "similarity": null,
+        "snappedPicUrl": "http://10.0.3.65:6120/pic?1A01E02205D0E40DF56D*hcs6bbc0dcd763c40ce82025/234/19694;175810807547252296169?pic*129976423*722264*408*1A01E02205D0E40DF56D-2*1758108146",
+        "sourceUuid": null,
+        "srcIndex": "3701604bcb13470f8397cb82eb66189e",
+        "srcName": "Data Corner ANPR 1",
+        "srcParentIndex": null,
+        "srcType": "CROSS",
+        "status": 0,
+        "strEventType": "6",
+        "tags": [
+          { "name": "{卡口名称}", "value": "Data Corner ANPR 1" },
+          { "name": "{车牌号码}", "value": "HC0171" },
+          { "name": "{车速}", "value": "0km/h" },
+          { "name": "{过车时间}", "value": "2025-09-17 16:22:25" },
+          { "name": "{方向名称}", "value": "unknown" },
+          { "name": "{车道编号}", "value": "1" },
+          { "name": "{车辆类型}", "value": "van" },
+          { "name": "{plateNo}", "value": "HC0171" },
+          { "name": "{方向名称}", "value": "Unknown" },
+          { "name": "{direction}", "value": "Unknown" },
+          { "name": "{车道名称}", "value": "null" },
+          { "name": "{lane}", "value": "null" },
+          { "name": "{卡口名称}", "value": "Data Corner ANPR 1" }
+        ],
+        "timeout": -1,
+        "transInfo": "{\"sendTime\":\"2025-09-17T16:22:26.233+05:00\",\"picUploadInterval\":\"49\",\"channelID\":1,\"channelName\":\"DATA CORNER ANPR-02\",\"dataType\":\"vehicle\",\"dateTime\":\"2025-09-17T16:22:25.701+05:00\",\"eventDescription\":\"vehicleAlarmResult\",\"eventType\":\"vehicleAlarmResult\",\"ipAddress\":\"172.31.3.150\",\"portNo\":8000,\"recvTime\":\"2025-09-17T16:22:26.181+05:00\",\"vehicleAlarmResult\":[{\"target\":[{\"rect\":{\"height\":0.117,\"width\":0.091,\"x\":0.53,\"y\":0.294},\"vehicle\":{\"country\":{\"value\":227},\"dangmark\":{\"value\":\"no\"},\"envprosign\":{\"value\":\"unknown\"},\"isMainVehicle\":\"true\",\"pendant\":{\"value\":\"unknown\"},\"pilotSafebelt\":{\"value\":\"unknown\"},\"pilotSunvisor\":{\"value\":\"unknown\"},\"plateArea\":{\"value\":0},\"plateColor\":{\"value\":\"other\"},\"plateNo\":{\"confidence\":100.0,\"value\":\"HC0171\"},\"plateRect\":{\"height\":0.011,\"width\":0.014,\"x\":0.561,\"y\":0.369},\"plateType\":{\"value\":\"unknown\"},\"uphone\":{\"value\":\"unknown\"},\"vehicleColor\":{\"value\":\"white\"},\"vehicleHead\":{\"value\":\"forward\"},\"vehicleLogo\":{\"value\":\"1060\"},\"vehicleModel\":{\"value\":\"0\"},\"vehicleSubLogo\":{\"value\":\"0\"},\"vehicleType\":{\"value\":\"van\"},\"vicePilotSafebelt\":{\"value\":\"unknown\"},\"vicePilotSunvisor\":{\"value\":\"unknown\"}},\"vehicleInfo\":{\"color\":\"white\",\"colorDepth\":\"2\",\"index\":8592,\"length\":0,\"tollRoadVehicleSeries\":1,\"tollRoadVehicleType\":1,\"vehicleLogoRecog\":1060}}],\"targetAttrs\":{\"IACPicUp\":\"@1758108146183@1758108146232@2@\",\"areaCode\":\"eb20dbfb1d6e4602aafc9ec32fe9e591\",\"cameraAddress\":\"DATA CORNER ANPR-02\",\"cameraIndexCode\":\"428cb43af854468d827de071ce326c57\",\"cameraName\":\"DATA CORNER ANPR-02\",\"cameraType\":\"COMMON\",\"cascade\":\"0\",\"crossingExternalCode\":\"c3437f0222204c98a44c18d53ef3ae91\",\"crossingId\":1,\"crossingIndexCode\":\"3701604bcb13470f8397cb82eb66189e\",\"crossingLatitude\":\"24.85316813\",\"crossingLongitude\":\"67.02225365\",\"crossingName\":\"Data Corner ANPR 1\",\"dataAnalysis\":0,\"deviceIndexCode\":\"2d0e5e5580c3474797810257a34a9bd1\",\"deviceLatitude\":\"\",\"deviceLongitude\":\"\",\"deviceName\":\"DATA CORNER ANPR-02\",\"deviceType\":\"100001\",\"directionIndex\":\"unknown\",\"imageServerCode\":\"7233e9c7-a308-4531-87a5-63d3ae614278\",\"laneNo\":1,\"latitude\":\"24.8815035909940\",\"longitude\":\"66.9532398007720\",\"passID\":\"69DF575A-54F2-BE40-B171-8A87A9BBBD05\",\"passTime\":\"2025-09-17T16:22:25.701+05:00\",\"platePicUrl\":\"http://10.0.3.65:6120/pic?1A01E02205D0E40DF56D*hcs6bbc0dcd763c40ce82025/234/19694;175810807547252296169?pic*129973349*3074*407*1A01E02205D0E40DF56D-2*1758108146\",\"recognitionSign\":1,\"regionIndexCode\":\"eb20dbfb1d6e4602aafc9ec32fe9e591\",\"uuid\":\"2025091716222614800v82zDDyY5iwGgTLW3GPOGGuoYGEOF7QNQzz4umSIfUgl\",\"vehicleBackgroundImageResolution\":{\"height\":1632,\"width\":2560},\"vehicleColorDepth\":\"2\",\"vehicleLen\":0,\"vehicleSpeed\":0},\"targetPicUrl\":\"http://10.0.3.65:6120/pic?1A01E02205D0E40DF56D*hcs6bbc0dcd763c40ce82025/234/19694;175810807547252296169?pic*129976423*722264*408*1A01E02205D0E40DF56D-2*1758108146\",\"taskID\":\"1\",\"vehiclePositionControl\":0}]}"
+      }
+    ],
+    "quids": ["CPO Operator", "cpo", "admin"],
+    "sendTime": "2025-09-17T16:22:25.701+05:00"
+  }
+}

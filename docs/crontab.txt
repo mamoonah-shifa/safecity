@@ -1,0 +1,5 @@
+0 * * * * find /var/www/live/safecity-ng-api/storage/app/public/vehicle  -type f -mmin +200 -print -exec rm -rf {} \; | tee /var/www/live/crontab-safecity-api-remove-violation-photos.log
+0 * * * * find /var/www/live/safecity-ng-api/storage/app/public/cro_full  -type f -mmin +200 -print -exec rm -rf {} \; | tee /var/www/live/crontab-safecity-api-remove-violation-photos.log
+0 * * * * find /var/www/live/safecity-ng-api/storage/app/public/cro_reference  -type f -mmin +200 -print -exec rm -rf {} \; | tee /var/www/live/crontab-safecity-api-remove-violation-photos.log
+0 * * * * find /var/www/live/safecity-ng-api/storage/app/public/cro_snapped  -type f -mmin +200 -print -exec rm -rf {} \; | tee /var/www/live/crontab-safecity-api-remove-violation-photos.log
+0 2 * * * find /var/www/live/safecity-ng-api/storage/logs  -type f -mtime +4 -print -exec rm -rf {} \; | tee /var/www/live/crontab-safecity-api-remove-logs.log

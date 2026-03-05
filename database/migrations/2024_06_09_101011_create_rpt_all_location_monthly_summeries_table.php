@@ -1,0 +1,57 @@
+<?php
+
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration {
+	/**
+	 * Run the migrations.
+	 *
+	 * @return void
+	 */
+	public function up()
+	{
+		Schema::create('rpt_all_location_monthly_summeries', function (Blueprint $table) {
+			$table->unique(['year', 'month'], 'rpt_all_loc_mnt_summeries_unique');
+			$table->id();
+			$table->integer('year')->nullable(false);
+			$table->integer('month')->nullable(false);
+			$table->integer('vehicle_count')->nullable(true)->default(0);
+			$table->integer('vehicle_action_count')->nullable(true)->default(0);
+			$table->integer('violation_criminal')->nullable(true)->default(0);
+			$table->integer('violation_excise')->nullable(true)->default(0);
+			$table->integer('violation_num_plate_mismatched')->nullable(true)->default(0);
+			$table->integer('violation_color_mismatched')->nullable(true)->default(0);
+			$table->integer('violation_stolen')->nullable(true)->default(0);
+			$table->integer('violation_made_mismatched')->nullable(true)->default(0);
+			$table->integer('violation_seat_belt')->nullable(true)->default(0);
+			$table->integer('violation_mobile_use')->nullable(true)->default(0);
+			$table->integer('violation_critical')->nullable(true)->default(0);
+			$table->integer('violation_minor')->nullable(true)->default(0);
+			$table->integer('violation_not_registered_afr')->default(0);
+			$table->integer('violation_not_registered_apl')->default(0);
+			$table->integer('violation_unknown')->default(0);
+			$table->integer('last_violation_critical')->nullable(true)->default(0);
+			$table->integer('last_violation_minor')->nullable(true)->default(0);
+			$table->integer('violation_vehicle_type_mismatched')->nullable(true)->default(0);
+			$table->integer('violation_snatched')->nullable(true)->default(0);
+			$table->integer('violation_burned')->nullable(true)->default(0);
+			$table->integer('violation_wanted')->nullable(true)->default(0);
+			$table->decimal('vehicle_count_change_percent', 5, 2)->default(0.00);
+			$table->decimal('violation_critical_change_percent', 5, 2)->default(0.00);
+			$table->decimal('violation_minor_change_percent', 5, 2)->default(0.00);
+			$table->decimal('vehicle_action_count_change_percent', 5, 2)->default(0.00);
+		});
+	}
+
+	/**
+	 * Reverse the migrations.
+	 *
+	 * @return void
+	 */
+	public function down()
+	{
+		Schema::drop('rpt_all_location_monthly_summeries');
+	}
+};

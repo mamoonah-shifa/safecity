@@ -1,0 +1,185 @@
+{
+  "eventTypes": [
+    131329,
+    131588,
+    131585,
+    131586,
+    131587,
+    131590,
+    131599,
+    131592,
+    131591,
+    131594,
+    131595,
+    131664,
+    131665,
+    131596,
+    131603,
+    131605,
+    131597,
+    131610,
+    131608,
+    131666,
+    131609,
+    131598,
+    131599,
+    131600,
+    131601,
+    131602,
+    131604,
+    131611,
+    131668,
+    131669,
+    131670,
+    131671,
+    131675,
+    131677,
+    192518,
+    192517,
+    192515,
+    7617069058,
+    7617064961
+  ],
+  "subWay": 1,
+  "eventDest": "http://10.0.6.5/safecity-api/public/api/event-feed",
+  "subType": 1,
+  "eventLvl": [
+    2
+  ]
+}
+
+########################################### Subscribe to Events by Event Type ######################################################
+EVENT SUBSCRIPTION FEED FOR HIKVISION (Subscribe to Events by Event Type)
+Protocol: HTTP
+URL on Hik Operation Managemnet Portal : http: //10.0.3.55:8001/artemis-web/A0A465CA-6B59-450C-AB39-B13AC8A1832C/1/artemis/debug/1643105779500187648
+username : admin
+password: 
+Request URL: https: //10.0.3.55:443/artemis/api/eventService/v1/eventSubscriptionByEventTypes
+Request Path: /api/eventService/v1/eventSubscriptionByEventTypes
+Request Method: POST
+Data Type: application/json
+Security Authentication: AK/SK Authentication
+Headers: NONE
+Request Body: {
+  "eventTypes": [
+    131614,
+    131659,
+    3271561217,
+    131622,
+    3271565313
+  ],
+  "eventDest": "http://10.0.3.209/safecity-ng-api/public/api/event-feed"
+}
+Request Body: {
+  "eventTypes": [
+    131588,
+    131585,
+    131586,
+    131587,
+    131590,
+    131593,
+    131592,
+    131591,
+    131594,
+    131595,
+    131664,
+    131665,
+    131596,
+    131603,
+    131605,
+    131597,
+    131610,
+    131608,
+    131666,
+    131667,
+    131609,
+    131598,
+    131599,
+    131600,
+    131601,
+    131602,
+    131604,
+    131607,
+    131611,
+    131668,
+    131669,
+    131670,
+    131671,
+    131675,
+    131677,
+    192518,
+    192517,
+    192515
+  ],
+  "eventDest": "http://10.0.3.209/safecity-ng-api/public/api/event-feed"
+}
+
+
+################################################## Authentication Information #############################################################
+# Authentication Information
+APP_KEY: 23510442
+APP_PARTNER_SECRET_KEY: 5Nh0yyhJy3AXEk9gmGxQ
+CLIENT_ID: c0b5def6600949c5a7686cc38d0a7fc1
+#################################################################################################################################################
+
+
+
+####################################### Cancel Subscription by Event Type ###############################################################
+API Name: Cancel Subscription by Event Type
+Protocol:HTTP
+HTTP Method：POST
+Data Type: application/json
+Request Path: /api/eventService/v1/eventUnSubscriptionByEventTypes
+URL: https://10.0.3.55:443/artemis/api/eventService/v1/eventUnSubscriptionByEventTypes
+Security Authentication: AK/SK Authentication
+
+Request Parameter
+Header：None
+Query：None
+Path：None
+Request Body: {
+  "eventTypes": [
+    131329,
+    131588,
+    131585,
+    131586,
+    131587,
+    131590,
+    131599,
+    131592,
+    131591,
+    131594,
+    131595,
+    131664,
+    131665,
+    131596,
+    131603,
+    131605,
+    131597,
+    131610,
+    131608,
+    131666,
+    131609,
+    131598,
+    131599,
+    131600,
+    131601,
+    131602,
+    131604,
+    131611,
+    131668,
+    131669,
+    131670,
+    131671,
+    131675,
+    131677,
+    192518,
+    192517,
+    192515,
+    7617069058,
+    7617064961
+  ],
+  "clientIds": [
+    "c0b5def6600949c5a7686cc38d0a7fc1"
+  ]
+}

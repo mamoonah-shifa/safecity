@@ -1,0 +1,46 @@
+Techinal Implementation Plan
+	
+	TODO :: Mapping Role Permssion work at 2nd step. 
+	
+	Owner  (Centrel.Users)
+		-- Admin    (Central.StoreUsers + Tenant.Users)
+		-- Manager  (Central.StoreUsers + Tenant.Users)
+		-- Employee (Central.StoreUsers + Tenant.Users)
+		-- ViewOnly (Central.StoreUsers + Tenant.Users)
+	
+	If Owner Login 
+		. Create Session in Central
+		. Read users from Contral.StoreUsers
+		. if Add / Update refelect in Central.StoreUsers and all Tenants.Users
+		
+	If Manager, Employee and View Only in short Tenant users Login
+		. Authenticate using Central.StoreUsers. 
+		  Whats would be challenge: How Auth Middlerware will authentacate if users is not in Central.Users table. 
+		. Create Session in Tenant.Users as well
+	
+	Conclustion
+	----------------------------------
+	we should check single sign-in implementation.
+	figureout what should be the possible way to manage sigle token access, acrosss multi tenant databases.
+	
+	
+	
+	
+	Notes : 
+	https://tenancyforlaravel.com/docs/v3/synced-resources-between-tenants
+	https://tenancyforlaravel.com/docs/v3/integrations/sanctum
+	https://sponsors.tenancyforlaravel.com/
+
+	Sanctum Abilitites 
+
+	Synced resources between tenants :
+
+	insert Tenant User in Central.Users
+	define UserRoles e.g Owner, Admin, Manager, Employee and ViewOnly
+	define TenantUserRole (user_id, store_id, role_id)
+	
+	define features (id, name) application features list e.g Product, Payroll, Lottery 
+	define feature_actions (id, name) predefine features actions like list, view, add, update, delete
+	define feature_abilities (id, feature_id, feature_action_id, ability_tag) predefine features actions like product:list, product:view, product:update
+
+	define TenantRolePermissions(id, store_id, role_id, feature_ability_id, )
